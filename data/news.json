@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T17:32:58.592Z",
+  "updatedAt": "2026-12-27T21:07:31.221Z",
   "sources": [
     {
       "id": "bbc-top",
@@ -41,7 +41,7 @@
       "name": "BBC Sport",
       "lang": "en",
       "status": "ok",
-      "count": 79
+      "count": 78
     },
     {
       "id": "bbc-culture",
@@ -83,7 +83,7 @@
       "name": "Bloomberg",
       "lang": "en",
       "status": "ok",
-      "count": 7
+      "count": 8
     },
     {
       "id": "aj-ar",
@@ -122,10 +122,842 @@
     }
   ],
   "counts": {
-    "en": 426,
+    "en": 427,
     "ar": 183
   },
   "items": [
+    {
+      "id": "1st07hx",
+      "lang": "ar",
+      "title": "الحوثيون يعلنون مسؤوليتهم عن هجوم في جدّة",
+      "summary": "قالت جماعة الحوثي كذلك إنها هاجمت محطة كهرباء، وما وصفته بأنه \"هدف حساس\" في العاصمة الرياض.",
+      "link": "https://www.bbc.com/arabic/articles/cw233np150vmo",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2358/live/3a7113e0-0238-11f2-bac9-dbd0300bebc7.png",
+      "source": "BBC عربي",
+      "sourceId": "bbc-ar",
+      "category": "sports",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T21:03:05.000Z",
+      "breaking": false,
+      "weight": 7,
+      "score": 142
+    },
+    {
+      "id": "dglqba",
+      "lang": "ar",
+      "title": "مصرع طفلة إثر سقوطها من لعبة ملاهي في فرنسا",
+      "summary": "لقيت طفلة مصرعها إثر سقوطها من إحدى ألعاب الملاهي في بلدة لا غراند موت جنوبي فرنسا، الأحد، حسبما أعلن مسؤول محلي.",
+      "link": "https://www.skynewsarabia.com/varieties/1914017-%D9%85%D8%B5%D8%B1%D8%B9-%D8%B7%D9%81%D9%84%D8%A9-%D8%A5%D8%AB%D8%B1-%D8%B3%D9%82%D9%88%D8%B7%D9%87%D8%A7-%D9%84%D8%B9%D8%A8%D8%A9-%D9%85%D9%84%D8%A7%D9%87%D9%8A-%D9%81%D8%B1%D9%86%D8%B3%D8%A7",
+      "image": "https://images.skynewsarabia.com/images/v1/2026/12/28/1914016/800/450/1-1914016.jpg",
+      "source": "سكاي نيوز عربية",
+      "sourceId": "skyar",
+      "category": "world",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T21:01:17.000Z",
+      "breaking": true,
+      "weight": 9,
+      "score": 210
+    },
+    {
+      "id": "1cfsp7k",
+      "lang": "en",
+      "title": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
+      "summary": "The story of a tumultuous year in global markets, from record-breaking IPOs and the capitulation of longtime Treasury bulls to a soldier’s prediction-market windfall.",
+      "link": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit",
+      "image": "",
+      "source": "Bloomberg",
+      "sourceId": "bbg-en",
+      "category": "business",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T21:00:27.000Z",
+      "breaking": false,
+      "weight": 7,
+      "score": 124
+    },
+    {
+      "id": "jwsvyg",
+      "lang": "en",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+      "source": "BBC News",
+      "sourceId": "bbc-top",
+      "category": "tech",
+      "region": "europe",
+      "publishedAt": "2026-12-27T20:57:47.000Z",
+      "breaking": true,
+      "weight": 10,
+      "score": 214
+    },
+    {
+      "id": "1iib43k",
+      "lang": "en",
+      "title": "Inter weigh up Donnarumma move - Monday's gossip",
+      "summary": "Manchester City goalkeeper Gianluigi Donnarumma a target for Inter Milan, Arsenal revive interest in Juventus winger Kenan Yildiz, Liverpool cool enthusiasm for Milan centre-back Koni de Winter, plus more.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7020/live/3c32e4f0-0234-11f2-ba97-611a076c63cf.png",
+      "source": "BBC Sport",
+      "sourceId": "bbc-sport",
+      "category": "sports",
+      "region": "americas",
+      "publishedAt": "2026-12-27T20:48:13.000Z",
+      "breaking": false,
+      "weight": 6,
+      "score": 137
+    },
+    {
+      "id": "yyw70x",
+      "lang": "en",
+      "title": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+      "summary": "",
+      "link": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+      "image": "",
+      "source": "France 24",
+      "sourceId": "f24-en",
+      "category": "tech",
+      "region": "europe",
+      "publishedAt": "2026-12-27T20:41:01.000Z",
+      "breaking": false,
+      "weight": 8,
+      "score": 127
+    },
+    {
+      "id": "ncpsp3",
+      "lang": "en",
+      "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+      "summary": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+      "image": "",
+      "source": "Al Jazeera",
+      "sourceId": "aj-en",
+      "category": "tech",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T20:37:26.000Z",
+      "breaking": true,
+      "weight": 9,
+      "score": 191
+    },
+    {
+      "id": "1m33l7w",
+      "lang": "ar",
+      "title": "بيراميدز يطيح الزمالك ويبتعد بصدارة الدوري المصري",
+      "summary": "عاد بيراميدز إلى طريق الانتصارات وانتزع 3 نقاط ثمينة في سباق المنافسة على الدوري المصري الممتاز، بالفوز على ضيفه الزمالك حامل اللقب بهدف نظيف، في قمة منافسات الجولة 13 من المسابقة، الأحد.",
+      "link": "https://www.skynewsarabia.com/sport/1914015-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%8A%D8%B7%D9%8A%D8%AD-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%88%D9%8A%D8%A8%D8%AA%D8%B9%D8%AF-%D8%A8%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A",
+      "image": "https://images.skynewsarabia.com/images/v1/2026/12/28/1914014/800/450/1-1914014.jpg",
+      "source": "سكاي نيوز عربية",
+      "sourceId": "skyar",
+      "category": "sports",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T20:31:30.000Z",
+      "breaking": true,
+      "weight": 9,
+      "score": 209
+    },
+    {
+      "id": "6kbhyn",
+      "lang": "en",
+      "title": "Serbia: Student List's Radomir Saicic set to win presidential election",
+      "summary": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
+      "link": "https://www.dw.com/en/serbia-student-list-s-radomir-saicic-set-to-win-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
+      "image": "",
+      "source": "DW",
+      "sourceId": "dw-en",
+      "category": "business",
+      "region": "europe",
+      "publishedAt": "2026-12-27T20:31:00.000Z",
+      "breaking": false,
+      "weight": 7,
+      "score": 123
+    },
+    {
+      "id": "117o2q4",
+      "lang": "en",
+      "title": "Tigers ransack Bath to storm back to top of Prem",
+      "summary": "Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cc58/live/fd3fff00-0222-11f2-95a2-991ff9b98ab0.jpg",
+      "source": "BBC Sport",
+      "sourceId": "bbc-sport",
+      "category": "sports",
+      "region": "europe",
+      "publishedAt": "2026-12-27T20:27:08.000Z",
+      "breaking": false,
+      "weight": 6,
+      "score": 137
+    },
+    {
+      "id": "1i3g2n",
+      "lang": "en",
+      "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+      "summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d904/live/261fa960-0238-11f2-83aa-1be806eb3ef7.jpg",
+      "source": "BBC Sport",
+      "sourceId": "bbc-sport",
+      "category": "sports",
+      "region": "europe",
+      "publishedAt": "2026-12-27T20:11:58.000Z",
+      "breaking": false,
+      "weight": 6,
+      "score": 136
+    },
+    {
+      "id": "110wu5t",
+      "lang": "en",
+      "title": "Two police motorcyclists seriously injured in M40 crash",
+      "summary": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/973e/live/c6070a80-020c-11f2-8da9-0d258fad57f6.png",
+      "source": "BBC News",
+      "sourceId": "bbc-top",
+      "category": "world",
+      "region": "europe",
+      "publishedAt": "2026-12-27T19:55:12.000Z",
+      "breaking": true,
+      "weight": 10,
+      "score": 212
+    },
+    {
+      "id": "1ch2nuo",
+      "lang": "en",
+      "title": "Can Iraq’s PM bring armed factions under government control?",
+      "summary": "He has pledged to end their activities within six months.",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
+      "image": "",
+      "source": "Al Jazeera",
+      "sourceId": "aj-en",
+      "category": "politics",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T19:53:49.000Z",
+      "breaking": true,
+      "weight": 9,
+      "score": 190
+    },
+    {
+      "id": "128r9ve",
+      "lang": "en",
+      "title": "Guyana to Decide Whether to Downgrade Cuba Ties After Summit",
+      "summary": "Guyanese President Irfaan Ali said Sunday he will decide whether to downgrade diplomatic relations with Cuba after he meets with regional leaders on Tuesday at US President Donald Trump’s Mar-a-Lago residence in Palm Beach, Florida.",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-27/guyana-to-decide-whether-to-downgrade-cuba-ties-after-summit",
+      "image": "",
+      "source": "Bloomberg",
+      "sourceId": "bbg-en",
+      "category": "tech",
+      "region": "americas",
+      "publishedAt": "2026-12-27T19:38:01.000Z",
+      "breaking": false,
+      "weight": 7,
+      "score": 121
+    },
+    {
+      "id": "1iofr2d",
+      "lang": "ar",
+      "title": "حزب الله يعاود قطع الطرق في بيروت ويتوعد بمواصلة التصعيد",
+      "summary": "عاود مناصرون لحزب الله، مساء الأحد، قطع طرق حيوية في العاصمة اللبنانية بيروت ومحيطها، بعد تعهد قيادي في الحزب بمواصلة التحركات الاحتجاجية ضد السلطات اللبنانية، رفضا لقرارات الحكومة المتعلقة بحصر السلاح بيد الدولة.",
+      "link": "https://www.skynewsarabia.com/middle-east/1914012-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%B9%D8%A7%D9%88%D8%AF-%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%88%D9%8A%D8%AA%D9%88%D8%B9%D8%AF-%D8%A8%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF",
+      "image": "https://images.skynewsarabia.com/images/v1/2026/12/27/1914011/800/450/1-1914011.jpg",
+      "source": "سكاي نيوز عربية",
+      "sourceId": "skyar",
+      "category": "politics",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T19:37:37.000Z",
+      "breaking": true,
+      "weight": 9,
+      "score": 207
+    },
+    {
+      "id": "1l7dnw1",
+      "lang": "en",
+      "title": "Ulster beat Connacht in festive derby to extend run",
+      "summary": "Resurgent Ulster continue their winning run as they come from behind to secure a bonus-point win over Connacht in an entertaining United Rugby Championship derby at Affidea Stadium.",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cxzddln95vn7o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1409/live/67da8f20-022c-11f2-aeba-030c511b719f.jpg",
+      "source": "BBC Sport",
+      "sourceId": "bbc-sport",
+      "category": "tech",
+      "region": "europe",
+      "publishedAt": "2026-12-27T19:35:56.000Z",
+      "breaking": false,
+      "weight": 6,
+      "score": 135
+    },
+    {
+      "id": "iy0t0g",
+      "lang": "en",
+      "title": "Tributes to men killed in Christmas Day house fire",
+      "summary": "Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.",
+      "link": "https://www.bbc.co.uk/news/articles/c68005drrme8o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/63d3/live/602c88c0-022a-11f2-9eef-01f5550737bf.jpg",
+      "source": "BBC News",
+      "sourceId": "bbc-top",
+      "category": "tech",
+      "region": "europe",
+      "publishedAt": "2026-12-27T19:27:49.000Z",
+      "breaking": true,
+      "weight": 10,
+      "score": 211
+    },
+    {
+      "id": "1538hvp",
+      "lang": "en",
+      "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+      "summary": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
+      "image": "",
+      "source": "Al Jazeera",
+      "sourceId": "aj-en",
+      "category": "world",
+      "region": "africa",
+      "publishedAt": "2026-12-27T19:27:35.000Z",
+      "breaking": true,
+      "weight": 9,
+      "score": 189
+    },
+    {
+      "id": "1u97z8t",
+      "lang": "en",
+      "title": "Are plastic-free coffee pods better for the planet or just marketing?",
+      "summary": "Coffee companies are swapping out plastic pods for biodegradable ones. But research shows that packaging accounts for only about 10% of coffee's climate footprint. The bigger impact comes long before the brew.",
+      "link": "https://www.dw.com/en/are-plastic-free-coffee-pods-better-for-the-planet-or-just-marketing/a-79983624?maca=en-rss-en-all-1573-rdf",
+      "image": "",
+      "source": "DW",
+      "sourceId": "dw-en",
+      "category": "business",
+      "region": "europe",
+      "publishedAt": "2026-12-27T19:25:00.000Z",
+      "breaking": false,
+      "weight": 7,
+      "score": 121
+    },
+    {
+      "id": "14i477t",
+      "lang": "en",
+      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+      "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+      "image": "",
+      "source": "Al Jazeera",
+      "sourceId": "aj-en",
+      "category": "tech",
+      "region": "americas",
+      "publishedAt": "2026-12-27T19:20:39.000Z",
+      "breaking": true,
+      "weight": 9,
+      "score": 188
+    },
+    {
+      "id": "5tv7d2",
+      "lang": "en",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+      "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
+      "source": "BBC News",
+      "sourceId": "bbc-top",
+      "category": "tech",
+      "region": "europe",
+      "publishedAt": "2026-12-27T19:16:26.000Z",
+      "breaking": true,
+      "weight": 10,
+      "score": 210
+    },
+    {
+      "id": "qse461",
+      "lang": "en",
+      "title": "Pochettino 'so happy' with win over Forest",
+      "summary": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take \"one step forward\" following a 2-0 win over Nottingham Forest at Old Trafford.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d1ca/live/d7740900-0228-11f2-857b-116d6e26972c.jpg",
+      "source": "BBC Sport",
+      "sourceId": "bbc-sport",
+      "category": "sports",
+      "region": "europe",
+      "publishedAt": "2026-12-27T19:14:52.000Z",
+      "breaking": false,
+      "weight": 6,
+      "score": 134
+    },
+    {
+      "id": "e2ywfs",
+      "lang": "ar",
+      "title": "راهن على ضرب إيران.. ضابط إسرائيلي أمام القضاء بتهم خطيرة",
+      "summary": "قدمت النيابة العامة الإسرائيلية، الأحد، لائحة اتهام إلى محكمة الصلح في تل أبيب ضد ضابط احتياط برتبة رائد في سلاح الجو، بتهمتي الاحتيال وخيانة الأمانة.",
+      "link": "https://www.skynewsarabia.com/world/1913996-%D8%B1%D8%A7%D9%87%D9%86-%D8%B6%D8%B1%D8%A8-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%B6%D8%A7%D8%A8%D8%B7-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D8%A8%D8%AA%D9%87%D9%85-%D8%AE%D8%B7%D9%8A%D8%B1%D8%A9",
+      "image": "https://images.skynewsarabia.com/images/v1/2026/12/27/1913995/800/450/1-1913995.jpg",
+      "source": "سكاي نيوز عربية",
+      "sourceId": "skyar",
+      "category": "world",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T19:12:00.000Z",
+      "breaking": true,
+      "weight": 9,
+      "score": 206
+    },
+    {
+      "id": "17q1sqs",
+      "lang": "en",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+      "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg",
+      "source": "BBC News",
+      "sourceId": "bbc-top",
+      "category": "tech",
+      "region": "europe",
+      "publishedAt": "2026-12-27T19:07:14.000Z",
+      "breaking": false,
+      "weight": 10,
+      "score": 150
+    },
+    {
+      "id": "10uhpt2",
+      "lang": "en",
+      "title": "Inside the student movement reshaping Serbia",
+      "summary": "Serbians voted for a new president this Sunday, two months after a student-backed movement swept to victory in parliamentary elections. What is it that made their campaign work? For more, FRANCE 24 spoke to political consultant Dušan Milenković.",
+      "link": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
+      "image": "https://s.france24.com/media/display/3883c1f4-0224-11f2-b274-b345180e84f4/w:1024/p:16x9/EN-20261227-190101-190916-CS.jpg",
+      "source": "France 24",
+      "sourceId": "f24-en",
+      "category": "tech",
+      "region": "europe",
+      "publishedAt": "2026-12-27T19:06:15.000Z",
+      "breaking": false,
+      "weight": 8,
+      "score": 142
+    },
+    {
+      "id": "szndec",
+      "lang": "en",
+      "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
+      "summary": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
+      "link": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
+      "image": "",
+      "source": "Al Jazeera",
+      "sourceId": "aj-en",
+      "category": "sports",
+      "region": "americas",
+      "publishedAt": "2026-12-27T19:04:23.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 128
+    },
+    {
+      "id": "2ec9nk",
+      "lang": "ar",
+      "title": "ليلة موسيقية تتحول إلى كارثة تودي بحياة 21 شخصاً في الكاميرون",
+      "summary": "كان يُفترَض أن يكون حفل يولاندا الخامس بين ثماني حفلات مُباعة التذاكر، ضِمن جولة أفريقية يروّج من خلالها نجم الراب الفرنسي تياكولا لألبومه الأخير...",
+      "link": "https://www.bbc.com/arabic/articles/crz66pg3257qo",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/81e1/live/b36aafc0-021c-11f2-bd56-651598cca0c5.png",
+      "source": "BBC عربي",
+      "sourceId": "bbc-ar",
+      "category": "culture",
+      "region": "africa",
+      "publishedAt": "2026-12-27T19:04:21.000Z",
+      "breaking": false,
+      "weight": 7,
+      "score": 138
+    },
+    {
+      "id": "k1db6y",
+      "lang": "ar",
+      "title": "السودان يصنف إثيوبيا \"دولة معتدية\" وآلاف السكان يفرون مع اشتداد المعارك قرب الحدود",
+      "summary": "دفعت المعارك المتواصلة قرب الحدود مع إثيوبيا آلاف السودانيين إلى مغادرة مدنهم وقراهم شرق البلاد خشية تمدد القتال، حيث أعلن الجيش السوداني أنه تصدى لهجوم شنته قوات الدعم السريع انطلاقا من الأراضي الإثيوبية، وذلك في ولاية القضارف المتاخمة لإثيوبيا. وعلى الرغم من نفي أديس أبابا توفير أي دعم لقوات…",
+      "link": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261227-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%AF%D9%82%D9%84%D9%88-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D8%AD%D9%85%D9%8A%D8%AF%D8%AA%D9%8A-%D9%86%D8%B2%D9%88%D8%AD-%D8%A7%D9%84%D8%B3%D9%83%D8%A7%D9%86-%D9%81%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B1%D9%83-%D8%A7%D9%84%D8%A8%D8%B1%D9%87%D8%A7%D9%86-%D8%A7%D9%84%D8%AD%D8%AF%D9%88%D8%AF",
+      "image": "https://s.france24.com/media/display/e68505d2-0225-11f2-96bb-dda51d11c6f2/w:1024/p:16x9/AP26342646389150.jpg",
+      "source": "فرانس 24",
+      "sourceId": "f24-ar",
+      "category": "world",
+      "region": "africa",
+      "publishedAt": "2026-12-27T18:58:10.000Z",
+      "breaking": false,
+      "weight": 8,
+      "score": 142
+    },
+    {
+      "id": "wevo8l",
+      "lang": "ar",
+      "title": "رسالة من واشنطن لطهران لعقد محادثات مباشرة..وهكذا علقت إيران",
+      "summary": "قال مسؤول إيراني كبير، الأحد، ‌إن الولايات المتحدة ‌طلبت ‌من طهران عبر ‌رسالة ‌أرسلتها ⁠في وقت سابق من شهر ديسمبر الجاري، إجراء محادثات ⁠مباشرة.",
+      "link": "https://www.skynewsarabia.com/middle-east/1914008-%D8%B1%D8%B3%D8%A7%D9%84%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%84%D8%B7%D9%87%D8%B1%D8%A7%D9%86-%D9%84%D8%B9%D9%82%D8%AF-%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A7%D8%AA-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A9-%D9%88%D9%87%D9%83%D8%B0%D8%A7-%D8%B9%D9%84%D9%82%D8%AA-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86",
+      "image": "https://images.skynewsarabia.com/images/v1/2026/12/27/1914007/800/450/1-1914007.jpg",
+      "source": "سكاي نيوز عربية",
+      "sourceId": "skyar",
+      "category": "world",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T18:53:20.000Z",
+      "breaking": true,
+      "weight": 9,
+      "score": 206
+    },
+    {
+      "id": "s62q1e",
+      "lang": "ar",
+      "title": "السودان يتهم إثيوبيا بالاعتداء ودول عربية وإسلامية تحذر من تصعيد خطير",
+      "summary": "مع تصاعد المعارك على الحدود الشرقية للسودان، أعربت ست دول عربية وإسلامية عن قلقها إزاء التطورات، فيما اعتبر السودان إثيوبيا \"دولة معتدية\". تزامن هذا مع تحذير الأمم المتحدة من نزوح آلاف المدنيين جراء اشتداد القتال.",
+      "link": "https://www.dw.com/ar/السودان-يتهم-إثيوبيا-بالاعتداء-ودول-عربية-وإسلامية-تحذر-من-تصعيد-خطير/a-80301717?maca=ara-rss-ar-all-1125-rdf",
+      "image": "",
+      "source": "DW عربية",
+      "sourceId": "dw-ar",
+      "category": "world",
+      "region": "africa",
+      "publishedAt": "2026-12-27T18:48:00.000Z",
+      "breaking": false,
+      "weight": 6,
+      "score": 115
+    },
+    {
+      "id": "h0rjp",
+      "lang": "en",
+      "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
+      "summary": "Rival protesters have mobilised in Bangladesh as Sheikh Hasina plans to return from exile in India.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
+      "image": "",
+      "source": "Al Jazeera",
+      "sourceId": "aj-en",
+      "category": "world",
+      "region": "asia",
+      "publishedAt": "2026-12-27T18:46:51.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 127
+    },
+    {
+      "id": "1tr3rb2",
+      "lang": "ar",
+      "title": "ترامب يتجه لحظر تحويل الأموال من أميركا إلى الصومال",
+      "summary": "أعلن الرئيس الأميركي دونالد ترامب، الأحد، عزمه إصدار أمر تنفيذي قريبا يحظر تحويل الأموال من الولايات المتحدة إلى الصومال، مبررا هذه الخطوة باعتبارات تتعلق بالأمن القومي الأميركي.",
+      "link": "https://www.skynewsarabia.com/world/1914004-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AA%D8%AC%D9%87-%D9%84%D8%AD%D8%B8%D8%B1-%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D9%85%D9%88%D8%A7%D9%84-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%A7%D9%84%D8%B5%D9%88%D9%85%D8%A7%D9%84",
+      "image": "https://images.skynewsarabia.com/images/v1/2026/12/27/1914003/800/450/1-1914003.jpg",
+      "source": "سكاي نيوز عربية",
+      "sourceId": "skyar",
+      "category": "politics",
+      "region": "americas",
+      "publishedAt": "2026-12-27T18:30:32.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 145
+    },
+    {
+      "id": "1cfjwu",
+      "lang": "en",
+      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+      "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg",
+      "source": "BBC News",
+      "sourceId": "bbc-top",
+      "category": "tech",
+      "region": "americas",
+      "publishedAt": "2026-12-27T18:24:04.000Z",
+      "breaking": false,
+      "weight": 10,
+      "score": 149
+    },
+    {
+      "id": "qfxejn",
+      "lang": "en",
+      "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+      "summary": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9c03/live/7af7cf20-021b-11f2-bd56-651598cca0c5.jpg",
+      "source": "BBC News",
+      "sourceId": "bbc-top",
+      "category": "politics",
+      "region": "europe",
+      "publishedAt": "2026-12-27T18:22:24.000Z",
+      "breaking": false,
+      "weight": 10,
+      "score": 148
+    },
+    {
+      "id": "1vwjzfd",
+      "lang": "ar",
+      "title": "احتجاجات تل أبيب تتصاعد.. 100 معتقل وعشرات المصابين",
+      "summary": "أعلنت الشرطة الإسرائيلية الأحد اعتقال 100 شخص وإصابة 31 من عناصرها في أعمال شغب على تظاهرة في تل أبيب ضد حكومة رئيس الوزراء غادي آيزنكوت، هي الثالثة منذ توليه السلطة في وقت سابق من هذا الشهر.",
+      "link": "https://www.skynewsarabia.com/world/1913999-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%AA%D9%84-%D8%A3%D8%A8%D9%8A%D8%A8-%D8%AA%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-100-%D9%85%D8%B9%D8%AA%D9%82%D9%84-%D9%88%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D9%86",
+      "image": "https://images.skynewsarabia.com/images/v1/2026/12/27/1913998/800/450/1-1913998.jpg",
+      "source": "سكاي نيوز عربية",
+      "sourceId": "skyar",
+      "category": "world",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T18:21:41.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 144
+    },
+    {
+      "id": "11ts2yd",
+      "lang": "en",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
+      "source": "BBC News",
+      "sourceId": "bbc-top",
+      "category": "tech",
+      "region": "europe",
+      "publishedAt": "2026-12-27T18:18:37.000Z",
+      "breaking": false,
+      "weight": 10,
+      "score": 148
+    },
+    {
+      "id": "1j8hso2",
+      "lang": "en",
+      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+      "summary": "Joao Pedro marked his Chelsea return after two months out with a goal.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2dc1/live/fce56440-0214-11f2-bd56-651598cca0c5.jpg",
+      "source": "BBC Sport",
+      "sourceId": "bbc-sport",
+      "category": "sports",
+      "region": "europe",
+      "publishedAt": "2026-12-27T18:07:23.000Z",
+      "breaking": false,
+      "weight": 6,
+      "score": 132
+    },
+    {
+      "id": "1ckxpfg",
+      "lang": "en",
+      "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+      "summary": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+      "image": "",
+      "source": "Al Jazeera",
+      "sourceId": "aj-en",
+      "category": "tech",
+      "region": "africa",
+      "publishedAt": "2026-12-27T18:04:36.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 126
+    },
+    {
+      "id": "2rqnfj",
+      "lang": "ar",
+      "title": "إمام عاشور إلى الدوري السعودي؟.. الأهلي يوضح",
+      "summary": "ردّ الأهلي المصري ببيان رسمي، الأحد، على الأنباء المتداولة بشأن انتقال لاعب النادي إمام عاشور إلى الدوري السعودي.",
+      "link": "https://www.skynewsarabia.com/sport/1913979-%D8%A5%D9%85%D8%A7%D9%85-%D8%B9%D8%A7%D8%B4%D9%88%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D9%88%D8%B6%D8%AD",
+      "image": "https://images.skynewsarabia.com/images/v1/2026/12/27/1913974/800/450/1-1913974.jpg",
+      "source": "سكاي نيوز عربية",
+      "sourceId": "skyar",
+      "category": "sports",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T18:01:55.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 144
+    },
+    {
+      "id": "1n7jw59",
+      "lang": "en",
+      "title": "Ebola cases soar to 14,000 in DR Congo",
+      "summary": "A sharp surge from the previous day's numbers and the latest in the country's fastest-growing Ebola outbreak.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
+      "image": "",
+      "source": "Al Jazeera",
+      "sourceId": "aj-en",
+      "category": "world",
+      "region": "americas",
+      "publishedAt": "2026-12-27T18:01:45.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 126
+    },
+    {
+      "id": "1h43ix0",
+      "lang": "en",
+      "title": "Rare The Hobbit book found in charity shop sells for £5,200",
+      "summary": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
+      "link": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a7d4/live/9cd24c30-0200-11f2-83aa-1be806eb3ef7.jpg",
+      "source": "BBC News",
+      "sourceId": "bbc-top",
+      "category": "culture",
+      "region": "europe",
+      "publishedAt": "2026-12-27T18:01:34.000Z",
+      "breaking": false,
+      "weight": 10,
+      "score": 148
+    },
+    {
+      "id": "jl6gdk",
+      "lang": "en",
+      "title": "Helicopter crash in Nepal kills all four on board",
+      "summary": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+      "image": "",
+      "source": "Al Jazeera",
+      "sourceId": "aj-en",
+      "category": "tech",
+      "region": "asia",
+      "publishedAt": "2026-12-27T17:59:10.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 126
+    },
+    {
+      "id": "107gcen",
+      "lang": "en",
+      "title": "Exeter seal dramatic win over Saracens in Prem",
+      "summary": "Exeter score a late penalty to hold on as they beat Saracens 20-19 in a dramatic Prem encounter.",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3q01gq9o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d2ab/live/9fbc7c60-0217-11f2-bd56-651598cca0c5.jpg",
+      "source": "BBC Sport",
+      "sourceId": "bbc-sport",
+      "category": "sports",
+      "region": "europe",
+      "publishedAt": "2026-12-27T17:58:20.000Z",
+      "breaking": false,
+      "weight": 6,
+      "score": 132
+    },
+    {
+      "id": "1vyhlzi",
+      "lang": "en",
+      "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+      "summary": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
+      "link": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+      "image": "",
+      "source": "Al Jazeera",
+      "sourceId": "aj-en",
+      "category": "sports",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T17:54:48.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 126
+    },
+    {
+      "id": "reap5b",
+      "lang": "ar",
+      "title": "زيلينسكي يعلن سابقة عسكرية في الحرب مع روسيا",
+      "summary": "قال الرئيس الأوكراني فولوديمير زيلينسكي اليوم الأحد إن قوات بلاده قصفت مصنعا روسيا ينتج مكونات ⁠الصواريخ خلال الليل باستخدام تقنيات صواريخ محلية الصنع فقط، مشيدا بأول مرة تُنفذ فيها مثل هذه العملية في الحرب المستمرة منذ نحو خمس سنوات.",
+      "link": "https://www.skynewsarabia.com/world/1913983-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%B3%D8%A7%D8%A8%D9%82%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7",
+      "image": "https://images.skynewsarabia.com/images/v1/2026/12/27/1913982/800/450/1-1913982.JPG",
+      "source": "سكاي نيوز عربية",
+      "sourceId": "skyar",
+      "category": "politics",
+      "region": "europe",
+      "publishedAt": "2026-12-27T17:53:35.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 144
+    },
+    {
+      "id": "r9go8h",
+      "lang": "en",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+      "source": "BBC News",
+      "sourceId": "bbc-top",
+      "category": "politics",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T17:51:10.000Z",
+      "breaking": false,
+      "weight": 10,
+      "score": 147
+    },
+    {
+      "id": "mf6vfz",
+      "lang": "en",
+      "title": "South Africa apology after Markram's bat hits fan",
+      "summary": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a8cc/live/6d5379f0-0216-11f2-bd56-651598cca0c5.jpg",
+      "source": "BBC Sport",
+      "sourceId": "bbc-sport",
+      "category": "tech",
+      "region": "europe",
+      "publishedAt": "2026-12-27T17:50:43.000Z",
+      "breaking": false,
+      "weight": 6,
+      "score": 131
+    },
+    {
+      "id": "etrrl5",
+      "lang": "en",
+      "title": "US northeast braces for another powerful winter storm",
+      "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+      "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/78dc/live/c4598b20-0218-11f2-bd56-651598cca0c5.jpg",
+      "source": "BBC News",
+      "sourceId": "bbc-top",
+      "category": "world",
+      "region": "americas",
+      "publishedAt": "2026-12-27T17:48:06.000Z",
+      "breaking": false,
+      "weight": 10,
+      "score": 147
+    },
+    {
+      "id": "1g3xc0v",
+      "lang": "ar",
+      "title": "العراق: كيف يمكن احتواء التصعيد الجاري بين الحكومة وكتائب حزب الله؟",
+      "summary": "أعلن مكتب القائد العام للقوات المسلحة العراقية، السبت 26 ديسمبر/كانون الأول 2026، رفع درجة الإنذار ومستوى الاستعداد القتالي إلى أقصى مستوياتهما في عموم البلاد، في أعقاب تهديدات أطلقتها كتائب حزب الله العراقية، طالت السفارة الأمريكية في بغداد ومصالح اقتصادية مرتبطة برئيس الوزراء العراقي، علي الزيدي.",
+      "link": "https://www.bbc.com/arabic/articles/c6rmm7vn7elko",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/277c/live/b576eff0-021b-11f2-83aa-1be806eb3ef7.jpg",
+      "source": "BBC عربي",
+      "sourceId": "bbc-ar",
+      "category": "business",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T17:43:40.000Z",
+      "breaking": false,
+      "weight": 7,
+      "score": 135
+    },
+    {
+      "id": "1xqjb5h",
+      "lang": "en",
+      "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+      "summary": "Ukrainian President Volodymyr Zelenskyy said Sunday's attack was the first time Ukraine had struck Russia using only domestically-built missile and ballistic technologies.",
+      "link": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
+      "image": "",
+      "source": "DW",
+      "sourceId": "dw-en",
+      "category": "tech",
+      "region": "europe",
+      "publishedAt": "2026-12-27T17:38:00.000Z",
+      "breaking": false,
+      "weight": 7,
+      "score": 117
+    },
+    {
+      "id": "1qogqs9",
+      "lang": "ar",
+      "title": "وفاء لا تغيره السنوات.. هكذا استقبلت جماهير تشيلسي فرانك لامبارد \"مدرب الخصم\"",
+      "summary": "يشاء القدر أن يجمع بعض الأساطير بفرقهم السابقة، ما يمنح الفرصة للجماهير لرد الاعتبار لنجومهم السابقين، ولتقديم لفتة رمزية لهم.",
+      "link": "https://www.aljazeera.net/sport/2026/12/27/%d9%81%d8%b1%d8%a7%d9%86%d9%83-%d9%84%d8%a7%d9%85%d8%a8%d8%a7%d8%b1%d8%af-%d9%83%d9%88%d9%81%d9%86%d8%aa%d8%b1%d9%8a-%d8%ac%d9%85%d8%a7%d9%87%d9%8a%d8%b1-%d8%aa%d8%b4%d9%8a%d9%84%d8%b3%d9%8a?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "sports",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T17:30:00.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 125
+    },
+    {
+      "id": "1jwmng4",
+      "lang": "ar",
+      "title": "أكسيوس: واشنطن طلبت من طهران إجراء مفاوضات مباشرة لتفادي استئناف الحرب",
+      "summary": "كشف موقع أكسيوس أن جيه دي فانس، نائب الرئيس الأمريكي، ووزير الخزانة سكوت بيسنت بعثا رسالة إلى طهران اقترحا فيها إجراء مفاوضات مباشرة دون وسطاء لتفادي استئناف الحرب.",
+      "link": "https://www.aljazeera.net/news/2026/12/27/%d8%a3%d9%83%d8%b3%d9%8a%d9%88%d8%b3-%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%b7%d9%84%d8%a8%d8%aa-%d9%85%d9%86-%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "politics",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T17:29:17.000Z",
+      "breaking": true,
+      "weight": 9,
+      "score": 185
+    },
     {
       "id": "l3vds6",
       "lang": "ar",
@@ -140,23 +972,7 @@
       "publishedAt": "2026-12-27T17:26:16.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 142
-    },
-    {
-      "id": "1jkx6y",
-      "lang": "en",
-      "title": "'Horrified' and resentful - how Putin's KGB past tells us what he might do next",
-      "summary": "",
-      "link": "https://news.sky.com/story/from-spy-to-president-how-putins-kgb-past-may-have-shaped-his-mindset-13627899",
-      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-putin-kgb_7441432.jpg?20261225215500",
-      "source": "Sky News",
-      "sourceId": "sky-en",
-      "category": "world",
-      "region": "americas",
-      "publishedAt": "2026-12-27T17:26:00.000Z",
-      "breaking": true,
-      "weight": 8,
-      "score": 206
+      "score": 135
     },
     {
       "id": "elzpbw",
@@ -172,7 +988,7 @@
       "publishedAt": "2026-12-27T17:16:53.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 137
+      "score": 130
     },
     {
       "id": "3s85rq",
@@ -186,9 +1002,9 @@
       "category": "world",
       "region": "middle-east",
       "publishedAt": "2026-12-27T17:13:52.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 9,
-      "score": 209
+      "score": 142
     },
     {
       "id": "lw8ou",
@@ -204,7 +1020,23 @@
       "publishedAt": "2026-12-27T17:10:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 123
+      "score": 116
+    },
+    {
+      "id": "10pi4qs",
+      "lang": "ar",
+      "title": "هجوم بالمسيّرات على معسكر للمعارضة الإيرانية في كردستان العراق",
+      "summary": "قال قيادي في حزب الحرية الكردستاني الإيراني المعارض، للجزيرة، إن 6 مسيّرات استهدفت مقارّهم في إقليم كردستان العراق انطلاقا من مدينة بيران شهر الإيرانية.",
+      "link": "https://www.aljazeera.net/news/2026/12/27/%d9%85%d8%b3%d9%8a%d8%b1%d8%a7%d8%aa-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d9%85%d8%b9%d8%b3%d9%83%d8%b1%d8%a7-%d9%84%d9%84%d9%85%d8%b9%d8%a7%d8%b1%d8%b6%d8%a9?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "sports",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T17:09:38.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 124
     },
     {
       "id": "sjbmkt",
@@ -218,9 +1050,25 @@
       "category": "tech",
       "region": "europe",
       "publishedAt": "2026-12-27T17:00:00.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 9,
-      "score": 191
+      "score": 124
+    },
+    {
+      "id": "oz1gmk",
+      "lang": "ar",
+      "title": "لاعبو الرجاء وأمل تيزنيت يؤدون الصلاة في ملعب البشير قبل صافرة البداية (فيديو)",
+      "summary": "تداولت حسابات مغربية على مواقع التواصل الاجتماعي، اليوم الأحد، مشاهد للاعبي فريقي الرجاء الرياضي وأمل تيزنيت وهم يؤدون الصلاة جماعة داخل ملعب البشير بمدينة المحمدية.",
+      "link": "https://www.aljazeera.net/sport/2026/12/27/%d8%b5%d9%84%d8%a7%d8%a9-%d9%84%d8%a7%d8%b9%d8%a8%d9%88%d9%86-%d8%a7%d9%84%d8%b1%d8%ac%d8%a7%d8%a1-%d8%a3%d9%85%d9%84-%d8%aa%d9%8a%d8%b2%d9%86%d9%8a%d8%aa?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "sports",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 124
     },
     {
       "id": "t9kil0",
@@ -236,7 +1084,39 @@
       "publishedAt": "2026-12-27T17:00:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 119
+      "score": 112
+    },
+    {
+      "id": "rj01dn",
+      "lang": "ar",
+      "title": "\"دعمنا لفلسطين لن يتغير\".. استقبال سفيرة إسرائيل الجديدة يثير جدلا في السنغال",
+      "summary": "انتقد صحفيون وناشطون سنغاليون على منصات التواصل الاجتماعي تسلم الرئيس السنغالي أوراق اعتماد السفيرة الإسرائيلية الجديدة في داكار، وسط مطالب بطردها احتجاجا على حرب الإبادة التي شنتها إسرائيل على غزة.",
+      "link": "https://www.aljazeera.net/news/2026/12/27/%d8%af%d8%b9%d9%85%d9%86%d8%a7-%d9%84%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86-%d9%84%d9%86-%d9%8a%d8%aa%d8%ba%d9%8a%d8%b1-%d8%a7%d8%b3%d8%aa%d9%82%d8%a8%d8%a7%d9%84-%d8%b3%d9%81%d9%8a%d8%b1%d8%a9?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "politics",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T16:52:40.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 124
+    },
+    {
+      "id": "1tgkdu3",
+      "lang": "ar",
+      "title": "مع استمرار الحصار.. غزيون يلجؤون إلى بدائل محلية للأدوية",
+      "summary": "بسبب نقص الأدوية وارتفاع أسعارها في غزة، لجأ فلسطينيون إلى الأعشاب لتخفيف آلامهم، وسط استمرار الحصار وتراجع الخدمات الصحية، خاصة مع عجز في الأدوية بلغ 45% وفي المستهلكات الطبية 56%.",
+      "link": "https://www.aljazeera.net/politics/2026/12/27/%d8%ba%d8%b2%d8%a9-%d8%b9%d9%84%d8%a7%d8%ac-%d8%a8%d8%a7%d9%84%d8%a3%d8%b9%d8%b4%d8%a7%d8%a8-%d9%86%d9%82%d8%b5-%d8%a7%d9%84%d8%a3%d8%af%d9%88%d9%8a%d8%a9-%d8%a3%d9%85%d8%b1%d8%a7%d8%b6?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "world",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T16:50:44.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 123
     },
     {
       "id": "1eulf11",
@@ -245,14 +1125,14 @@
       "summary": "Norway's Cor Dekker produces a brilliant display to shock 17th seed Kevin Doets and reach the last 16 of the World Darts Championship.",
       "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8469/live/1f2039b0-020e-11f2-b462-6bbda1ac84cb.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-top",
+      "source": "BBC Sport",
+      "sourceId": "bbc-sport",
       "category": "culture",
       "region": "europe",
       "publishedAt": "2026-12-27T16:48:58.000Z",
-      "breaking": true,
-      "weight": 10,
-      "score": 213
+      "breaking": false,
+      "weight": 6,
+      "score": 129
     },
     {
       "id": "14adlj0",
@@ -266,9 +1146,9 @@
       "category": "sports",
       "region": "middle-east",
       "publishedAt": "2026-12-27T16:45:25.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 9,
-      "score": 208
+      "score": 141
     },
     {
       "id": "16hcmy3",
@@ -284,23 +1164,39 @@
       "publishedAt": "2026-12-27T16:44:22.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 122
+      "score": 115
     },
     {
-      "id": "110wu5t",
-      "lang": "en",
-      "title": "Two police motorcyclists seriously injured in M40 crash",
-      "summary": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/973e/live/c6070a80-020c-11f2-8da9-0d258fad57f6.png",
-      "source": "BBC News",
-      "sourceId": "bbc-top",
+      "id": "11vhtjt",
+      "lang": "ar",
+      "title": "أرباح شركات السيارات الصينية تهبط 28.5% رغم تجاوز الصادرات 10 ملايين سيارة لأول مرة",
+      "summary": "تراجعت أرباح شركات السيارات الصينية 28.5% خلال أول 11 شهرا من عام 2026، رغم ارتفاع الصادرات بأكثر من 62% وتجاوزها 10 ملايين سيارة لأول مرة، بفعل ضعف الطلب المحلي وحرب الأسعار.",
+      "link": "https://www.aljazeera.net/ebusiness/2026/12/27/%d8%a3%d8%b1%d8%a8%d8%a7%d8%ad-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d9%8a%d9%86%d9%8a%d8%a9-%d8%aa%d9%87%d8%a8%d8%b7-28-5?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
       "category": "world",
-      "region": "europe",
-      "publishedAt": "2026-12-27T16:41:18.000Z",
+      "region": "asia",
+      "publishedAt": "2026-12-27T16:43:05.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 123
+    },
+    {
+      "id": "3d27yv",
+      "lang": "ar",
+      "title": "عاجل | مسؤول عراقي رفيع للجزيرة: عملية جهاز مكافحة الإرهاب السبت أسفرت عن اعتقال 14 شخصية من كتائب حزب الله ببغداد",
+      "summary": "التفاصيل بعد قليل..",
+      "link": "https://www.aljazeera.net/news/2026/12/27/%d8%b9%d8%a7%d8%ac%d9%84-%d9%85%d8%b3%d8%a4%d9%88%d9%84-%d8%b9%d8%b1%d8%a7%d9%82%d9%8a-%d8%b1%d9%81%d9%8a%d8%b9-%d9%84%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d8%b9%d9%85%d9%84%d9%8a%d8%a9?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "world",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T16:40:42.000Z",
       "breaking": true,
-      "weight": 10,
-      "score": 212
+      "weight": 9,
+      "score": 183
     },
     {
       "id": "1icpyrq",
@@ -316,7 +1212,7 @@
       "publishedAt": "2026-12-27T16:40:24.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 140
+      "score": 133
     },
     {
       "id": "1ayh2u9",
@@ -330,9 +1226,25 @@
       "category": "tech",
       "region": "europe",
       "publishedAt": "2026-12-27T16:40:12.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 10,
-      "score": 212
+      "score": 145
+    },
+    {
+      "id": "18ykyhg",
+      "lang": "ar",
+      "title": "نجمة رياضية مقابل جاسوس.. صفقة تبادلية بين روسيا والبرازيل",
+      "summary": "سلّمت البرازيل الجاسوس الروسي سيرغي تشيركاسوف إلى موسكو مقابل عودة نجمة كرة القدم الشاطئية ليتيسيا فيلار إلى البرازيل.",
+      "link": "https://www.aljazeera.net/sport/2026/12/27/%d9%84%d9%8a%d8%aa%d9%8a%d8%b3%d9%8a%d8%a7-%d9%81%d9%8a%d9%84%d8%a7%d8%b1-%d8%a5%d9%81%d8%b1%d8%a7%d8%ac-%d8%b3%d8%ac%d9%85-%d8%b1%d9%88%d8%b3%d9%8a%d8%a7?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "sports",
+      "region": "europe",
+      "publishedAt": "2026-12-27T16:38:27.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 123
     },
     {
       "id": "bwdgj4",
@@ -346,9 +1258,9 @@
       "category": "tech",
       "region": "europe",
       "publishedAt": "2026-12-27T16:36:01.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 9,
-      "score": 190
+      "score": 123
     },
     {
       "id": "590ekx",
@@ -362,14 +1274,14 @@
       "category": "world",
       "region": "middle-east",
       "publishedAt": "2026-12-27T16:31:03.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 9,
-      "score": 190
+      "score": 123
     },
     {
       "id": "1tvecki",
       "lang": "en",
-      "title": "Russian attacks kill at least 12 across Ukraine",
+      "title": "Russian attacks kill at least 13 across Ukraine",
       "summary": "Russia continues drone and aerial bomb attacks as Ukraine says it has struck a Russian missile components factory.",
       "link": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
       "image": "",
@@ -378,25 +1290,9 @@
       "category": "tech",
       "region": "europe",
       "publishedAt": "2026-12-27T16:30:35.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 9,
-      "score": 190
-    },
-    {
-      "id": "r9go8h",
-      "lang": "en",
-      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-top",
-      "category": "politics",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T16:28:24.000Z",
-      "breaking": true,
-      "weight": 10,
-      "score": 212
+      "score": 123
     },
     {
       "id": "ttu9vr",
@@ -410,9 +1306,9 @@
       "category": "world",
       "region": "middle-east",
       "publishedAt": "2026-12-27T16:23:35.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 9,
-      "score": 208
+      "score": 141
     },
     {
       "id": "hoh77y",
@@ -421,14 +1317,30 @@
       "summary": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
       "link": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ffbc/live/4b9963b0-0211-11f2-8da9-0d258fad57f6.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-top",
+      "source": "BBC Sport",
+      "sourceId": "bbc-sport",
       "category": "tech",
       "region": "europe",
       "publishedAt": "2026-12-27T16:20:12.000Z",
-      "breaking": true,
-      "weight": 10,
-      "score": 212
+      "breaking": false,
+      "weight": 6,
+      "score": 128
+    },
+    {
+      "id": "1trdd0h",
+      "lang": "ar",
+      "title": "الهاتف طرف ثالث في العلاقة.. كيف تهدد منصات التواصل الاجتماعي الحياة الزوجية؟",
+      "summary": "تؤثر وسائل التواصل الاجتماعي في العلاقات الزوجية بصورة مزدوجة؛ إذ قد تعزز التقارب والتواصل بين الزوجين، لكنها قد تتحول مع الإفراط في استخدامها إلى مصدر للغيرة والشك والمراقبة والخيانة الإلكترونية.",
+      "link": "https://www.aljazeera.net/family/2026/12/27/%d8%a7%d9%84%d9%87%d8%a7%d8%aa%d9%81-%d8%b7%d8%b1%d9%81-%d8%ab%d8%a7%d9%84%d8%ab-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d9%84%d8%a7%d9%82%d8%a9-%d9%83%d9%8a%d9%81-%d8%aa%d9%87%d8%af%d8%af?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "tech",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T16:20:04.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 122
     },
     {
       "id": "4pn6iu",
@@ -442,9 +1354,9 @@
       "category": "world",
       "region": "middle-east",
       "publishedAt": "2026-12-27T16:17:30.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 9,
-      "score": 189
+      "score": 122
     },
     {
       "id": "m4oqy2",
@@ -454,29 +1366,29 @@
       "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg",
       "source": "BBC News",
-      "sourceId": "bbc-top",
+      "sourceId": "bbc-world",
       "category": "tech",
       "region": "europe",
       "publishedAt": "2026-12-27T16:09:39.000Z",
-      "breaking": true,
-      "weight": 10,
-      "score": 211
+      "breaking": false,
+      "weight": 7,
+      "score": 132
     },
     {
-      "id": "11ts2yd",
-      "lang": "en",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-top",
-      "category": "tech",
-      "region": "europe",
-      "publishedAt": "2026-12-27T16:00:48.000Z",
-      "breaking": true,
-      "weight": 10,
-      "score": 211
+      "id": "9nyn8",
+      "lang": "ar",
+      "title": "صفحة دامية من التاريخ الأمريكي.. أحفاد الداكوتا يحيون ذكرى إعدام أجدادهم بأمر من لينكولن",
+      "summary": "يحيي أحفاد الداكوتا ذكرى إعدام 38 رجلا من أجدادهم بأمر من الرئيس الأمريكي أبراهام لينكولن عام 1862، في أكبر عملية إعدام جماعي في يوم واحد بتاريخ الولايات المتحدة.",
+      "link": "https://www.aljazeera.net/history/2026/12/27/%d8%b5%d9%81%d8%ad%d8%a9-%d8%af%d8%a7%d9%85%d9%8a%d8%a9-%d9%85%d9%86-%d8%a7%d9%84%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae-%d8%a7%d9%84%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a-%d8%a3%d8%ad%d9%81%d8%a7%d8%af?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "politics",
+      "region": "americas",
+      "publishedAt": "2026-12-27T16:00:33.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 122
     },
     {
       "id": "fvllry",
@@ -492,7 +1404,7 @@
       "publishedAt": "2026-12-27T15:59:07.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 143
+      "score": 136
     },
     {
       "id": "yjcs6t",
@@ -506,9 +1418,25 @@
       "category": "politics",
       "region": "europe",
       "publishedAt": "2026-12-27T15:57:52.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 9,
-      "score": 207
+      "score": 140
+    },
+    {
+      "id": "1rn5qcv",
+      "lang": "ar",
+      "title": "مانشستر يونايتد يتنفس الصعداء بفوز ثمين يخرجه من منطقة الهبوط (فيديو)",
+      "summary": "واجه مانشستر يونايتد المهدد بالهبوط فريق نوتنغهام فورست، وسط أجواء مشحونة بين الجماهير والإدارة وعدم الرضا عن أداء اللاعبين.",
+      "link": "https://www.aljazeera.net/sport/2026/12/27/%d9%85%d8%a7%d9%86%d8%b4%d8%b3%d8%aa%d8%b1-%d9%8a%d9%88%d9%86%d8%a7%d9%8a%d8%aa%d8%af-%d9%8a%d8%aa%d9%86%d9%81%d8%b3-%d8%a7%d9%84%d8%b5%d8%b9%d8%af%d8%a7%d8%a1-%d8%a8%d9%81%d9%88%d8%b2?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "sports",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T15:57:27.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 122
     },
     {
       "id": "tqwzs2",
@@ -522,9 +1450,41 @@
       "category": "world",
       "region": "middle-east",
       "publishedAt": "2026-12-27T15:55:58.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 9,
-      "score": 207
+      "score": 140
+    },
+    {
+      "id": "1b18l3f",
+      "lang": "ar",
+      "title": "عمر مرموش في عام 2026.. ضحية هالاند أم المونديال؟",
+      "summary": "تراجع مستوى عمر مرموش على نحو فرض نفسه على الأرقام التسويقية الخاصة بالمهاجم المصري الذي قدم إلى الدوري الإنجليزي بآمال كبيرة.",
+      "link": "https://www.aljazeera.net/sport/2026/12/27/%d8%b9%d9%85%d8%b1-%d9%85%d8%b1%d9%85%d9%88%d8%b4-%d9%81%d9%8a-2026-%d8%b6%d8%ad%d9%8a%d8%a9-%d9%87%d8%a7%d9%84%d8%a7%d9%86%d8%af-%d8%a3%d9%85?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "sports",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T15:55:23.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 122
+    },
+    {
+      "id": "pf91p5",
+      "lang": "en",
+      "title": "At least 21 die in stampede before rapper's concert, say authorities",
+      "summary": "At least 21 people have been killed in a stampede ahead of a concert in Cameroon’s capital, the country's prime minister's office has said.",
+      "link": "https://news.sky.com/story/at-least-21-die-in-stampede-before-rapper-tiakolas-stadium-concert-in-cameroon-authorities-say-13627876",
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-tiakola-cameroon-concert_7442547.jpg?20261227162918",
+      "source": "Sky News",
+      "sourceId": "sky-en",
+      "category": "tech",
+      "region": "africa",
+      "publishedAt": "2026-12-27T15:55:00.000Z",
+      "breaking": false,
+      "weight": 8,
+      "score": 136
     },
     {
       "id": "tokmkm",
@@ -533,14 +1493,14 @@
       "summary": "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/61fc/live/d4940440-020c-11f2-8da9-0d258fad57f6.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-top",
+      "source": "BBC Sport",
+      "sourceId": "bbc-sport",
       "category": "tech",
       "region": "europe",
       "publishedAt": "2026-12-27T15:54:26.000Z",
-      "breaking": true,
-      "weight": 10,
-      "score": 211
+      "breaking": false,
+      "weight": 6,
+      "score": 128
     },
     {
       "id": "vwwiq3",
@@ -556,7 +1516,7 @@
       "publishedAt": "2026-12-27T15:53:57.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 139
+      "score": 132
     },
     {
       "id": "1xusduh",
@@ -572,7 +1532,39 @@
       "publishedAt": "2026-12-27T15:53:39.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 143
+      "score": 136
+    },
+    {
+      "id": "1viryl0",
+      "lang": "ar",
+      "title": "أوكرانيا تعلن أول ضربة داخل روسيا بصواريخ محلية الصنع.. ماذا نعرف عن ترسانتها؟",
+      "summary": "استهداف أوكرانيا مصنعًا روسيًّا لإنتاج مكونات الصواريخ، معتمدة للمرة الأولى على تقنيات صواريخها المحلية، يعكس تنامي المنظومة الصاروخية لكييف، وتقليل اعتمادها على الأسلحة الغربية.",
+      "link": "https://www.aljazeera.net/news/2026/12/27/%d8%a3%d9%88%d9%83%d8%b1%d8%a7%d9%86%d9%8a%d8%a7-%d8%aa%d8%b9%d9%84%d9%86-%d8%a3%d9%88%d9%84-%d8%b6%d8%b1%d8%a8%d8%a9-%d8%af%d8%a7%d8%ae%d9%84-%d8%b1%d9%88%d8%b3%d9%8a%d8%a7?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "world",
+      "region": "europe",
+      "publishedAt": "2026-12-27T15:52:27.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 121
+    },
+    {
+      "id": "1kl447w",
+      "lang": "ar",
+      "title": "رحيل الفنان التشكيلي حسن الملا.. ذاكرة الريشة القطرية من الواقعية إلى التجريد",
+      "summary": "رحيل الفنان التشكيلي القطري حسن الملا، أحد مؤسسي الحركة الفنية والجمعية القطرية للفنون التشكيلية، ومراحل تطوره الأسلوبي.",
+      "link": "https://www.aljazeera.net/culture/2026/12/27/%d8%b1%d8%ad%d9%8a%d9%84-%d8%a7%d9%84%d9%81%d9%86%d8%a7%d9%86-%d8%a7%d9%84%d8%aa%d8%b4%d9%83%d9%8a%d9%84%d9%8a-%d8%ad%d8%b3%d9%86-%d8%a7%d9%84%d9%85%d9%84%d8%a7-%d8%b0%d8%a7%d9%83%d8%b1%d8%a9?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "culture",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T15:47:00.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 121
     },
     {
       "id": "j9qeny",
@@ -586,9 +1578,25 @@
       "category": "world",
       "region": "europe",
       "publishedAt": "2026-12-27T15:45:04.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 10,
-      "score": 210
+      "score": 143
+    },
+    {
+      "id": "89enht",
+      "lang": "ar",
+      "title": "هل تمهد تصريحات متقي للجزيرة لإنهاء التوتر بين أفغانستان وباكستان؟",
+      "summary": "تباينت آراء محللين سياسيين بشأن فرص استئناف الحوار بين أفغانستان وباكستان، عقب تصريحات وزير الخارجية الأفغاني للجزيرة، وسط خلافات أمنية وتاريخية وتداخلات إقليمية تزيد من تعقيدات الأزمة بين البلدين.",
+      "link": "https://www.aljazeera.net/video/behindthenews/2026/12/27/%d9%87%d9%84-%d8%aa%d9%85%d9%87%d8%af-%d8%aa%d8%b5%d8%b1%d9%8a%d8%ad%d8%a7%d8%aa-%d9%85%d8%aa%d9%82%d9%8a-%d9%84%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d9%84%d8%a5%d9%86%d9%87%d8%a7%d8%a1?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "politics",
+      "region": "asia",
+      "publishedAt": "2026-12-27T15:43:24.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 121
     },
     {
       "id": "4tnk6c",
@@ -604,7 +1612,23 @@
       "publishedAt": "2026-12-27T15:41:04.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 124
+      "score": 117
+    },
+    {
+      "id": "1l0brec",
+      "lang": "ar",
+      "title": "حين تسقط الريشة بثقل يشبهنا.. حوار مع تبارك الياسين عن الهامش والذاكرة",
+      "summary": "حوار مع الروائية الأردنية تبارك الياسين حول رواية «ثقل الريشة» ودور الفن التشكيلي والسخرية السوداء",
+      "link": "https://www.aljazeera.net/culture/2026/12/27/%d8%ad%d9%8a%d9%86-%d8%aa%d8%b3%d9%82%d8%b7-%d8%a7%d9%84%d8%b1%d9%8a%d8%b4%d8%a9-%d8%a8%d8%ab%d9%82%d9%84-%d9%8a%d8%b4%d8%a8%d9%87%d9%86%d8%a7-%d8%ad%d9%88%d8%a7%d8%b1-%d9%85%d8%b9?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "culture",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T15:40:00.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 121
     },
     {
       "id": "1mb91zw",
@@ -614,13 +1638,29 @@
       "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
       "source": "BBC News",
-      "sourceId": "bbc-world",
+      "sourceId": "bbc-top",
       "category": "culture",
       "region": "africa",
       "publishedAt": "2026-12-27T15:37:15.000Z",
       "breaking": false,
-      "weight": 7,
-      "score": 138
+      "weight": 10,
+      "score": 143
+    },
+    {
+      "id": "1qfvwbm",
+      "lang": "ar",
+      "title": "من \"الحاج أبو عيسى\" القيادي في حزب الله الذي اغتالته إسرائيل؟",
+      "summary": "قيادي عسكري في حزب الله، تدرّج في المناصب داخله، وتولى قيادة قوة الرضوان عام 2024، قبل تعيينه قائدا عسكريا عام 2025. أشرف على العمليات والتخطيط وإعادة بناء القدرات العسكرية.",
+      "link": "https://www.aljazeera.net/encyclopedia/2026/12/27/%d9%85%d9%86-%d8%a7%d9%84%d8%ad%d8%a7%d8%ac-%d8%a3%d8%a8%d9%88-%d8%b9%d9%8a%d8%b3%d9%89-%d8%a7%d9%84%d9%82%d9%8a%d8%a7%d8%af%d9%8a-%d9%81%d9%8a-%d8%ad%d8%b2%d8%a8-%d8%a7%d9%84%d9%84%d9%87?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "world",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T15:33:35.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 121
     },
     {
       "id": "118beyg",
@@ -636,7 +1676,23 @@
       "publishedAt": "2026-12-27T15:32:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 116
+      "score": 109
+    },
+    {
+      "id": "odpx68",
+      "lang": "ar",
+      "title": "من تطبيق سيغنال إلى إسقاط إف-15.. تقرير يكشف كواليس ارتباك أمريكي في سماء إيران",
+      "summary": "نشرت صحيفة نيويورك تايمز تقريرا عن تحقيق سري، أعدته مؤسسة بحثية مستقلة، يفيد بأن إخفاقات كبيرة رافقت أداء القوات الجوية الأمريكية في الحرب مع إيران.",
+      "link": "https://www.aljazeera.net/politics/2026/12/27/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%b3%d8%b1%d9%8a-%d9%8a%d9%83%d8%b4%d9%81-%d8%a3%d9%86-%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%ac%d9%88%d9%8a%d8%a9?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "tech",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T15:30:34.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 121
     },
     {
       "id": "1bux09z",
@@ -652,7 +1708,7 @@
       "publishedAt": "2026-12-27T15:29:51.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 138
+      "score": 131
     },
     {
       "id": "44abdg",
@@ -668,7 +1724,7 @@
       "publishedAt": "2026-12-27T15:26:40.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 142
+      "score": 135
     },
     {
       "id": "1hoxl1b",
@@ -684,7 +1740,7 @@
       "publishedAt": "2026-12-27T15:23:21.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 128
+      "score": 121
     },
     {
       "id": "z8ow0g",
@@ -700,7 +1756,7 @@
       "publishedAt": "2026-12-27T15:23:16.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 128
+      "score": 121
     },
     {
       "id": "d1z041",
@@ -716,7 +1772,7 @@
       "publishedAt": "2026-12-27T15:21:37.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 128
+      "score": 120
     },
     {
       "id": "q08ieq",
@@ -732,7 +1788,39 @@
       "publishedAt": "2026-12-27T15:14:10.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 149
+      "score": 142
+    },
+    {
+      "id": "1ac5ll5",
+      "lang": "ar",
+      "title": "لماذا نحتاج الإنسانيات في عصر الذكاء الاصطناعي؟ قراءة في الإبادة المعرفية",
+      "summary": "استدعاء مفهوم \"الإبادة المعرفية\" و\"الخط الهاوي\" لدى سانتوس لفهم ازدواجية المعايير في غزة، وأهمية الدفاع عن العلوم الإنسانية في عصر الذكاء الاصطناعي.",
+      "link": "https://www.aljazeera.net/culture/2026/12/27/%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d9%86%d8%ad%d8%aa%d8%a7%d8%ac-%d8%a7%d9%84%d8%a5%d9%86%d8%b3%d8%a7%d9%86%d9%8a%d8%a7%d8%aa-%d9%81%d9%8a-%d8%b9%d8%b5%d8%b1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "tech",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T15:11:00.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 120
+    },
+    {
+      "id": "smpz8m",
+      "lang": "ar",
+      "title": "إعلان السودان إثيوبيا \"دولة معتدية\".. أبعاد قانونية وعسكرية وجدل حول الأدلة والدوافع",
+      "summary": "يفتح إعلان السودان إثيوبيا \"دولة معتدية\" بابا لتبعات قانونية وعسكرية ودبلوماسية، قبيل جلسة طارئة لمجلس الأمن، وسط تباين تحليلي حول أدلة هجوم القلابات وتشكيك إثيوبي ودوافع التصعيد بالمنطقة.",
+      "link": "https://www.aljazeera.net/politics/2026/12/27/%d8%a5%d8%b9%d9%84%d8%a7%d9%86-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7-%d8%af%d9%88%d9%84%d8%a9-%d9%85%d8%b9%d8%aa%d8%af%d9%8a%d8%a9?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "politics",
+      "region": "africa",
+      "publishedAt": "2026-12-27T15:08:45.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 120
     },
     {
       "id": "5m5emo",
@@ -748,7 +1836,7 @@
       "publishedAt": "2026-12-27T15:06:02.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 127
+      "score": 120
     },
     {
       "id": "a20hh4",
@@ -764,7 +1852,39 @@
       "publishedAt": "2026-12-27T15:00:43.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 127
+      "score": 120
+    },
+    {
+      "id": "w0xqxo",
+      "lang": "ar",
+      "title": "غزة في 2026.. عام آخر من الفقد وأمنيات مؤجلة بالحياة",
+      "summary": "تختزل مأساة رضيع فقد والده بعد 6 أيام من ولادته، وعائلة تكافح لإنقاذ أطفالها من المرض، حصاد 2026 في غزة، حيث تتواصل الخروق الإسرائيلية لوقف إطلاق النار، وسط آمال فلسطينية بأن يحمل 2027 نهاية للمعاناة.",
+      "link": "https://www.aljazeera.net/politics/2026/12/27/%d8%ba%d8%b2%d8%a9-%d9%81%d9%8a-2026-%d8%b9%d8%a7%d9%85-%d8%a2%d8%ae%d8%b1-%d9%85%d9%86-%d8%a7%d9%84%d9%81%d9%82%d8%af-%d9%88%d8%a3%d9%85%d9%86%d9%8a%d8%a7%d8%aa-%d9%85%d8%a4%d8%ac%d9%84%d8%a9?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "world",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T14:59:17.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 120
+    },
+    {
+      "id": "kscf8p",
+      "lang": "ar",
+      "title": "حصاد السودان 2026.. مبادرات بلا سلام وجبهات تتسع على وقع أكبر أزمة نزوح",
+      "summary": "يطوي السودان عام 2026 وسط تعثر المساعي الدبلوماسية وتمدد القتال لجبهات جديدة، مما فاقم أكبر أزمة نزوح عالميا ودفع البلاد نحو المجاعة، في وقت تنقسم فيه التقديرات حول فرص اختراق ينهي الحرب في 2027.",
+      "link": "https://www.aljazeera.net/politics/2026/12/27/%d8%ad%d8%b5%d8%a7%d8%af-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-2026-%d9%85%d8%a8%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%a8%d9%84%d8%a7-%d8%b3%d9%84%d8%a7%d9%85-%d9%88%d8%ac%d8%a8%d9%87%d8%a7%d8%aa?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "tech",
+      "region": "africa",
+      "publishedAt": "2026-12-27T14:58:02.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 120
     },
     {
       "id": "1rf0mar",
@@ -780,7 +1900,23 @@
       "publishedAt": "2026-12-27T14:54:31.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 127
+      "score": 120
+    },
+    {
+      "id": "wi8dcf",
+      "lang": "ar",
+      "title": "متجر \"بي إتش في\" العريق في باريس يغلق أبوابه بعد 170 عاما",
+      "summary": "متجر \"بي إتش في\" الشهير في باريس يغلق أبوابه نهائيا مساء الأحد، بعد 170 عاما على تأسيسه، إثر إخفاق محاولات العثور على مشتر يضمن استمراره.",
+      "link": "https://www.aljazeera.net/ebusiness/2026/12/27/%d9%85%d8%aa%d8%ac%d8%b1-%d8%a8%d9%8a-%d8%a5%d8%aa%d8%b4-%d9%81%d9%8a-%d8%a7%d9%84%d8%b9%d8%b1%d9%8a%d9%82-%d9%81%d9%8a-%d8%a8%d8%a7%d8%b1%d9%8a%d8%b3-%d9%8a%d8%ba%d9%84%d9%82?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "world",
+      "region": "europe",
+      "publishedAt": "2026-12-27T14:53:23.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 120
     },
     {
       "id": "1mj58mp",
@@ -796,7 +1932,7 @@
       "publishedAt": "2026-12-27T14:52:45.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 119
+      "score": 112
     },
     {
       "id": "10zs646",
@@ -812,7 +1948,7 @@
       "publishedAt": "2026-12-27T14:51:36.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 145
+      "score": 137
     },
     {
       "id": "1nsizr8",
@@ -828,23 +1964,7 @@
       "publishedAt": "2026-12-27T14:50:32.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 127
-    },
-    {
-      "id": "4ezb51",
-      "lang": "en",
-      "title": "Man in his 30s dies after Christmas Eve house fire",
-      "summary": "Firefighters rescued the man from the blaze at a home in west Belfast but he has since died in hospital.",
-      "link": "https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/539b/live/b89f2970-0204-11f2-a9ee-63164e9a10c6.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-top",
-      "category": "world",
-      "region": "europe",
-      "publishedAt": "2026-12-27T14:50:27.000Z",
-      "breaking": false,
-      "weight": 10,
-      "score": 149
+      "score": 119
     },
     {
       "id": "bma037",
@@ -860,7 +1980,7 @@
       "publishedAt": "2026-12-27T14:47:32.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 132
+      "score": 125
     },
     {
       "id": "1v5w4ax",
@@ -876,7 +1996,7 @@
       "publishedAt": "2026-12-27T14:38:49.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 136
+      "score": 129
     },
     {
       "id": "1wmuhf7",
@@ -892,7 +2012,23 @@
       "publishedAt": "2026-12-27T14:35:35.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 140
+      "score": 133
+    },
+    {
+      "id": "bity0i",
+      "lang": "ar",
+      "title": "بين معطيات داخلية وحسابات إقليمية.. معارك الحدود الشرقية للسودان تتجه للتصعيد أم التهدئة؟",
+      "summary": "يعتقد مراقبون أن الخطر الأكبر على شرق السودان لا يكمن فقط في احتمالات الاختراق العسكري المباشر، بل في تحوّل شريط حدودي هشّ إلى ساحة تصفية حسابات غير معلنة ترفع كلفة الحرب على الجميع.",
+      "link": "https://www.aljazeera.net/politics/2026/12/27/%d8%a8%d9%8a%d9%86-%d9%85%d8%b9%d8%b7%d9%8a%d8%a7%d8%aa-%d8%af%d8%a7%d8%ae%d9%84%d9%8a%d8%a9-%d9%88%d8%ad%d8%b3%d8%a7%d8%a8%d8%a7%d8%aa-%d8%a5%d9%82%d9%84%d9%8a%d9%85%d9%8a%d8%a9?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "tech",
+      "region": "africa",
+      "publishedAt": "2026-12-27T14:32:44.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 119
     },
     {
       "id": "kpm94g",
@@ -908,7 +2044,7 @@
       "publishedAt": "2026-12-27T14:31:15.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 144
+      "score": 137
     },
     {
       "id": "112agcq",
@@ -924,7 +2060,7 @@
       "publishedAt": "2026-12-27T14:26:28.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 144
+      "score": 137
     },
     {
       "id": "uxxphr",
@@ -940,7 +2076,7 @@
       "publishedAt": "2026-12-27T14:23:39.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 140
+      "score": 133
     },
     {
       "id": "1j6l6wd",
@@ -956,7 +2092,7 @@
       "publishedAt": "2026-12-27T14:21:48.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 140
+      "score": 132
     },
     {
       "id": "1r5ojan",
@@ -972,7 +2108,7 @@
       "publishedAt": "2026-12-27T14:18:58.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 144
+      "score": 136
     },
     {
       "id": "mm5vln",
@@ -988,7 +2124,7 @@
       "publishedAt": "2026-12-27T14:17:25.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 143
+      "score": 136
     },
     {
       "id": "ehjxh8",
@@ -1004,7 +2140,7 @@
       "publishedAt": "2026-12-27T14:08:13.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 139
+      "score": 132
     },
     {
       "id": "2jwfg6",
@@ -1020,23 +2156,7 @@
       "publishedAt": "2026-12-27T14:05:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 113
-    },
-    {
-      "id": "1unfwhq",
-      "lang": "ar",
-      "title": "اندفاع حوثي نحو تعز.. ماذا يعني؟ وهل تحركت القوات الحكومية لفك الحصار؟",
-      "summary": "تصاعدت وتيرة اندفاع الحوثيين نحو مدينة تعز اليمنية وسط استمرار المعارك مع القوات الحكومية على أطرافها، في وقت اشتعلت فيه المواجهات على جبهات محافظة لحج المتاخمة، في تطور لا ينفصل عن سياق الأحداث.",
-      "link": "https://www.aljazeera.net/news/2026/12/27/%d8%a7%d9%86%d8%af%d9%81%d8%a7%d8%b9-%d8%ad%d9%88%d8%ab%d9%8a-%d9%86%d8%ad%d9%88-%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d8%aa%d8%b9%d8%b2-%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%b9%d9%86%d9%8a?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T14:02:52.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 125
+      "score": 106
     },
     {
       "id": "7gbo4h",
@@ -1052,23 +2172,7 @@
       "publishedAt": "2026-12-27T14:02:39.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 125
-    },
-    {
-      "id": "5tv7d2",
-      "lang": "en",
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-      "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-top",
-      "category": "tech",
-      "region": "europe",
-      "publishedAt": "2026-12-27T14:00:47.000Z",
-      "breaking": false,
-      "weight": 10,
-      "score": 147
+      "score": 118
     },
     {
       "id": "1ebpnln",
@@ -1084,29 +2188,13 @@
       "publishedAt": "2026-12-27T13:59:22.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 117
-    },
-    {
-      "id": "x65ga7",
-      "lang": "ar",
-      "title": "\"حكاية وحياكة\".. حين تغادر رواية \"جذوة من نار\" صفحاتها إلى فضاء الفن البصري",
-      "summary": "مشروع \"حكاية وحياكة\" يعيد تقديم رواية \"جذوة من نار\" لمحمود البسيوني في 16 مشهدا فنيا جمعت اللوحة التشكيلية والتطريز وصناعة الدمى في غزة.",
-      "link": "https://www.aljazeera.net/culture/2026/12/27/%d8%ad%d9%83%d8%a7%d9%8a%d8%a9-%d9%88%d8%ad%d9%8a%d8%a7%d9%83%d8%a9-%d8%ad%d9%8a%d9%86-%d8%aa%d8%ba%d8%a7%d8%af%d8%b1-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%ac%d8%b0%d9%88%d8%a9-%d9%85%d9%86?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "culture",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T13:55:00.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 125
+      "score": 110
     },
     {
       "id": "13mfw1c",
       "lang": "en",
       "title": "Germany news: Police probe homophobic attack at Berlin bar",
-      "summary": "After a street attack this week, Berlin police are investigating a second homophobic hate crime. Meanwhile, police probing a blast at a property in North Rhine-Westphalia have found homemade explosives. DW has more.",
+      "summary": "After a street attack this week, Berlin police are investigating a second homophobic hate crime. Meanwhile, police probing a blast at a property in North Rhine-Westphalia have found homemade explosives.",
       "link": "https://www.dw.com/en/germany-news-police-probe-homophobic-attack-at-berlin-bar/live-80300799?maca=en-rss-en-all-1573-rdf",
       "image": "",
       "source": "DW",
@@ -1116,7 +2204,7 @@
       "publishedAt": "2026-12-27T13:53:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 117
+      "score": 110
     },
     {
       "id": "12zxg93",
@@ -1132,23 +2220,7 @@
       "publishedAt": "2026-12-27T13:52:17.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 139
-    },
-    {
-      "id": "oxtvge",
-      "lang": "ar",
-      "title": "صناعة الإسلاموفوبيا في أمريكا: من يحرض ضد المسلمين؟",
-      "summary": "بعد هجومي ميلواكي وسان دييغو، نرسم خريطة شبكات التحريض ضد المسلمين في أمريكا، من الجهات التي تمول خطاب الكراهية إلى المؤثرين الذين يروجونه والسياسيين الذين يحولونه إلى مشاريع قوانين.",
-      "link": "https://www.aljazeera.net/politics/2026/12/27/%d8%b5%d9%86%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%a5%d8%b3%d9%84%d8%a7%d9%85%d9%88%d9%81%d9%88%d8%a8%d9%8a%d8%a7-%d9%81%d9%8a-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d8%a7-%d9%85%d9%86-%d9%8a%d8%ad%d8%b1%d8%b6?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "americas",
-      "publishedAt": "2026-12-27T13:50:55.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 125
+      "score": 131
     },
     {
       "id": "wsms47",
@@ -1164,23 +2236,7 @@
       "publishedAt": "2026-12-27T13:50:10.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 139
-    },
-    {
-      "id": "1krb57k",
-      "lang": "ar",
-      "title": "\"الأهلي نادي القرن في أفريقيا\".. القضاء المصري يرفض طعن الزمالك",
-      "summary": "رفض القضاء المصري طعن نادي الزمالك وأثبت أحقية الأهلي في لقب نادي القرن داخل القارة الأفريقية والذي منحه من قبل الاتحاد الدولي لكرة القدم مطلع الألفية.",
-      "link": "https://www.aljazeera.net/sport/2026/12/27/%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d9%86%d8%a7%d8%af%d9%8a-%d8%a7%d9%84%d9%82%d8%b1%d9%86-%d9%81%d9%8a-%d8%a3%d9%81%d8%b1%d9%8a%d9%82%d9%8a%d8%a7-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a1?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "sports",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T13:48:40.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 125
+      "score": 131
     },
     {
       "id": "1k9djyh",
@@ -1196,55 +2252,7 @@
       "publishedAt": "2026-12-27T13:44:53.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 138
-    },
-    {
-      "id": "tikv3f",
-      "lang": "ar",
-      "title": "\"محو سافر للتاريخ الفلسطيني\".. معركة على صفحات ويكيبيديا العبرية",
-      "summary": "باتت موسوعة ويكيبيديا باللغة العبرية في مرمى اتهامات بمحاولة محو التاريخ الفلسطيني؛ إذ رصدت دراسة أكاديمية قيامها بحذف أسماء قرى فلسطينية مدمرة وتغيير أوصاف تاريخية.",
-      "link": "https://www.aljazeera.net/politics/2026/12/27/%d9%85%d8%ad%d9%88-%d8%b3%d8%a7%d9%81%d8%b1-%d9%84%d9%84%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae-%d8%a7%d9%84%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86%d9%8a-%d9%85%d8%b9%d8%b1%d9%83%d8%a9-%d8%b9%d9%84%d9%89?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T13:42:43.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 124
-    },
-    {
-      "id": "12uc1dm",
-      "lang": "ar",
-      "title": "قبل شراء الألماس.. كيف تختار قطعة لا تفقد قيمتها؟",
-      "summary": "وسط انهيار أسعار الألماس المخبري واحتدام منافسته لنظيره الطبيعي، تبرز معايير النقاء واللون والندرة والشهادات المعتمدة عوامل أساسية لاختيار أحجار تحافظ على قيمتها.",
-      "link": "https://www.aljazeera.net/ebusiness/2026/12/27/%d9%82%d8%a8%d9%84-%d8%b4%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%a3%d9%84%d9%85%d8%a7%d8%b3-%d9%83%d9%8a%d9%81-%d8%aa%d8%ae%d8%aa%d8%a7%d8%b1-%d9%82%d8%b7%d8%b9%d8%a9-%d9%84%d8%a7?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T13:41:03.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 124
-    },
-    {
-      "id": "n7biwb",
-      "lang": "ar",
-      "title": "محافظ بنك إسرائيل يعلن استقالته ويحذر من تداعيات ارتفاع تكاليف الحرب",
-      "summary": "أعلن محافظ بنك إسرائيل أمير يارون استقالته قبل نحو 21 شهرا من انتهاء ولايته الثانية، محذرا من تداعيات ارتفاع تكاليف الحرب وتفاقم الدين العام وعجز الموازنة، وداعيا إلى الحفاظ على استقلالية البنك.",
-      "link": "https://www.aljazeera.net/ebusiness/2026/12/27/%d9%85%d8%ad%d8%a7%d9%81%d8%b8-%d8%a8%d9%86%d9%83-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d9%8a%d8%b9%d9%84%d9%86-%d8%a7%d8%b3%d8%aa%d9%82%d8%a7%d9%84%d8%aa%d9%87-%d9%88%d9%8a%d8%ad%d8%b0%d8%b1?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "business",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T13:38:16.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 124
+      "score": 131
     },
     {
       "id": "12kayyr",
@@ -1260,7 +2268,7 @@
       "publishedAt": "2026-12-27T13:36:29.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 138
+      "score": 131
     },
     {
       "id": "14ksb4v",
@@ -1276,7 +2284,7 @@
       "publishedAt": "2026-12-27T13:36:18.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 138
+      "score": 131
     },
     {
       "id": "dnuczf",
@@ -1292,23 +2300,7 @@
       "publishedAt": "2026-12-27T13:34:38.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 146
-    },
-    {
-      "id": "o6dubq",
-      "lang": "ar",
-      "title": "بـ 750 مليون دولار.. آيزنكوت يقود معركة السردية الإسرائيلية",
-      "summary": "تتحول حكومة غادي آيزنكوت إلى واجهة لحملة تبييض إعلامي واسعة لصورة إسرائيل في العالم، بميزانية تقارب 750 مليون دولار، فيما تمتد المعركة إلى ويكيبيديا والذكاء الاصطناعي.",
-      "link": "https://www.aljazeera.net/video/the-observatory/2026/12/27/%d8%a8%d9%80-750-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d9%8a%d9%82%d9%88%d8%af-%d9%85%d8%b9%d8%b1%d9%83%d8%a9?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T13:34:14.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 124
+      "score": 139
     },
     {
       "id": "xefxs8",
@@ -1324,7 +2316,7 @@
       "publishedAt": "2026-12-27T13:33:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 116
+      "score": 109
     },
     {
       "id": "1s79yrt",
@@ -1340,55 +2332,7 @@
       "publishedAt": "2026-12-27T13:31:47.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 138
-    },
-    {
-      "id": "43juj",
-      "lang": "ar",
-      "title": "مؤشرات على اقتراب مهاجم الجزائر من سيلتيك الاسكتلندي",
-      "summary": "في وقت تتصاعد فيه حرارة الميركاتو الشتوي في إسكتلندا، يبرز اسم المهاجم الجزائري أمين شياخة كأحد أكثر الصفقات إثارة للجدل والترقب.",
-      "link": "https://www.aljazeera.net/sport/2026/12/27/%d8%a3%d9%85%d9%8a%d9%86-%d8%b4%d9%8a%d8%a7%d8%ae%d8%a9-%d8%b3%d9%8a%d9%84%d8%aa%d9%8a%d9%83-%d8%b1%d9%88%d8%b2%d9%86%d8%a8%d8%b1%d8%ba?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "africa",
-      "publishedAt": "2026-12-27T13:30:00.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 124
-    },
-    {
-      "id": "1ny8x87",
-      "lang": "ar",
-      "title": "أصدر أكثر من 7 آلاف فتوى.. وفاة مفتي مصر الأسبق نصر فريد واصل",
-      "summary": "توفي مفتي مصر الأسبق نصر فريد واصل عن 89 عاما، بعد مسيرة علمية وفقهية طويلة، تخللتها مواقف بشأن العلاقة مع إسرائيل والبرنامج النووي الإيراني.",
-      "link": "https://www.aljazeera.net/news/2026/12/27/%d8%a3%d8%b5%d8%af%d8%b1-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-7-%d8%a2%d9%84%d8%a7%d9%81-%d9%81%d8%aa%d9%88%d9%89-%d9%88%d9%81%d8%a7%d8%a9-%d9%85%d9%81%d8%aa%d9%8a-%d9%85%d8%b5%d8%b1?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T13:20:10.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 124
-    },
-    {
-      "id": "vjk8eq",
-      "lang": "ar",
-      "title": "من المسيّرات إلى القاذفات.. صور فضائية تكشف تحولات البنية العسكرية الروسية في 2026",
-      "summary": "رصدت صور الأقمار الصناعية توسعا في البنية العسكرية الروسية خلال عام 2026 عبر أكثر من 10 مواقع، شمل توسيع مصانع ومواقع إطلاق المسيّرات، وتشييد ملاجئ محصنة للطائرات والقاذفات الإستراتيجية.",
-      "link": "https://www.aljazeera.net/news/2026/12/27/%d8%b1%d9%88%d8%b3%d9%8a%d8%a7-%d8%aa%d8%a8%d9%86%d9%8a-%d8%ac%d9%8a%d8%b4%d8%a7-%d8%ae%d9%84%d9%81-%d8%a7%d9%84%d8%ac%d8%a8%d9%87%d8%a7%d8%aa-%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d9%83%d8%b4%d9%81?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T13:20:00.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 124
+      "score": 131
     },
     {
       "id": "1h0aaqp",
@@ -1404,7 +2348,7 @@
       "publishedAt": "2026-12-27T13:17:31.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 137
+      "score": 130
     },
     {
       "id": "1wx92b4",
@@ -1420,7 +2364,7 @@
       "publishedAt": "2026-12-27T13:16:36.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 137
+      "score": 130
     },
     {
       "id": "1h2nawp",
@@ -1436,23 +2380,7 @@
       "publishedAt": "2026-12-27T13:15:52.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 137
-    },
-    {
-      "id": "1n2e0fd",
-      "lang": "ar",
-      "title": "حق النقض.. كيف اختطفت القوى الكبرى الشرعية الدولية؟",
-      "summary": "يكشف حق النقض (الفيتو) في مجلس الأمن عن تناقض بين حماية السلم الدولي ومصالح القوى الكبرى، مع تجارب مؤلمة في غزة وسوريا وأوكرانيا، ومطالب بإصلاح آليات التصويت وتعزيز المساءلة الدولية.",
-      "link": "https://www.aljazeera.net/video/infocus/2026/12/27/%d8%ad%d9%82-%d8%a7%d9%84%d9%86%d9%82%d8%b6-%d9%83%d9%8a%d9%81-%d8%a7%d8%ae%d8%aa%d8%b7%d9%81%d8%aa-%d8%a7%d9%84%d9%82%d9%88%d9%89-%d8%a7%d9%84%d9%83%d8%a8%d8%b1%d9%89?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "politics",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T13:11:58.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 123
+      "score": 130
     },
     {
       "id": "1363wb4",
@@ -1468,7 +2396,7 @@
       "publishedAt": "2026-12-27T13:09:16.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 123
+      "score": 116
     },
     {
       "id": "1daxp5j",
@@ -1484,7 +2412,7 @@
       "publishedAt": "2026-12-27T13:07:15.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 123
+      "score": 116
     },
     {
       "id": "17gfh7m",
@@ -1500,23 +2428,7 @@
       "publishedAt": "2026-12-27T13:04:43.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 141
-    },
-    {
-      "id": "zx61na",
-      "lang": "en",
-      "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
-      "summary": "Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.",
-      "link": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
-      "image": "",
-      "source": "Al Jazeera",
-      "sourceId": "aj-en",
-      "category": "tech",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T13:03:18.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 123
+      "score": 134
     },
     {
       "id": "4whz6v",
@@ -1532,23 +2444,7 @@
       "publishedAt": "2026-12-27T13:03:10.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 141
-    },
-    {
-      "id": "ml3fzf",
-      "lang": "en",
-      "title": "Manchester United vs Nottingham Forest LIVE: Premier League",
-      "summary": "Follow updates, build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
-      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss",
-      "image": "",
-      "source": "Al Jazeera",
-      "sourceId": "aj-en",
-      "category": "sports",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T13:00:54.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 123
+      "score": 134
     },
     {
       "id": "wzcyyi",
@@ -1564,7 +2460,7 @@
       "publishedAt": "2026-12-27T13:00:52.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 141
+      "score": 134
     },
     {
       "id": "16tgm8v",
@@ -1580,87 +2476,7 @@
       "publishedAt": "2026-12-27T13:00:08.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 141
-    },
-    {
-      "id": "1o5dk1y",
-      "lang": "ar",
-      "title": "هل هاجم أوزيل صلاح بسبب الكريسماس؟ بيان رسمي وتهديدات قانونية",
-      "summary": "كشف مسعود أوزيل حقيقة التصريحات المنسوبة إليه بشأن محمد صلاح واحتفاله بالكريسماس، ملوحا بإجراءات قانونية.",
-      "link": "https://www.aljazeera.net/sport/2026/12/27/%d9%85%d8%b3%d8%b9%d9%88%d8%af-%d8%a3%d9%88%d8%b2%d9%8a%d9%84-%d9%85%d8%ad%d9%85%d8%af-%d8%b5%d9%84%d8%a7%d8%ad-%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d8%b3%d9%85%d8%a7%d8%b3?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T13:00:00.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 123
-    },
-    {
-      "id": "p9vnec",
-      "lang": "ar",
-      "title": "الحوثيون يستهدفون محولا كهربائيا في جدة ومسقط تتضامن مع المملكة",
-      "summary": "أعلن المتحدث باسم قوات تحالف دعم الشرعية في اليمن اللواء الركن تركي المالكي، في بيان، أن أحد المحولات الكهربائية بمحطة نقل كهرباء في جدة تعرض لاعتداء من \"المليشيا الحوثية\".",
-      "link": "https://www.aljazeera.net/news/2026/12/27/%d8%a7%d9%84%d8%aa%d8%ad%d8%a7%d9%84%d9%81-%d9%8a%d8%b9%d9%84%d9%86-%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81-%d8%a7%d9%84%d8%ad%d9%88%d8%ab%d9%8a%d9%8a%d9%86-%d9%85%d8%ad%d9%88%d9%84%d8%a7?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "sports",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T12:55:54.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 123
-    },
-    {
-      "id": "7vla2x",
-      "lang": "ar",
-      "title": "امتثالا لأمر ملكي.. وزراء ائتلاف ماليزي يعدلون عن الاستقالة",
-      "summary": "تراجع وزراء ائتلاف \"باريسان ناسيونال\" الماليزي عن الاستقالة امتثالا لأمر ملكي، وسط مطالب بإجراء انتخابات مبكرة، وتأكيد رئيس الوزراء أنور إبراهيم استمرار تمتع حكومته بأغلبية برلمانية.",
-      "link": "https://www.aljazeera.net/news/2026/12/27/%d9%84%d8%a7%d8%ad%d8%aa%d9%88%d8%a7%d8%a1-%d8%a7%d9%84%d8%a3%d8%b2%d9%85%d8%a9-%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d8%a7%d8%a6%d8%aa%d9%84%d8%a7%d9%81-%d9%85%d8%a7%d9%84%d9%8a%d8%b2%d9%8a?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "politics",
-      "region": "europe",
-      "publishedAt": "2026-12-27T12:55:43.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 123
-    },
-    {
-      "id": "xfvkiz",
-      "lang": "ar",
-      "title": "تقرير أممي يكشف حصيلة جديدة لضحايا التصعيد العسكري في اليمن",
-      "summary": "أفادت منظمة الصحة العالمية بأن الحصيلة التراكمية لضحايا التصعيد العسكري في اليمن بلغت 2874 قتيلا و13 ألفا و521 مصابا منذ أغسطس/آب وحتى 20 ديسمبر/كانون الأول الجاري.",
-      "link": "https://www.aljazeera.net/news/2026/12/27/%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%a3%d9%85%d9%85%d9%8a-%d9%8a%d9%83%d8%b4%d9%81-%d8%ad%d8%b5%d9%8a%d9%84%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d9%84%d8%b6%d8%ad%d8%a7%d9%8a%d8%a7?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T12:55:28.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 123
-    },
-    {
-      "id": "1h2f0mb",
-      "lang": "ar",
-      "title": "منير وهاني شاكر وحياة الفهد وبلخياط.. أسماء ودّعها الفن العربي في 2026",
-      "summary": "غادر الفن العربي خلال عام 2026 عدد من أبرز نجومه، من محمد منير وهاني شاكر إلى حياة الفهد وعبد الهادي بلخياط، تاركين إرثا فنيا امتد عبر أجيال.",
-      "link": "https://www.aljazeera.net/arts/2026/12/27/%d9%85%d9%86%d9%8a%d8%b1-%d9%88%d9%87%d8%a7%d9%86%d9%8a-%d8%b4%d8%a7%d9%83%d8%b1-%d9%88%d8%ad%d9%8a%d8%a7%d8%a9-%d8%a7%d9%84%d9%81%d9%87%d8%af-%d9%88%d8%a8%d9%84%d8%ae%d9%8a%d8%a7%d8%b7?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "culture",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T12:50:58.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 123
+      "score": 134
     },
     {
       "id": "1kq5dbt",
@@ -1676,71 +2492,7 @@
       "publishedAt": "2026-12-27T12:45:06.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 136
-    },
-    {
-      "id": "1wkbc2h",
-      "lang": "en",
-      "title": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
-      "summary": "Foreign Minister Amir Khan Muttaqi welcomes mediation in Afghanistan-Pakistan conflict, seeks better US ties.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable?traffic_source=rss",
-      "image": "",
-      "source": "Al Jazeera",
-      "sourceId": "aj-en",
-      "category": "sports",
-      "region": "americas",
-      "publishedAt": "2026-12-27T12:35:57.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 122
-    },
-    {
-      "id": "2qewd9",
-      "lang": "ar",
-      "title": "فيديو مزيف لتفريغ نافورة \"تريفي\" يثير سخرية المنصات.. وأموالها تذهب للخير",
-      "summary": "أشعل فيديو مولّد بالذكاء الاصطناعي لتفريغ نافورة \"تريفي\" في روما موجة سخرية واسعة عبر المنصات، ليعيد الأضواء إلى أسطورة أمنيات السياح، ومصير ملايين اليورو التي تتجمع في مياهها سنويا وتذهب للخير.",
-      "link": "https://www.aljazeera.net/misc/2026/12/27/%d9%81%d9%8a%d8%af%d9%8a%d9%88-%d9%85%d8%b2%d9%8a%d9%81-%d9%84%d8%aa%d9%81%d8%b1%d9%8a%d8%ba-%d9%86%d8%a7%d9%81%d9%88%d8%b1%d8%a9-%d8%aa%d8%b1%d9%8a%d9%81%d9%8a-%d9%8a%d8%ab%d9%8a%d8%b1?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T12:34:04.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 122
-    },
-    {
-      "id": "i1cv31",
-      "lang": "ar",
-      "title": "جدعون ليفي: إسرائيل دولة عمياء تفقأ عيون الآخرين",
-      "summary": "انتقد الكاتب الإسرائيلي جدعون ليفي احتفاء الإعلام الإسرائيلي بتفجيرات أجهزة \"البيجر\" في لبنان وسوريا، متسائلا: كيف يصبح سلب الناس أبصارهم وبتر أطرافهم مدعاة للإعجاب ما دام الضحايا عربا.",
-      "link": "https://www.aljazeera.net/politics/2026/12/27/%d8%ac%d8%af%d8%b9%d9%88%d9%86-%d9%84%d9%8a%d9%81%d9%8a-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d8%af%d9%88%d9%84%d8%a9-%d8%b9%d9%85%d9%8a%d8%a7%d8%a1-%d8%aa%d9%81%d9%82%d8%a3?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T12:34:01.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 122
-    },
-    {
-      "id": "1h6r1p4",
-      "lang": "ar",
-      "title": "\"أبو فلاح\".. مدنيون عُزّل بمواجهة عشرات المستوطنين",
-      "summary": "عاشت قرية أبو فلاح، قرب رام الله، هجوما عنيفا للمستوطنين استخدموا فيه السكاكين وأدوات حادة وأحدثوا إصابات خطيرة. وفيما تصدى شبان القرية للمستوطنين، سارع جيش الاحتلال لحمايتهم وتأمين انسحابهم.",
-      "link": "https://www.aljazeera.net/politics/2026/12/27/%d9%84%d8%ac%d8%a7%d9%86-%d8%a7%d9%84%d8%ad%d8%b1%d8%a7%d8%b3%d8%a9-%d9%85%d8%b3%d8%aa%d9%88%d8%b7%d9%86%d9%8a%d9%86-%d9%87%d8%ac%d9%88%d9%85-%d8%b1%d8%a7%d9%85-%d8%a7%d9%84%d9%84%d9%87?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T12:31:26.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 122
+      "score": 129
     },
     {
       "id": "zcwkwn",
@@ -1756,103 +2508,7 @@
       "publishedAt": "2026-12-27T12:26:15.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 136
-    },
-    {
-      "id": "eub3xm",
-      "lang": "ar",
-      "title": "شقق وسيارات و3 كيلوغرامات من الذهب.. زفاف جندي صيني يشعل موجة حسد وسخرية عربية",
-      "summary": "تحوّل جندي صيني سابق إلى حديث المنصات بعدما أغرقته عائلة عروسه بشقق وسيارات فارهة وذهب بملايين الدولارات في زفاف أسطوري فجّر موجة سخرية وحسد واسعة عربيا، وأثار جدلا حول تقاليد الزواج في الصين.",
-      "link": "https://www.aljazeera.net/misc/2026/12/27/%d8%b4%d9%82%d9%82-%d9%88%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d9%883-%d9%83%d9%8a%d9%84%d9%88%d8%ba%d8%b1%d8%a7%d9%85%d8%a7%d8%aa-%d8%b0%d9%87%d8%a8-%d8%b2%d9%81%d8%a7%d9%81?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "asia",
-      "publishedAt": "2026-12-27T12:23:07.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 122
-    },
-    {
-      "id": "15167xa",
-      "lang": "ar",
-      "title": "التحالف يتوعد بالرد على هجمات الحوثيين على المملكة وسط استمرار المواجهات باليمن",
-      "summary": "كشف التحالف عن تعرض محطة لنقل الكهرباء في جدة لهجوم حوثي، واعتراض مسيرتين غربي السعودية، وسط استمرار المواجهات العسكرية في اليمن، وتوالي الإدانات العربية والإسلامية للهجمات على المملكة.",
-      "link": "https://www.aljazeera.net/news/2026/12/27/%d8%a7%d9%84%d8%aa%d8%ad%d8%a7%d9%84%d9%81-%d9%8a%d8%aa%d9%88%d8%b9%d8%af-%d8%a7%d9%84%d8%ad%d9%88%d8%ab%d9%8a%d9%8a%d9%86-%d8%a8%d8%b9%d8%af-%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T12:22:34.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 122
-    },
-    {
-      "id": "ov592b",
-      "lang": "ar",
-      "title": "إيران تراهن على مبيعات النفط لتمويل موازنتها رغم الحصار",
-      "summary": "تراهن إيران في مشروع موازنتها للعام المقبل على بيع 600 ألف برميل من النفط يوميا، رغم الحصار البحري الأمريكي، وتخطط لاقتراض 3.1 مليارات دولار من البنك المركزي، وسط تضخم بلغ 91% على أساس سنوي.",
-      "link": "https://www.aljazeera.net/ebusiness/2026/12/27/%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%aa%d8%b1%d8%a7%d9%87%d9%86-%d8%b9%d9%84%d9%89-%d9%85%d8%a8%d9%8a%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d9%84%d8%aa%d9%85%d9%88%d9%8a%d9%84?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "business",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T12:22:33.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 122
-    },
-    {
-      "id": "r06gcs",
-      "lang": "ar",
-      "title": "وفد حماس ينقل 3 لاءات قاطعة إلى مجلس السلام عبر مصر",
-      "summary": "أفاد مصدر قيادي في حركة حماس بأن وفد الحركة حمّل الوسيط المصري رسالة إلى مجلس السلام تضمنت ثلاث لاءات واضحة تتعلق بتطبيق اتفاق وقف إطلاق النار.",
-      "link": "https://www.aljazeera.net/news/2026/12/27/%d9%88%d9%81%d8%af-%d8%ad%d9%85%d8%a7%d8%b3-%d9%8a%d9%86%d9%82%d9%84-3-%d9%84%d8%a7%d8%a1%d8%a7%d8%aa-%d9%82%d8%a7%d8%b7%d8%b9%d8%a9-%d8%a5%d9%84%d9%89-%d9%85%d8%ac%d9%84%d8%b3?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "politics",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T12:21:13.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 122
-    },
-    {
-      "id": "1y5dz6x",
-      "lang": "ar",
-      "title": "التعمري يقترب من الرحيل عن رين.. والركراكي يحدد بديله",
-      "summary": "تتزايد التكهنات بشأن مستقبل موسى التعمري مع رين الفرنسي، بالتزامن مع تحركات المدرب وليد الركراكي لتعزيز الخيارات الهجومية خلال الانتقالات الشتوية المقبلة.",
-      "link": "https://www.aljazeera.net/sport/2026/12/27/%d8%a7%d9%84%d8%aa%d8%b9%d9%85%d8%b1%d9%8a-%d8%a7%d9%84%d8%b1%d9%83%d8%b1%d8%a7%d9%83%d9%8a-%d8%b1%d9%8a%d9%86-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d9%81%d8%b1%d9%86%d8%b3%d9%8a?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "sports",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T12:18:09.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 122
-    },
-    {
-      "id": "2oqztl",
-      "lang": "en",
-      "title": "Why have US lawmakers warned Trump over attacking Cuba?",
-      "summary": "Trump's threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
-      "image": "",
-      "source": "Al Jazeera",
-      "sourceId": "aj-en",
-      "category": "world",
-      "region": "americas",
-      "publishedAt": "2026-12-27T12:13:07.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 121
+      "score": 129
     },
     {
       "id": "1oubpmv",
@@ -1868,7 +2524,7 @@
       "publishedAt": "2026-12-27T12:10:07.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 135
+      "score": 128
     },
     {
       "id": "ftma2t",
@@ -1884,7 +2540,7 @@
       "publishedAt": "2026-12-27T12:08:05.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 127
+      "score": 120
     },
     {
       "id": "8kqxrt",
@@ -1900,7 +2556,7 @@
       "publishedAt": "2026-12-27T12:03:38.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 135
+      "score": 128
     },
     {
       "id": "hicae3",
@@ -1910,13 +2566,13 @@
       "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
       "source": "BBC News",
-      "sourceId": "bbc-world",
+      "sourceId": "bbc-top",
       "category": "world",
       "region": "middle-east",
       "publishedAt": "2026-12-27T12:01:12.000Z",
       "breaking": false,
-      "weight": 7,
-      "score": 131
+      "weight": 10,
+      "score": 136
     },
     {
       "id": "1wecqky",
@@ -1932,7 +2588,7 @@
       "publishedAt": "2026-12-27T11:48:50.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 139
+      "score": 131
     },
     {
       "id": "170v7hq",
@@ -1948,7 +2604,7 @@
       "publishedAt": "2026-12-27T11:46:26.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 138
+      "score": 131
     },
     {
       "id": "1kd6rvc",
@@ -1964,7 +2620,7 @@
       "publishedAt": "2026-12-27T11:43:50.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 138
+      "score": 131
     },
     {
       "id": "1vbuet1",
@@ -1980,23 +2636,7 @@
       "publishedAt": "2026-12-27T11:39:04.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 134
-    },
-    {
-      "id": "1xdss21",
-      "lang": "en",
-      "title": "Trabzonspor and Salah: Can the team and its city harness his star power?",
-      "summary": "Trabzon is basking in the attention after Mohamed Salah's arrival, and the city is trying to ensure lasting gains.",
-      "link": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss",
-      "image": "",
-      "source": "Al Jazeera",
-      "sourceId": "aj-en",
-      "category": "tech",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T11:35:26.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 120
+      "score": 127
     },
     {
       "id": "z9v2ow",
@@ -2012,39 +2652,7 @@
       "publishedAt": "2026-12-27T11:35:13.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 134
-    },
-    {
-      "id": "1ywyg7o",
-      "lang": "en",
-      "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
-      "summary": "A nurse survived almost being burnt alive, in an attack on a clinic in DR Congo.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
-      "image": "",
-      "source": "Al Jazeera",
-      "sourceId": "aj-en",
-      "category": "world",
-      "region": "africa",
-      "publishedAt": "2026-12-27T11:34:26.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 120
-    },
-    {
-      "id": "1oiwf1",
-      "lang": "en",
-      "title": "Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy",
-      "summary": "Former India captain says fans stopped his car, banged on the windows and clung to the vehicle as his family sat inside.",
-      "link": "https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy?traffic_source=rss",
-      "image": "",
-      "source": "Al Jazeera",
-      "sourceId": "aj-en",
-      "category": "sports",
-      "region": "asia",
-      "publishedAt": "2026-12-27T11:29:28.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 120
+      "score": 127
     },
     {
       "id": "2cexh0",
@@ -2060,23 +2668,7 @@
       "publishedAt": "2026-12-27T11:25:47.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 138
-    },
-    {
-      "id": "1e74jtx",
-      "lang": "en",
-      "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-      "summary": "President Joseph Aoun condemns attacks as a 'dangerous escalation and a flagrant violation of Lebanon's sovereignty'.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
-      "image": "",
-      "source": "Al Jazeera",
-      "sourceId": "aj-en",
-      "category": "politics",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T11:24:35.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 120
+      "score": 131
     },
     {
       "id": "gwuz7g",
@@ -2092,7 +2684,7 @@
       "publishedAt": "2026-12-27T11:22:46.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 126
+      "score": 119
     },
     {
       "id": "1m5wm4v",
@@ -2108,7 +2700,7 @@
       "publishedAt": "2026-12-27T11:17:39.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 133
+      "score": 126
     },
     {
       "id": "1uaox6a",
@@ -2124,7 +2716,7 @@
       "publishedAt": "2026-12-27T11:17:35.000Z",
       "breaking": true,
       "weight": 9,
-      "score": 197
+      "score": 190
     },
     {
       "id": "1uddima",
@@ -2140,23 +2732,7 @@
       "publishedAt": "2026-12-27T11:17:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 107
-    },
-    {
-      "id": "16rn1iv",
-      "lang": "en",
-      "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
-      "summary": "Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
-      "image": "",
-      "source": "Al Jazeera",
-      "sourceId": "aj-en",
-      "category": "tech",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T11:16:44.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 119
+      "score": 100
     },
     {
       "id": "1lxz7f7",
@@ -2172,7 +2748,7 @@
       "publishedAt": "2026-12-27T11:16:30.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 133
+      "score": 126
     },
     {
       "id": "1xahaax",
@@ -2188,7 +2764,7 @@
       "publishedAt": "2026-12-27T11:12:07.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 137
+      "score": 130
     },
     {
       "id": "1qopmhj",
@@ -2204,23 +2780,7 @@
       "publishedAt": "2026-12-27T11:11:36.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 133
-    },
-    {
-      "id": "rle5gq",
-      "lang": "en",
-      "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-      "summary": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
-      "image": "",
-      "source": "Al Jazeera",
-      "sourceId": "aj-en",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T11:11:06.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 119
+      "score": 126
     },
     {
       "id": "ased30",
@@ -2236,7 +2796,7 @@
       "publishedAt": "2026-12-27T10:56:37.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 133
+      "score": 126
     },
     {
       "id": "1wzf41x",
@@ -2252,7 +2812,7 @@
       "publishedAt": "2026-12-27T10:55:41.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 133
+      "score": 126
     },
     {
       "id": "yyrdiz",
@@ -2268,7 +2828,7 @@
       "publishedAt": "2026-12-27T10:53:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 111
+      "score": 104
     },
     {
       "id": "1sxerb6",
@@ -2284,7 +2844,7 @@
       "publishedAt": "2026-12-27T10:47:26.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 128
+      "score": 121
     },
     {
       "id": "f5qi2t",
@@ -2300,7 +2860,7 @@
       "publishedAt": "2026-12-27T10:44:03.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 124
+      "score": 117
     },
     {
       "id": "py3h5h",
@@ -2316,7 +2876,7 @@
       "publishedAt": "2026-12-27T10:42:51.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 124
+      "score": 117
     },
     {
       "id": "17xb7mz",
@@ -2332,7 +2892,7 @@
       "publishedAt": "2026-12-27T10:39:49.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 128
+      "score": 121
     },
     {
       "id": "bz4po0",
@@ -2348,7 +2908,7 @@
       "publishedAt": "2026-12-27T10:39:02.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 132
+      "score": 125
     },
     {
       "id": "1yx7cdw",
@@ -2364,7 +2924,7 @@
       "publishedAt": "2026-12-27T10:29:17.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 140
+      "score": 133
     },
     {
       "id": "wndkm",
@@ -2380,7 +2940,7 @@
       "publishedAt": "2026-12-27T10:25:25.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 136
+      "score": 129
     },
     {
       "id": "1b4k247",
@@ -2396,7 +2956,7 @@
       "publishedAt": "2026-12-27T10:16:36.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 135
+      "score": 128
     },
     {
       "id": "bzr7o8",
@@ -2412,7 +2972,7 @@
       "publishedAt": "2026-12-27T10:13:27.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 135
+      "score": 128
     },
     {
       "id": "llblqr",
@@ -2428,7 +2988,7 @@
       "publishedAt": "2026-12-27T10:08:03.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 135
+      "score": 128
     },
     {
       "id": "1290cdu",
@@ -2444,23 +3004,7 @@
       "publishedAt": "2026-12-27T10:06:07.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 135
-    },
-    {
-      "id": "1h43ix0",
-      "lang": "en",
-      "title": "Rare The Hobbit book found in charity shop sells for £5,200",
-      "summary": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
-      "link": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a7d4/live/9cd24c30-0200-11f2-83aa-1be806eb3ef7.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-top",
-      "category": "culture",
-      "region": "europe",
-      "publishedAt": "2026-12-27T09:59:54.000Z",
-      "breaking": false,
-      "weight": 10,
-      "score": 139
+      "score": 128
     },
     {
       "id": "tdp98s",
@@ -2476,7 +3020,7 @@
       "publishedAt": "2026-12-27T09:59:54.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 135
+      "score": 128
     },
     {
       "id": "dtxqwe",
@@ -2492,7 +3036,7 @@
       "publishedAt": "2026-12-27T09:55:05.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 131
+      "score": 124
     },
     {
       "id": "1i94q9c",
@@ -2508,7 +3052,7 @@
       "publishedAt": "2026-12-27T09:52:58.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 131
+      "score": 124
     },
     {
       "id": "ub3f8e",
@@ -2524,23 +3068,7 @@
       "publishedAt": "2026-12-27T09:51:51.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 131
-    },
-    {
-      "id": "1ufwd3e",
-      "lang": "en",
-      "title": "Serbia votes for president in shadow of factory blasts",
-      "summary": "Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency.",
-      "link": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-rdf",
-      "image": "",
-      "source": "DW",
-      "sourceId": "dw-en",
-      "category": "tech",
-      "region": "europe",
-      "publishedAt": "2026-12-27T09:46:00.000Z",
-      "breaking": false,
-      "weight": 7,
-      "score": 108
+      "score": 123
     },
     {
       "id": "b0y0ze",
@@ -2556,7 +3084,7 @@
       "publishedAt": "2026-12-27T09:31:58.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 130
+      "score": 123
     },
     {
       "id": "17tak4g",
@@ -2572,7 +3100,7 @@
       "publishedAt": "2026-12-27T09:18:03.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 126
+      "score": 118
     },
     {
       "id": "fm3ur",
@@ -2588,7 +3116,23 @@
       "publishedAt": "2026-12-27T09:18:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 104
+      "score": 96
+    },
+    {
+      "id": "1qkzr5i",
+      "lang": "en",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+      "source": "BBC News",
+      "sourceId": "bbc-world",
+      "category": "tech",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T09:13:58.000Z",
+      "breaking": false,
+      "weight": 7,
+      "score": 118
     },
     {
       "id": "hbksoi",
@@ -2604,23 +3148,7 @@
       "publishedAt": "2026-12-27T09:12:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 107
-    },
-    {
-      "id": "ttqb33",
-      "lang": "ar",
-      "title": "كيف يمكنني تسلية طفلي في الإجازة بدون أعباء مالية إضافية؟",
-      "summary": "يقضي الأطفال في الغالب وقتهم أمام الشاشات، حتى خلال أيام العطلة. فكيف يمكن أن نتجنّب ذلك؟ هذه سلسلة نصائح سهلة وعملية.",
-      "link": "https://www.bbc.com/arabic/articles/c8e9n08l98go",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f20/live/f834f940-626b-11f1-803e-eb6c61688af4.jpg",
-      "source": "BBC عربي",
-      "sourceId": "bbc-ar",
-      "category": "world",
-      "region": "africa",
-      "publishedAt": "2026-12-27T09:01:52.000Z",
-      "breaking": false,
-      "weight": 7,
-      "score": 125
+      "score": 100
     },
     {
       "id": "13ftrhd",
@@ -2636,7 +3164,7 @@
       "publishedAt": "2026-12-27T09:00:29.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 129
+      "score": 122
     },
     {
       "id": "dpal7z",
@@ -2652,7 +3180,7 @@
       "publishedAt": "2026-12-27T08:45:11.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 120
+      "score": 113
     },
     {
       "id": "ylwhdm",
@@ -2668,7 +3196,7 @@
       "publishedAt": "2026-12-27T08:44:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 106
+      "score": 99
     },
     {
       "id": "1utrhjq",
@@ -2684,7 +3212,7 @@
       "publishedAt": "2026-12-27T08:40:30.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 132
+      "score": 125
     },
     {
       "id": "1ed5a5q",
@@ -2700,7 +3228,7 @@
       "publishedAt": "2026-12-27T08:35:14.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 120
+      "score": 113
     },
     {
       "id": "7tnl5z",
@@ -2716,7 +3244,7 @@
       "publishedAt": "2026-12-27T08:33:11.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 136
+      "score": 129
     },
     {
       "id": "12284lf",
@@ -2732,15 +3260,15 @@
       "publishedAt": "2026-12-27T08:31:23.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 132
+      "score": 125
     },
     {
       "id": "emr2ur",
       "lang": "ar",
-      "title": "صربيا: الناخبون يختارون رئيسا جديدا للبلاد في استحقاق يرجح أن يكرّس هيمنة \"قائمة الطلاب\"",
-      "summary": "دعي نحو 6,4 ملايين ناخب في صربيا، للإدلاء بأصواتهم، الأحد، بغية اختيار رئيس جديد للدولة، بعد حملة انتخابية طغت عليها تداعيات انفجار بمصنع الذخيرة قرب بلغراد، كان قد أسفر عن مقتل 20 شخصا وترك مئات بلا مأوى. وتجري الانتخابات في مناخ من الفراغ السياسي، ‌إذ لم تتمكن كتلة الأغلبية البرلمانية الجديدة من…",
+      "title": "صربيا: \"قائمة الطلاب\" تعلن فوز مرشحها رادومير سايتشيتش بالانتخابات الرئاسية",
+      "summary": "أعلنت \"قائمة الطلاب\" الأحد فوز مرشحها في الانتخابات الرئاسية الصربية، أستاذ الكيمياء رادومير سايتشيتش بعد حملة انتخابية حملة انتخابية طغت عليها تداعيات انفجار بمصنع الذخيرة قرب بلغراد، كان قد أسفر عن مقتل 20 شخصا وترك مئات بلا مأوى. وجرت الانتخابات في مناخ من الفراغ السياسي، ‌إذ لم تتمكن كتلة…",
       "link": "https://www.france24.com/ar/%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7/20261227-%D8%B5%D8%B1%D8%A8%D9%8A%D8%A7-%D8%A7%D9%84%D9%86%D8%A7%D8%AE%D8%A8%D9%88%D9%86-%D9%8A%D8%AE%D8%AA%D8%A7%D8%B1%D9%88%D9%86-%D8%B1%D8%A6%D9%8A%D8%B3%D9%87%D9%85-%D8%B9%D9%84%D9%89-%D9%88%D9%82%D8%B9-%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%85%D8%B5%D9%86%D8%B9-%D8%B0%D8%AE%D9%8A%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A8%D9%84%D8%BA%D8%B1%D8%A7%D8%AF",
-      "image": "https://s.france24.com/media/display/54c09508-01df-11f2-bad7-c96e65c7c051/w:1024/p:16x9/244465885ec3b89edad4ac1d557b05ed9ffcf3ef.jpg",
+      "image": "https://s.france24.com/media/display/a7285786-0234-11f2-ae54-216aed18483f/w:1024/p:16x9/AP26361729783803.jpg",
       "source": "فرانس 24",
       "sourceId": "f24-ar",
       "category": "politics",
@@ -2748,7 +3276,7 @@
       "publishedAt": "2026-12-27T08:31:02.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 128
+      "score": 121
     },
     {
       "id": "1xs07at",
@@ -2764,7 +3292,7 @@
       "publishedAt": "2026-12-27T08:29:30.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 124
+      "score": 117
     },
     {
       "id": "10hnrno",
@@ -2780,7 +3308,7 @@
       "publishedAt": "2026-12-27T08:22:07.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 132
+      "score": 124
     },
     {
       "id": "1rk516i",
@@ -2796,23 +3324,39 @@
       "publishedAt": "2026-12-27T08:19:36.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 106
+      "score": 98
+    },
+    {
+      "id": "6xp967",
+      "lang": "en",
+      "title": "Record rush to court before no-fault evictions ended",
+      "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1609/live/761b3f00-f8a7-11f1-94a5-a7bbb50a8a75.jpg",
+      "source": "BBC News",
+      "sourceId": "bbc-business",
+      "category": "culture",
+      "region": "europe",
+      "publishedAt": "2026-12-27T08:03:38.000Z",
+      "breaking": false,
+      "weight": 6,
+      "score": 112
     },
     {
       "id": "15w7ceo",
       "lang": "en",
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "title": "Police use stun grenades and water cannon on Tel Aviv protesters",
       "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
       "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6ece/live/4fb2e660-01cb-11f2-857b-116d6e26972c.jpg",
       "source": "BBC News",
-      "sourceId": "bbc-top",
+      "sourceId": "bbc-world",
       "category": "tech",
       "region": "middle-east",
       "publishedAt": "2026-12-27T07:58:57.000Z",
       "breaking": false,
-      "weight": 10,
-      "score": 135
+      "weight": 7,
+      "score": 116
     },
     {
       "id": "1x6bd62",
@@ -2828,7 +3372,7 @@
       "publishedAt": "2026-12-27T07:57:50.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 131
+      "score": 124
     },
     {
       "id": "cubnuw",
@@ -2844,7 +3388,7 @@
       "publishedAt": "2026-12-27T07:54:49.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 127
+      "score": 120
     },
     {
       "id": "1xftij3",
@@ -2860,7 +3404,7 @@
       "publishedAt": "2026-12-27T07:46:30.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 130
+      "score": 123
     },
     {
       "id": "1jzag96",
@@ -2876,7 +3420,7 @@
       "publishedAt": "2026-12-27T07:36:04.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 134
+      "score": 127
     },
     {
       "id": "1d3krw",
@@ -2892,7 +3436,7 @@
       "publishedAt": "2026-12-27T07:25:07.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 126
+      "score": 119
     },
     {
       "id": "niocdt",
@@ -2908,7 +3452,7 @@
       "publishedAt": "2026-12-27T07:25:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 118
+      "score": 111
     },
     {
       "id": "1emtuq9",
@@ -2924,7 +3468,7 @@
       "publishedAt": "2026-12-27T07:24:05.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 118
+      "score": 111
     },
     {
       "id": "v1ee5n",
@@ -2940,7 +3484,7 @@
       "publishedAt": "2026-12-27T07:23:56.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 130
+      "score": 123
     },
     {
       "id": "159s5m8",
@@ -2956,7 +3500,7 @@
       "publishedAt": "2026-12-27T07:22:19.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 118
+      "score": 110
     },
     {
       "id": "1udd81v",
@@ -2972,7 +3516,7 @@
       "publishedAt": "2026-12-27T07:21:55.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 122
+      "score": 114
     },
     {
       "id": "lpkj3h",
@@ -2988,7 +3532,7 @@
       "publishedAt": "2026-12-27T07:20:53.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 118
+      "score": 110
     },
     {
       "id": "4unm98",
@@ -3004,7 +3548,7 @@
       "publishedAt": "2026-12-27T07:18:57.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 130
+      "score": 122
     },
     {
       "id": "1a6clrd",
@@ -3020,7 +3564,7 @@
       "publishedAt": "2026-12-27T07:08:03.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 129
+      "score": 122
     },
     {
       "id": "1kxyocw",
@@ -3036,7 +3580,7 @@
       "publishedAt": "2026-12-27T06:54:12.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 129
+      "score": 122
     },
     {
       "id": "1uln9x9",
@@ -3052,7 +3596,7 @@
       "publishedAt": "2026-12-27T06:49:40.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 125
+      "score": 117
     },
     {
       "id": "1vzw2ja",
@@ -3068,7 +3612,7 @@
       "publishedAt": "2026-12-27T06:31:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 98
+      "score": 91
     },
     {
       "id": "1fvierm",
@@ -3084,7 +3628,7 @@
       "publishedAt": "2026-12-27T06:25:14.000Z",
       "breaking": true,
       "weight": 8,
-      "score": 184
+      "score": 177
     },
     {
       "id": "hl06jg",
@@ -3100,7 +3644,7 @@
       "publishedAt": "2026-12-27T06:23:46.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 132
+      "score": 125
     },
     {
       "id": "te8ewv",
@@ -3116,7 +3660,7 @@
       "publishedAt": "2026-12-27T06:21:42.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 116
+      "score": 108
     },
     {
       "id": "1xsjpf4",
@@ -3132,7 +3676,7 @@
       "publishedAt": "2026-12-27T06:17:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 101
+      "score": 94
     },
     {
       "id": "yqqkjk",
@@ -3141,14 +3685,14 @@
       "summary": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
       "link": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7436/live/9023f950-fd25-11f1-adc9-23e6e114da34.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-top",
-      "category": "world",
+      "source": "BBC Sport",
+      "sourceId": "bbc-sport",
+      "category": "sports",
       "region": "americas",
       "publishedAt": "2026-12-27T06:16:51.000Z",
       "breaking": false,
-      "weight": 10,
-      "score": 131
+      "weight": 6,
+      "score": 108
     },
     {
       "id": "nr49tn",
@@ -3164,7 +3708,7 @@
       "publishedAt": "2026-12-27T06:03:18.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 123
+      "score": 116
     },
     {
       "id": "gnbddn",
@@ -3180,7 +3724,7 @@
       "publishedAt": "2026-12-27T05:54:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 101
+      "score": 94
     },
     {
       "id": "p980j1",
@@ -3196,7 +3740,7 @@
       "publishedAt": "2026-12-27T05:35:27.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 126
+      "score": 119
     },
     {
       "id": "v5jm1n",
@@ -3212,7 +3756,7 @@
       "publishedAt": "2026-12-27T05:18:47.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 126
+      "score": 118
     },
     {
       "id": "1uk0nqf",
@@ -3222,13 +3766,13 @@
       "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5fac/live/301151e0-01b0-11f2-83aa-1be806eb3ef7.jpg",
       "source": "BBC News",
-      "sourceId": "bbc-top",
+      "sourceId": "bbc-politics",
       "category": "tech",
       "region": "europe",
       "publishedAt": "2026-12-27T05:08:33.000Z",
       "breaking": false,
-      "weight": 10,
-      "score": 129
+      "weight": 6,
+      "score": 106
     },
     {
       "id": "m47c6r",
@@ -3244,7 +3788,7 @@
       "publishedAt": "2026-12-27T05:03:03.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 125
+      "score": 118
     },
     {
       "id": "kxjus4",
@@ -3260,7 +3804,7 @@
       "publishedAt": "2026-12-27T05:00:32.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 99
+      "score": 92
     },
     {
       "id": "1xitrsi",
@@ -3276,7 +3820,7 @@
       "publishedAt": "2026-12-27T04:54:08.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 117
+      "score": 110
     },
     {
       "id": "i85vus",
@@ -3292,7 +3836,7 @@
       "publishedAt": "2026-12-27T04:15:02.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 97
+      "score": 90
     },
     {
       "id": "smww6i",
@@ -3308,7 +3852,7 @@
       "publishedAt": "2026-12-27T03:43:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 96
+      "score": 89
     },
     {
       "id": "4g5ucp",
@@ -3324,7 +3868,7 @@
       "publishedAt": "2026-12-27T03:30:57.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 122
+      "score": 115
     },
     {
       "id": "3iqp1y",
@@ -3340,7 +3884,7 @@
       "publishedAt": "2026-12-27T03:22:56.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 122
+      "score": 115
     },
     {
       "id": "131cvjy",
@@ -3356,7 +3900,7 @@
       "publishedAt": "2026-12-27T03:09:00.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 121
+      "score": 114
     },
     {
       "id": "18haj0",
@@ -3372,7 +3916,7 @@
       "publishedAt": "2026-12-27T02:48:08.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 121
+      "score": 113
     },
     {
       "id": "sh1gk6",
@@ -3388,7 +3932,7 @@
       "publishedAt": "2026-12-27T01:44:57.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 118
+      "score": 111
     },
     {
       "id": "5wgrfg",
@@ -3404,7 +3948,7 @@
       "publishedAt": "2026-12-27T00:56:04.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 117
+      "score": 110
     },
     {
       "id": "1ty7bnq",
@@ -3420,7 +3964,7 @@
       "publishedAt": "2026-12-27T00:10:58.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 103
+      "score": 96
     },
     {
       "id": "kla21v",
@@ -3436,7 +3980,7 @@
       "publishedAt": "2026-12-27T00:10:52.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 103
+      "score": 96
     },
     {
       "id": "1orcrrx",
@@ -3452,7 +3996,7 @@
       "publishedAt": "2026-12-27T00:03:03.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 107
+      "score": 100
     },
     {
       "id": "b2of3j",
@@ -3468,7 +4012,7 @@
       "publishedAt": "2026-12-26T23:51:52.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 115
+      "score": 107
     },
     {
       "id": "1mozx76",
@@ -3484,7 +4028,7 @@
       "publishedAt": "2026-12-26T23:51:05.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 119
+      "score": 111
     },
     {
       "id": "1mtbsao",
@@ -3500,7 +4044,7 @@
       "publishedAt": "2026-12-26T23:41:23.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 102
+      "score": 95
     },
     {
       "id": "gab20l",
@@ -3516,7 +4060,7 @@
       "publishedAt": "2026-12-26T23:41:00.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 110
+      "score": 103
     },
     {
       "id": "xfhblz",
@@ -3532,7 +4076,7 @@
       "publishedAt": "2026-12-26T23:28:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 88
+      "score": 81
     },
     {
       "id": "1h359f",
@@ -3548,7 +4092,7 @@
       "publishedAt": "2026-12-26T23:23:49.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 114
+      "score": 107
     },
     {
       "id": "1gl2gk1",
@@ -3564,7 +4108,7 @@
       "publishedAt": "2026-12-26T23:06:43.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 105
+      "score": 98
     },
     {
       "id": "1kn7vor",
@@ -3580,7 +4124,7 @@
       "publishedAt": "2026-12-26T23:05:52.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 117
+      "score": 110
     },
     {
       "id": "1wtx48g",
@@ -3596,7 +4140,7 @@
       "publishedAt": "2026-12-26T23:02:03.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 101
+      "score": 94
     },
     {
       "id": "ral053",
@@ -3612,7 +4156,7 @@
       "publishedAt": "2026-12-26T22:59:23.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 113
+      "score": 106
     },
     {
       "id": "1yrjtef",
@@ -3628,7 +4172,7 @@
       "publishedAt": "2026-12-26T22:57:41.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 109
+      "score": 102
     },
     {
       "id": "1xtip3o",
@@ -3644,7 +4188,7 @@
       "publishedAt": "2026-12-26T22:45:41.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 112
+      "score": 105
     },
     {
       "id": "abu4zy",
@@ -3660,7 +4204,7 @@
       "publishedAt": "2026-12-26T22:37:47.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 100
+      "score": 93
     },
     {
       "id": "14yxu30",
@@ -3676,7 +4220,7 @@
       "publishedAt": "2026-12-26T22:37:30.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 100
+      "score": 93
     },
     {
       "id": "1m373bz",
@@ -3692,7 +4236,7 @@
       "publishedAt": "2026-12-26T22:37:25.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 100
+      "score": 93
     },
     {
       "id": "atdbt5",
@@ -3708,7 +4252,7 @@
       "publishedAt": "2026-12-26T22:37:20.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 100
+      "score": 93
     },
     {
       "id": "1fjnbkr",
@@ -3724,7 +4268,7 @@
       "publishedAt": "2026-12-26T22:37:14.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 100
+      "score": 93
     },
     {
       "id": "8awdm6",
@@ -3740,7 +4284,7 @@
       "publishedAt": "2026-12-26T22:37:09.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 100
+      "score": 93
     },
     {
       "id": "1s4dfno",
@@ -3756,7 +4300,7 @@
       "publishedAt": "2026-12-26T22:37:06.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 100
+      "score": 93
     },
     {
       "id": "r6z1y4",
@@ -3772,7 +4316,7 @@
       "publishedAt": "2026-12-26T22:34:35.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 112
+      "score": 105
     },
     {
       "id": "14a4a72",
@@ -3788,7 +4332,7 @@
       "publishedAt": "2026-12-26T22:00:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 81
+      "score": 74
     },
     {
       "id": "13su568",
@@ -3804,7 +4348,7 @@
       "publishedAt": "2026-12-26T21:54:49.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 111
+      "score": 104
     },
     {
       "id": "hj4ib4",
@@ -3820,23 +4364,7 @@
       "publishedAt": "2026-12-26T21:35:28.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 106
-    },
-    {
-      "id": "z58qem",
-      "lang": "en",
-      "title": "Will Rangers motor on after contrasting Boxing Day in title race?",
-      "summary": "Rangers open up a four-point lead at the top of the Scottish Premiership with a 10th successive victory as Celtic slip up.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c0a7/live/a3ce7c10-0170-11f2-b118-b398feeac5c9.jpg",
-      "source": "BBC Sport",
-      "sourceId": "bbc-sport",
-      "category": "sports",
-      "region": "europe",
-      "publishedAt": "2026-12-26T21:33:58.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 98
+      "score": 99
     },
     {
       "id": "1k25hb9",
@@ -3852,7 +4380,7 @@
       "publishedAt": "2026-12-26T21:16:32.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 97
+      "score": 90
     },
     {
       "id": "1fylnej",
@@ -3868,39 +4396,7 @@
       "publishedAt": "2026-12-26T21:15:57.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 109
-    },
-    {
-      "id": "o6pmh9",
-      "lang": "en",
-      "title": "Thousands rally against Israel's new government, sparking clashes with police",
-      "summary": "Thousands took part in protests that led to clashes with police in Tel Aviv on Saturday night during demonstrations called by former Israeli premier Benjamin Netanyahu against his successor Gadi Eisenkot's government.",
-      "link": "https://www.france24.com/en/middle-east/20261226-thousands-rally-against-israel-s-new-govt-sparking-clashes-with-police",
-      "image": "https://s.france24.com/media/display/f19881b6-0170-11f2-a591-93f4f5b28d02/w:1024/p:16x9/7d85711406f0d6d4ef9ece176b8a9a22e8ec49fe.jpg",
-      "source": "France 24",
-      "sourceId": "f24-en",
-      "category": "tech",
-      "region": "middle-east",
-      "publishedAt": "2026-12-26T21:11:41.000Z",
-      "breaking": false,
-      "weight": 8,
-      "score": 105
-    },
-    {
-      "id": "6wour3",
-      "lang": "en",
-      "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-      "summary": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky claimed Saturday that Moscow is preparing a \"massive\" new strike.",
-      "link": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
-      "image": "https://s.france24.com/media/display/1ed2bbca-0170-11f2-adde-dda51d11c6f2/w:1024/p:16x9/AFP-20261226-HL-DYOVKOV-3428977-v1-HighRes-UkraineKyivRussianBallisticMissileAt.jpg",
-      "source": "France 24",
-      "sourceId": "f24-en",
-      "category": "tech",
-      "region": "europe",
-      "publishedAt": "2026-12-26T21:11:33.000Z",
-      "breaking": false,
-      "weight": 8,
-      "score": 105
+      "score": 102
     },
     {
       "id": "12dmc4m",
@@ -3916,7 +4412,7 @@
       "publishedAt": "2026-12-26T21:05:18.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 109
+      "score": 102
     },
     {
       "id": "1ltqbft",
@@ -3932,39 +4428,7 @@
       "publishedAt": "2026-12-26T20:45:16.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 100
-    },
-    {
-      "id": "12x9eur",
-      "lang": "en",
-      "title": "Watch: Landslide captured on CCTV in Indonesia",
-      "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
-      "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/489e/live/5fa1e2c0-016b-11f2-9787-4bd962d8d534.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-world",
-      "category": "world",
-      "region": "asia",
-      "publishedAt": "2026-12-26T20:33:37.000Z",
-      "breaking": false,
-      "weight": 7,
-      "score": 100
-    },
-    {
-      "id": "1j9gfuu",
-      "lang": "ar",
-      "title": "القيادة الشمالية الإسرائيلية تتأهب بعد اغتيال أبو عيسى",
-      "summary": "أفادت مصادر إعلامية إسرائيلية، مساء السبت، بأن القياة الشمالية للجيش الإسرائيلي باتت في حالة تأهب بعد مقتل القيادي في حزب الله بلال أبو عيسى، إثر غارة إسرائيلية.",
-      "link": "https://www.skynewsarabia.com/middle-east/1913854-%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%AA%D8%AA%D8%A3%D9%87%D8%A8-%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84-%D8%A3%D8%A8%D9%88-%D8%B9%D9%8A%D8%B3%D9%89",
-      "image": "https://images.skynewsarabia.com/images/v1/2026/12/27/1913853/800/450/1-1913853.jpg",
-      "source": "سكاي نيوز عربية",
-      "sourceId": "skyar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-26T20:31:08.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 108
+      "score": 93
     },
     {
       "id": "mg7onz",
@@ -3980,7 +4444,7 @@
       "publishedAt": "2026-12-26T20:30:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 82
+      "score": 75
     },
     {
       "id": "lzn47x",
@@ -3996,23 +4460,7 @@
       "publishedAt": "2026-12-26T20:22:07.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 96
-    },
-    {
-      "id": "906w98",
-      "lang": "en",
-      "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
-      "summary": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/962b/live/175bb7a0-0168-11f2-a655-b7e2774b9899.png",
-      "source": "BBC Sport",
-      "sourceId": "bbc-sport",
-      "category": "sports",
-      "region": "europe",
-      "publishedAt": "2026-12-26T20:21:21.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 96
+      "score": 88
     },
     {
       "id": "6ng04c",
@@ -4028,7 +4476,7 @@
       "publishedAt": "2026-12-26T20:19:36.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 96
+      "score": 88
     },
     {
       "id": "ffaxrs",
@@ -4044,55 +4492,7 @@
       "publishedAt": "2026-12-26T20:11:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 77
-    },
-    {
-      "id": "4u8jdf",
-      "lang": "ar",
-      "title": "آيزنكوت يحذر من تهديد مباشر لاستقرار المجتمع الإسرائيلي",
-      "summary": "حذر رئيس الوزراء الإسرائيلي غادي إيزنكوت من أن حملة متعمدة من التضليل والتحريض ضد حكومته تتحول بشكل متزايد إلى تهديدات وأعمال عنف، وذلك قبيل احتجاج جديد مناهض للحكومة مقرر مساء اليوم في تل أبيب.",
-      "link": "https://www.skynewsarabia.com/world/1913850-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%AD%D8%B0%D8%B1-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%AC%D8%AA%D9%85%D8%B9-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A",
-      "image": "https://images.skynewsarabia.com/images/v1/2026/12/26/1913849/800/450/1-1913849.jpg",
-      "source": "سكاي نيوز عربية",
-      "sourceId": "skyar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-26T19:54:28.000Z",
-      "breaking": true,
-      "weight": 9,
-      "score": 167
-    },
-    {
-      "id": "n73vwc",
-      "lang": "ar",
-      "title": "إعلام إسرائيلي: استهداف رئيس أركان حزب الله في جبل لبنان",
-      "summary": "أفادت هيئة البث الإسرائيلية، مساء السبت، بأن المستهدف في الغارة الإسرائيلية على منطقة دوحة الحص في جبل لبنان، جنوبي بيروت، هو رئيس أركان حزب الله بلال أبو عيسى، وسط مؤشرات أولية ترجح مقتله.",
-      "link": "https://www.skynewsarabia.com/middle-east/1913852-%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A3%D8%B1%D9%83%D8%A7%D9%86-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AC%D8%A8%D9%84-%D9%84%D8%A8%D9%86%D8%A7%D9%86",
-      "image": "https://images.skynewsarabia.com/images/v1/2026/12/26/1913851/800/450/1-1913851.png",
-      "source": "سكاي نيوز عربية",
-      "sourceId": "skyar",
-      "category": "sports",
-      "region": "middle-east",
-      "publishedAt": "2026-12-26T19:51:30.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 107
-    },
-    {
-      "id": "nj31w0",
-      "lang": "ar",
-      "title": "الدفاع المدني السعودي: مقتل امرأتين وإصابة 24 إثر اعتراض صاروخ فوق الرياض",
-      "summary": "كشف الدفاع المدني السعودي بأن القتيلتين إحداهما مصرية والأخرى سورية، مشيراً إلى تضرّر منشآت مدنية في العاصمة السعودية.",
-      "link": "https://www.bbc.com/arabic/articles/cm200w28pj07o",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/58f7/live/ea01a680-0143-11f2-a84a-8b8cbb0ee789.png",
-      "source": "BBC عربي",
-      "sourceId": "bbc-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-26T19:46:00.000Z",
-      "breaking": false,
-      "weight": 7,
-      "score": 98
+      "score": 70
     },
     {
       "id": "acnj53",
@@ -4108,71 +4508,7 @@
       "publishedAt": "2026-12-26T19:39:04.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 102
-    },
-    {
-      "id": "derbft",
-      "lang": "en",
-      "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-      "summary": "Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The blockade is the longest demonstration yet in weeks of protests against Lebanese…",
-      "link": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
-      "image": "https://s.france24.com/media/display/87041980-0163-11f2-bfbb-216aed18483f/w:1024/p:16x9/767e9919e183a89bef29e738fa1a66829d035ae4.jpg",
-      "source": "France 24",
-      "sourceId": "f24-en",
-      "category": "tech",
-      "region": "middle-east",
-      "publishedAt": "2026-12-26T19:35:39.000Z",
-      "breaking": false,
-      "weight": 8,
-      "score": 102
-    },
-    {
-      "id": "q7dstv",
-      "lang": "en",
-      "title": "Parry hat-trick inspires Ospreys win against Scarlets",
-      "summary": "Ospreys co-captain Sam Parry scores a hat-trick of tries as his side routed Scarlets in the United Rugby Championship west Wales derby in Swansea.",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw777jm6xjjjo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/40bc/live/20af1c80-015d-11f2-bc13-2bdd798e3731.jpg",
-      "source": "BBC Sport",
-      "sourceId": "bbc-sport",
-      "category": "tech",
-      "region": "europe",
-      "publishedAt": "2026-12-26T19:35:10.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 94
-    },
-    {
-      "id": "btulmn",
-      "lang": "ar",
-      "title": "بسبب فيديو محمد منير.. منع أصالة وجنات من الغناء في مصر",
-      "summary": "أعلن الفنان مصطفى كامل، نقيب المهن الموسيقية، السبت، منع الفنانتين أصالة نصري وجنات من العمل في مصر لحين انتهاء التحقيقات التي تجريها النقابة بشأن واقعة الفيديو المتداول الذي أثار جدلا واسعا بسبب الحديث عن الفنان الراحل محمد منير.",
-      "link": "https://www.skynewsarabia.com/varieties/1913847-%D8%A8%D8%B3%D8%A8%D8%A8-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1-%D9%85%D9%86%D8%B9-%D8%A3%D8%B5%D8%A7%D9%84%D8%A9-%D9%88%D8%AC%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%BA%D9%86%D8%A7%D8%A1-%D9%85%D8%B5%D8%B1",
-      "image": "https://images.skynewsarabia.com/images/v1/2026/12/26/1913845/800/450/1-1913845.jpg",
-      "source": "سكاي نيوز عربية",
-      "sourceId": "skyar",
-      "category": "culture",
-      "region": "middle-east",
-      "publishedAt": "2026-12-26T19:31:05.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 106
-    },
-    {
-      "id": "12hc210",
-      "lang": "en",
-      "title": "Rotherham apologise after music played as fan treated",
-      "summary": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a069/live/4c21fa10-0160-11f2-84f4-0511ec828f92.jpg",
-      "source": "BBC Sport",
-      "sourceId": "bbc-sport",
-      "category": "sports",
-      "region": "europe",
-      "publishedAt": "2026-12-26T19:27:08.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 94
+      "score": 95
     },
     {
       "id": "5gw43q",
@@ -4188,23 +4524,7 @@
       "publishedAt": "2026-12-26T19:22:15.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 94
-    },
-    {
-      "id": "5g9kdg",
-      "lang": "ar",
-      "title": "ديبي: مهاجمو الجيش التشادي جاؤوا من النيجر",
-      "summary": "قال الرئيس التشادي محمد إدريس ديبي إتنو، السبت، إن مسلحي جماعة بوكو حرام الذين قتلوا 56 عسكريا في هجوم بمنطقة بحيرة تشاد جاؤوا من الأراضي النيجرية وفروا إليها، متعهدا بملاحقتهم.",
-      "link": "https://www.skynewsarabia.com/world/1913841-%D8%AF%D9%8A%D8%A8%D9%8A-%D9%85%D9%87%D8%A7%D8%AC%D9%85%D9%88-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%AA%D8%B4%D8%A7%D8%AF%D9%8A-%D8%AC%D8%A7%D8%A4%D9%88%D8%A7-%D8%A7%D9%84%D9%86%D9%8A%D8%AC%D8%B1",
-      "image": "https://images.skynewsarabia.com/images/v1/2026/12/26/1913840/800/450/1-1913840.jpg",
-      "source": "سكاي نيوز عربية",
-      "sourceId": "skyar",
-      "category": "politics",
-      "region": "africa",
-      "publishedAt": "2026-12-26T19:17:05.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 105
+      "score": 86
     },
     {
       "id": "q39xhh",
@@ -4220,7 +4540,7 @@
       "publishedAt": "2026-12-26T19:03:59.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 97
+      "score": 90
     },
     {
       "id": "1mywckp",
@@ -4236,7 +4556,7 @@
       "publishedAt": "2026-12-26T19:00:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 79
+      "score": 72
     },
     {
       "id": "ma9izd",
@@ -4252,39 +4572,7 @@
       "publishedAt": "2026-12-26T18:59:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 79
-    },
-    {
-      "id": "y6gmbq",
-      "lang": "ar",
-      "title": "زيلينسكي يتهم روسيا باستخدام صواريخ كورية شمالية لضرب كييف",
-      "summary": "قال ⁠الرئيس الأوكراني فولوديمير زيلينسكي السبت إن روسيا استخدمت صواريخ باليستية زودتها بها كوريا الشمالية في هجوم استهدف محطة لتوليد الكهرباء ⁠في كييف.",
-      "link": "https://www.skynewsarabia.com/world/1913843-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%8A%D8%AA%D9%87%D9%85-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D9%83%D9%88%D8%B1%D9%8A%D8%A9-%D8%B4%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%84%D8%B6%D8%B1%D8%A8-%D9%83%D9%8A%D9%8A%D9%81",
-      "image": "https://images.skynewsarabia.com/images/v1/2026/12/26/1913842/800/450/1-1913842.jpg",
-      "source": "سكاي نيوز عربية",
-      "sourceId": "skyar",
-      "category": "sports",
-      "region": "europe",
-      "publishedAt": "2026-12-26T18:52:01.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 105
-    },
-    {
-      "id": "osuwn9",
-      "lang": "ar",
-      "title": "الإمارات تدين الهجوم الإرهابي على دورية عسكرية في تشاد",
-      "summary": "دانت دولة الإمارات العربية المتحدة بشدة الهجوم الإرهابي الذي استهدف دورية عسكرية في جمهورية تشاد الصديقة، والذي أسفر عن مقتل وإصابة عدد من أفراد القوات المسلحة.",
-      "link": "https://www.skynewsarabia.com/world/1913846-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A-%D8%AF%D9%88%D8%B1%D9%8A%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B4%D8%A7%D8%AF",
-      "image": "https://images.skynewsarabia.com/images/v2/2026/12/08/1909637/800/450/1-1909637.jpg",
-      "source": "سكاي نيوز عربية",
-      "sourceId": "skyar",
-      "category": "sports",
-      "region": "middle-east",
-      "publishedAt": "2026-12-26T18:18:10.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 104
+      "score": 72
     },
     {
       "id": "1l7sv4d",
@@ -4300,7 +4588,7 @@
       "publishedAt": "2026-12-26T18:08:04.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 91
+      "score": 84
     },
     {
       "id": "p0fhcw",
@@ -4316,7 +4604,7 @@
       "publishedAt": "2026-12-26T18:04:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 73
+      "score": 66
     },
     {
       "id": "1pxkion",
@@ -4332,87 +4620,7 @@
       "publishedAt": "2026-12-26T18:02:47.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 91
-    },
-    {
-      "id": "u90mg4",
-      "lang": "ar",
-      "title": "إسرائيل تستهدف مسؤول ملف الضفة الغربية في حماس",
-      "summary": "أفاد مراسل \"سكاي نيوز عربية\"، السبت، بمقتل شكيب العويوي، مسؤول ملف الضفة الغربية في حركة حماس، جراء غارة إسرائيلية استهدفته في حي الرمال الجنوبي بمدينة غزة.",
-      "link": "https://www.skynewsarabia.com/middle-east/1913844-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D9%85%D9%84%D9%81-%D8%A7%D9%84%D8%B6%D9%81%D8%A9-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AD%D9%85%D8%A7%D8%B3",
-      "image": "https://images.skynewsarabia.com/images/v2/2026/10/26/1900700/800/450/1-1900700.jpg",
-      "source": "سكاي نيوز عربية",
-      "sourceId": "skyar",
-      "category": "sports",
-      "region": "middle-east",
-      "publishedAt": "2026-12-26T18:01:30.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 103
-    },
-    {
-      "id": "nkf1l5",
-      "lang": "en",
-      "title": "Christmas Saturday Special",
-      "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “American Pope” Author & NPR Host Scott Detrow, Nobel Prize-winning Economist Paul Krugman,…",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
-      "image": "",
-      "source": "Bloomberg",
-      "sourceId": "bbg-en",
-      "category": "business",
-      "region": "americas",
-      "publishedAt": "2026-12-26T17:51:31.000Z",
-      "breaking": false,
-      "weight": 7,
-      "score": 77
-    },
-    {
-      "id": "zc2rwq",
-      "lang": "ar",
-      "title": "ليبيا.. تفاصيل مقترح جديد لتشكيل حكومة الاستحقاق الوطني",
-      "summary": "في تحرك جديد لكسر الجمود السياسي في ليبيا طرح تكتل \"إحياء ليبيا\" مبادرة لتشكيل حكومة موحدة تحت مسمى \"حكومة الاستحقاق الوطني\" تتولى إدارة شؤون البلاد لمدة عام واحد بالتوازي مع مسار انتخابي يستهدف إجراء انتخابات رئاسية وبرلمانية في 24 ديسمبر 2027 وتسليم السلطة إلى المؤسسات المنتخبة مطلع عام 2028.",
-      "link": "https://www.skynewsarabia.com/middle-east/1913836-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D9%85%D9%82%D8%AA%D8%B1%D8%AD-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D9%82-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A",
-      "image": "https://images.skynewsarabia.com/images/v6/2022/12/29/1584466/800/450/1-1584466.jpg",
-      "source": "سكاي نيوز عربية",
-      "sourceId": "skyar",
-      "category": "sports",
-      "region": "africa",
-      "publishedAt": "2026-12-26T17:43:45.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 102
-    },
-    {
-      "id": "ngvqr",
-      "lang": "en",
-      "title": "Boundary pegs removed after injury to Root",
-      "summary": "Boundary pegs that caused an injury to Joe Root will be removed before the second day of England's second Test against South Africa at Centurion Park.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3f1e/live/d4a0e680-0151-11f2-b31d-41f86b6a9378.jpg",
-      "source": "BBC Sport",
-      "sourceId": "bbc-sport",
-      "category": "tech",
-      "region": "europe",
-      "publishedAt": "2026-12-26T17:39:04.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 90
-    },
-    {
-      "id": "pufsco",
-      "lang": "en",
-      "title": "Six-try Bristol beat Newcastle to go top of Prem",
-      "summary": "Bristol clinch a bonus point 36-14 win over Newcastle Red Bulls to move top of the Prem table.",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/aeb9/live/bd9f4260-014c-11f2-b31d-41f86b6a9378.jpg",
-      "source": "BBC Sport",
-      "sourceId": "bbc-sport",
-      "category": "sports",
-      "region": "americas",
-      "publishedAt": "2026-12-26T17:20:21.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 90
+      "score": 84
     },
     {
       "id": "18b9c2i",
@@ -4428,7 +4636,7 @@
       "publishedAt": "2026-12-26T17:20:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 76
+      "score": 68
     },
     {
       "id": "1dc8g0p",
@@ -4444,7 +4652,7 @@
       "publishedAt": "2026-12-26T17:10:46.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 93
+      "score": 86
     },
     {
       "id": "6osswf",
@@ -4460,39 +4668,7 @@
       "publishedAt": "2026-12-26T17:10:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 75
-    },
-    {
-      "id": "1diicn2",
-      "lang": "en",
-      "title": "Garnacho wants to leave Villa in January - Emery",
-      "summary": "Aston Villa boss Unai Emery says Alejandro Garnacho wants to leave the club in the January transfer window.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0df1/live/760ac920-014b-11f2-b31d-41f86b6a9378.jpg",
-      "source": "BBC Sport",
-      "sourceId": "bbc-sport",
-      "category": "sports",
-      "region": "europe",
-      "publishedAt": "2026-12-26T16:51:39.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 89
-    },
-    {
-      "id": "1arhld8",
-      "lang": "ar",
-      "title": "مناصرو حزب الله يستأنفون احتجاجاتهم ضد السلطات اللبنانية ويقطعون الطرق المؤدية إلى مطار بيروت",
-      "summary": "عمد مناصرو حزب الله اللبناني، ظهر السبت، إلى قطع كافة الطرق المؤدية إلى مطار بيروت، وفق ما أعلنت الهيئة المنظمة للتحركات. ودعت الهيئة التابعة للحزب في بيان عصر السبت، المواطنين \"غير المضطرين للسفر\" إلى إعادة جدولة مواعيد سفرهم. وكان الحزب علق الخميس احتجاجاته ليومين لمناسبة عيد الميلاد، بعد أكثر من…",
-      "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261226-%D8%A7%D9%84%D9%82%D8%A7%D8%B3%D9%85-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AE%D9%84%D8%A7%D9%81-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%B6%D8%AF-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D9%82%D8%B7%D8%B9-%D8%A7%D9%84%D8%B7%D8%B1%D9%82-%D8%A7%D9%84%D9%85%D8%A4%D8%AF%D9%8A%D8%A9-%D8%B9%D9%86%D9%81-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
-      "image": "https://s.france24.com/media/display/6ffe65fe-0147-11f2-bee5-93f4f5b28d02/w:1024/p:16x9/AP26360445621965.jpg",
-      "source": "فرانس 24",
-      "sourceId": "f24-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-26T16:48:45.000Z",
-      "breaking": false,
-      "weight": 8,
-      "score": 97
+      "score": 68
     },
     {
       "id": "7w7fo0",
@@ -4508,7 +4684,7 @@
       "publishedAt": "2026-12-26T16:48:08.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 93
+      "score": 85
     },
     {
       "id": "kq0nd3",
@@ -4524,7 +4700,7 @@
       "publishedAt": "2026-12-26T16:47:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 70
+      "score": 63
     },
     {
       "id": "msn9te",
@@ -4540,7 +4716,7 @@
       "publishedAt": "2026-12-26T16:45:35.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 88
+      "score": 81
     },
     {
       "id": "kge8sv",
@@ -4556,15 +4732,15 @@
       "publishedAt": "2026-12-26T16:34:51.000Z",
       "breaking": false,
       "weight": 5,
-      "score": 84
+      "score": 77
     },
     {
       "id": "16g8e9s",
       "lang": "en",
-      "title": "Almost 40 people killed in crushes in Nigeria",
-      "summary": "Almost 40 people have been killed in two crushes in Nigeria over the Christmas period.",
+      "title": "More than 50 people killed in three crushes in Nigeria",
+      "summary": "More than 50 people have been killed in three crushes in Nigeria over the Christmas period.",
       "link": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
-      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nigeria-bauchi-crush_7441854.jpg?20261226163727",
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-bauchi-nigeria-stampede_7442579.jpg?20261227174809",
       "source": "Sky News",
       "sourceId": "sky-en",
       "category": "world",
@@ -4572,23 +4748,7 @@
       "publishedAt": "2026-12-26T16:32:00.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 96
-    },
-    {
-      "id": "1uwb5zn",
-      "lang": "en",
-      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-      "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg",
-      "source": "BBC Sport",
-      "sourceId": "bbc-sport",
-      "category": "sports",
-      "region": "americas",
-      "publishedAt": "2026-12-26T16:28:27.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 88
+      "score": 89
     },
     {
       "id": "1yqhn5o",
@@ -4604,7 +4764,7 @@
       "publishedAt": "2026-12-26T16:14:23.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 91
+      "score": 84
     },
     {
       "id": "icyvb3",
@@ -4620,23 +4780,7 @@
       "publishedAt": "2026-12-26T16:03:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 73
-    },
-    {
-      "id": "uu89ef",
-      "lang": "en",
-      "title": "Lulamba becomes joint-youngest King George winner",
-      "summary": "Five-year-old Lulamba surges to a spectacular victory to become the youngest horse in 76 years to win the King George VI Chase.",
-      "link": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/39b3/live/d87ee1d0-0142-11f2-a84a-8b8cbb0ee789.jpg",
-      "source": "BBC Sport",
-      "sourceId": "bbc-sport",
-      "category": "sports",
-      "region": "europe",
-      "publishedAt": "2026-12-26T15:59:30.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 87
+      "score": 66
     },
     {
       "id": "1fc55rw",
@@ -4652,23 +4796,7 @@
       "publishedAt": "2026-12-26T15:50:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 73
-    },
-    {
-      "id": "1df3bgr",
-      "lang": "en",
-      "title": "Iraq vows 'iron fist' response as militia threatens US embassy",
-      "summary": "Iraq has vowed a tough response after Iran-backed Kataeb Hezbollah threatened the US embassy in Baghdad and the business interests of Prime Minister Ali al-Zaidi amid a government crackdown on the militia.",
-      "link": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
-      "image": "",
-      "source": "DW",
-      "sourceId": "dw-en",
-      "category": "business",
-      "region": "middle-east",
-      "publishedAt": "2026-12-26T15:45:00.000Z",
-      "breaking": false,
-      "weight": 7,
-      "score": 72
+      "score": 65
     },
     {
       "id": "zi869r",
@@ -4684,55 +4812,7 @@
       "publishedAt": "2026-12-26T15:19:58.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 90
-    },
-    {
-      "id": "ssth6r",
-      "lang": "en",
-      "title": "North Korea's Kim opens ski resort in tourism drive",
-      "summary": "Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow.",
-      "link": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-all-1573-rdf",
-      "image": "",
-      "source": "DW",
-      "sourceId": "dw-en",
-      "category": "politics",
-      "region": "europe",
-      "publishedAt": "2026-12-26T13:47:00.000Z",
-      "breaking": false,
-      "weight": 7,
-      "score": 68
-    },
-    {
-      "id": "1lw5twv",
-      "lang": "en",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-world",
-      "category": "world",
-      "region": "europe",
-      "publishedAt": "2026-12-26T13:05:14.000Z",
-      "breaking": false,
-      "weight": 7,
-      "score": 85
-    },
-    {
-      "id": "88issl",
-      "lang": "ar",
-      "title": "سفينة حربية أمريكية قبالة سواحل كوبا تثير مخاوف من ضربة وشيكة",
-      "summary": "شاهد ركاب سفينة سياحية السفينة الحربية التابعة للبحرية الأمريكية هيرشل \"وودي\" وليامز خلال عطلة عيد الميلاد قبالة سواحل كوبا، في وقت تسود فيه المخاوف من شن ضربة عسكرية أمريكية محتملة على الجزيرة التي يحكمها الحزب الشيوعي",
-      "link": "https://www.dw.com/ar/سفينة-حربية-أمريكية-قبالة-سواحل-كوبا-تثير-مخاوف-من-ضربة-وشيكة/a-80297918?maca=ara-rss-ar-all-1125-rdf",
-      "image": "",
-      "source": "DW عربية",
-      "sourceId": "dw-ar",
-      "category": "world",
-      "region": "europe",
-      "publishedAt": "2026-12-26T12:49:00.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 63
+      "score": 82
     },
     {
       "id": "1qkumm5",
@@ -4748,7 +4828,7 @@
       "publishedAt": "2026-12-26T11:12:48.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 77
+      "score": 70
     },
     {
       "id": "1qx8839",
@@ -4764,7 +4844,7 @@
       "publishedAt": "2026-12-26T11:10:48.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 81
+      "score": 74
     },
     {
       "id": "1yiflbb",
@@ -4780,7 +4860,7 @@
       "publishedAt": "2026-12-26T10:59:20.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 77
+      "score": 70
     },
     {
       "id": "8gh3lx",
@@ -4796,7 +4876,7 @@
       "publishedAt": "2026-12-26T10:58:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 63
+      "score": 56
     },
     {
       "id": "zk0u83",
@@ -4812,7 +4892,7 @@
       "publishedAt": "2026-12-26T10:42:00.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 84
+      "score": 77
     },
     {
       "id": "1yzoj6v",
@@ -4828,7 +4908,7 @@
       "publishedAt": "2026-12-26T10:42:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 58
+      "score": 51
     },
     {
       "id": "1jzipf2",
@@ -4844,7 +4924,7 @@
       "publishedAt": "2026-12-26T09:50:53.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 75
+      "score": 67
     },
     {
       "id": "c537yk",
@@ -4860,7 +4940,7 @@
       "publishedAt": "2026-12-26T07:54:39.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 71
+      "score": 64
     },
     {
       "id": "ihtxsz",
@@ -4876,7 +4956,7 @@
       "publishedAt": "2026-12-26T07:45:00.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 78
+      "score": 71
     },
     {
       "id": "7wvxk1",
@@ -4892,7 +4972,7 @@
       "publishedAt": "2026-12-26T07:27:51.000Z",
       "breaking": false,
       "weight": 5,
-      "score": 66
+      "score": 59
     },
     {
       "id": "i834p1",
@@ -4908,7 +4988,7 @@
       "publishedAt": "2026-12-26T07:11:56.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 69
+      "score": 62
     },
     {
       "id": "14umvw0",
@@ -4924,7 +5004,7 @@
       "publishedAt": "2026-12-26T06:39:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 50
+      "score": 43
     },
     {
       "id": "1eu2c95",
@@ -4940,7 +5020,7 @@
       "publishedAt": "2026-12-26T02:46:24.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 64
+      "score": 57
     },
     {
       "id": "1hosm2u",
@@ -4956,7 +5036,7 @@
       "publishedAt": "2026-12-26T00:15:05.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 55
+      "score": 48
     },
     {
       "id": "ljhw4y",
@@ -4972,23 +5052,23 @@
       "publishedAt": "2026-12-26T00:00:29.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 71
+      "score": 64
     },
     {
-      "id": "wpk7kv",
-      "lang": "en",
-      "title": "Bruce Willis' wife calls for US dementia registry",
-      "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-      "link": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-culture",
-      "category": "tech",
-      "region": "americas",
-      "publishedAt": "2026-12-25T21:01:04.000Z",
+      "id": "q95x8r",
+      "lang": "ar",
+      "title": "الجيش السوداني يتهم قوات الدعم السريع بشن هجوم انطلاقا من إثيوبيا",
+      "summary": "ألهب هجوم معبر القالابات الحدودي، الصراع القائم بين الخرطوم وأديس أبابا المتهمة بدعم قوات الدعم السريع، والخرطوم تدعو إلى ⁠اجتماعين طارئين وإيفاد بعثة مستقلة لتقصّي الحقائق والتحقيق في الهجمات.",
+      "link": "https://www.dw.com/ar/الجيش-السوداني-يتهم-قوات-الدعم-السريع-بشن-هجوم-انطلاقا-من-إثيوبيا/a-80296500?maca=ara-rss-ar-all-1125-rdf",
+      "image": "",
+      "source": "DW عربية",
+      "sourceId": "dw-ar",
+      "category": "world",
+      "region": "africa",
+      "publishedAt": "2026-12-25T21:48:00.000Z",
       "breaking": false,
-      "weight": 5,
-      "score": 45
+      "weight": 6,
+      "score": 25
     },
     {
       "id": "1uszrhn",
@@ -5004,7 +5084,7 @@
       "publishedAt": "2026-12-25T18:53:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 27
+      "score": 24
     },
     {
       "id": "fncbtf",
@@ -5183,22 +5263,6 @@
       "score": 50
     },
     {
-      "id": "ajj3q6",
-      "lang": "ar",
-      "title": "كيف يستقبل مسيحيو المشرق أعياد الميلاد هذا العام؟",
-      "summary": "يحتفل ملايين المسيحيين حول العالم، الجمعة 25 ديسمبر/كانون الأول 2026، بعيد الميلاد، فيما تستقبل مجتمعات مسيحية عدة في منطقة الشرق الأوسط هذه المناسبة وسط تحديات أمنية وسياسية واقتصادية.",
-      "link": "https://www.bbc.com/arabic/articles/ckd77nzpxydeo",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a9bd/live/d0afad10-ffba-11f1-b462-6bbda1ac84cb.jpg",
-      "source": "BBC عربي",
-      "sourceId": "bbc-ar",
-      "category": "business",
-      "region": "middle-east",
-      "publishedAt": "2026-12-24T17:08:40.000Z",
-      "breaking": false,
-      "weight": 7,
-      "score": 46
-    },
-    {
       "id": "yfzj3z",
       "lang": "ar",
       "title": "أنطون في بلا قيود: الثقافة لن تغيّر شيئا إن لم تقترن بفعل سياسي",
@@ -5343,15 +5407,15 @@
       "score": 42
     },
     {
-      "id": "qj752a",
+      "id": "1218jk5",
       "lang": "ar",
-      "title": "إيران تتمسك ببرنامجها النووي وترفض نقل اليورانيوم المخصب إلى الخارج",
-      "summary": "أكدت إيران عزمها مواصلة أنشطتها النووية بوتيرة أقوى من السابق، نافية إجراء أي مفاوضات لنقل اليورانيوم المخصب إلى الخارج، وسط استمرار الغموض بشأن مصير مخزونها بعد الضربات الأمريكية الإسرائيلية.",
-      "link": "https://www.dw.com/ar/إيران-تتمسك-ببرنامجها-النووي-وترفض-نقل-اليورانيوم-المخصب-إلى-الخارج/live-80290907?maca=ara-rss-ar-all-1125-rdf",
+      "title": "اليمن: 18 قتيلاً في تعز وتبادل للاتهامات بين الحوثيين والقوات الحكومية",
+      "summary": "قُتل 18 شخصاً على الأقل في هجوم استهدف سوقاً بمدينة تعز اليمنية، وسط تضارب الروايات بشأن الجهة المسؤولة. ويأتي ذلك مع تصاعد المواجهات بين الحوثيين والقوات الحكومية واتساع الهجمات المتبادلة مع السعودية.",
+      "link": "https://www.dw.com/ar/اليمن-18-قتيلاً-في-تعز-وتبادل-للاتهامات-بين-الحوثيين-والقوات-الحكومية/live-80290907?maca=ara-rss-ar-all-1125-rdf",
       "image": "",
       "source": "DW عربية",
       "sourceId": "dw-ar",
-      "category": "world",
+      "category": "sports",
       "region": "middle-east",
       "publishedAt": "2026-12-24T07:55:00.000Z",
       "breaking": false,
@@ -6079,22 +6143,6 @@
       "score": 42
     },
     {
-      "id": "1nb4wgv",
-      "lang": "en",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-business",
-      "category": "sports",
-      "region": "europe",
-      "publishedAt": "2026-12-21T22:46:57.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 42
-    },
-    {
       "id": "x22a75",
       "lang": "en",
       "title": "Famous fans celebrate 50 years of Aardman's animation magic",
@@ -6159,22 +6207,6 @@
       "score": 24
     },
     {
-      "id": "1cem7t",
-      "lang": "en",
-      "title": "PM vows to take action after anonymous briefings against the King",
-      "summary": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.",
-      "link": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/31ec/live/2ee5e640-fd47-11f1-846a-eb263a05727a.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-politics",
-      "category": "tech",
-      "region": "americas",
-      "publishedAt": "2026-12-21T12:58:47.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 42
-    },
-    {
       "id": "1klgr2x",
       "lang": "ar",
       "title": "زفاف افتراضي.. وكلاء الذكاء الاصطناعي يدخلون القفص الذهبي!",
@@ -6218,38 +6250,6 @@
       "category": "business",
       "region": "europe",
       "publishedAt": "2026-12-21T00:27:51.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 42
-    },
-    {
-      "id": "1dtnzma",
-      "lang": "ar",
-      "title": "هجمات سيبرانية واسعة تطال شركات كبرى في أوروبا وأستراليا",
-      "summary": "شهدت عدة مجموعات كبيرة في أوروبا هجمات سيبرانية أثرت على سير خدماتها والبيانات الشخصية لزبائنها، بحسب ما أكّدت الشركات المعنيّة. كذلك تعرضت وزارة الداخلية الأسترالية وسلسلة متاجر ألدي للمواد الغذائية لهجمات سيبرانية.",
-      "link": "https://www.dw.com/ar/هجمات-سيبرانية-واسعة-تطال-شركات-كبرى-في-أوروبا-وأستراليا/a-80268535?maca=ara-rss-ar-all-1125-rdf",
-      "image": "",
-      "source": "DW عربية",
-      "sourceId": "dw-ar",
-      "category": "business",
-      "region": "europe",
-      "publishedAt": "2026-12-20T20:43:00.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 24
-    },
-    {
-      "id": "reoi36",
-      "lang": "en",
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-      "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-business",
-      "category": "culture",
-      "region": "americas",
-      "publishedAt": "2026-12-20T20:05:13.000Z",
       "breaking": false,
       "weight": 6,
       "score": 42
@@ -6735,6 +6735,22 @@
       "score": 24
     },
     {
+      "id": "1h7mx4b",
+      "lang": "ar",
+      "title": "التصعيد في شرق السودان يثير القلق الإقليمي.. ما حسابات مصر وإثيوبيا؟",
+      "summary": "يدفع التصعيد في محيط الدمازين بشرق السودان المنطقة نحو مرحلة جديدة من التعقيد مع اتساع الحرب. وتكتسب التطورات أهمية بفعل قربها من البحر الأحمر ما يضع مصر وإثيوبيا أمام حسابات متشابكة مع استمرار نزاع سد النهضة.",
+      "link": "https://www.dw.com/ar/التصعيد-في-شرق-السودان-يثير-القلق-الإقليمي-ما-حسابات-مصر-وإثيوبيا؟/a-80190878?maca=ara-rss-ar-all-1125-rdf",
+      "image": "",
+      "source": "DW عربية",
+      "sourceId": "dw-ar",
+      "category": "world",
+      "region": "middle-east",
+      "publishedAt": "2026-12-11T06:38:00.000Z",
+      "breaking": false,
+      "weight": 6,
+      "score": 24
+    },
+    {
       "id": "lxrtpy",
       "lang": "en",
       "title": "Why packaging is becoming collectable",
@@ -6941,22 +6957,6 @@
       "breaking": false,
       "weight": 6,
       "score": 42
-    },
-    {
-      "id": "v6x040",
-      "lang": "ar",
-      "title": "وزير الدفاع الألماني يحذر من \"التهديد الروسي الهجين\" ومن اتساع الحرب إلى بحر البلطيق",
-      "summary": "حذر وزير الدفاع الألماني بوريس بيستوريوس خلال زيارته لليتوانيا من تزايد \"العدوان الروسي الهجين\"، داعيا أوكرانيا في الوقت ذاته لتجنب توسيع الحرب نحو بحر البلطيق. من جانب آخر اتهمت ألمانيا رجلا وامرأة بالتجسس لصالح روسيا.",
-      "link": "https://www.dw.com/ar/وزير-الدفاع-الألماني-يحذر-من-التهديد-الروسي-الهجين-ومن-اتساع-الحرب-إلى-بحر-البلطيق/a-80112323?maca=ara-rss-ar-all-1125-rdf",
-      "image": "",
-      "source": "DW عربية",
-      "sourceId": "dw-ar",
-      "category": "politics",
-      "region": "europe",
-      "publishedAt": "2026-12-01T22:22:00.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 24
     },
     {
       "id": "1b442fq",
