@@ -41,7 +41,7 @@ const I18N = {
     published: 'Published',
     newStories: (n) => (n === 1 ? '1 new story added' : `${n} new stories added`),
     offline: 'Connection lost. Showing the last stories we received.',
-    foot: (n) => `${n} stories from BBC, Al Jazeera, France 24, Sky News, Sky News Arabia, DW and Bloomberg. Rebuilt automatically from their public feeds; every story links to the original article.`,
+    foot: (n) => `${n} stories from BBC, Al Jazeera, France 24, Sky News, Sky News Arabia, DW and Bloomberg. Sky News Arabia and DW are read in your browser every minute; the others arrive when the automatic rebuild from their public feeds runs. Every story links to the original article.`,
     next: 'next',
     close: 'Close'
   },
@@ -72,7 +72,7 @@ const I18N = {
     published: 'نُشر',
     newStories: (n) => (n === 1 ? 'أُضيف خبر جديد' : `أُضيف ${n} خبر جديد`),
     offline: 'انقطع الاتصال. نعرض آخر الأخبار التي وصلتنا.',
-    foot: (n) => `${n} خبر من BBC والجزيرة وفرانس 24 وسكاي نيوز وسكاي نيوز عربية وDW وبلومبرغ. يُحدَّث تلقائياً من مصادرها العامة، وكل خبر يفتح مقاله الأصلي.`,
+    foot: (n) => `${n} خبر من BBC والجزيرة وفرانس 24 وسكاي نيوز وسكاي نيوز عربية وDW وبلومبرغ. سكاي نيوز عربية وDW يُقرآن في متصفحك كل دقيقة، والباقي يصل عند إعادة البناء التلقائي من مصادرها العامة. وكل خبر يفتح مقاله الأصلي.`,
     next: 'التالي',
     close: 'إغلاق'
   }
@@ -86,6 +86,7 @@ const state = {
   region: 'all',
   time: 'all',
   saved: new Set(JSON.parse(localStorage.getItem('rsm4news.saved') || '[]')),
+  savedItems: JSON.parse(localStorage.getItem('rsm4news.savedItems') || '{}'),
   savedOnly: false,
   seen: new Set(),
   heroId: null,
@@ -248,7 +249,10 @@ function badges(item) {
   const tr = t();
   const bits = [];
   if (item.breaking) bits.push(`<span class="badge badge--breaking">${esc(tr.breaking)}</span>`);
-  bits.push(`<span class="badge badge--live"><span class="badge__dot"></span>${esc(tr.live)}</span>`);
+  const ageMin = item.publishedAt ? (Date.now() - Date.parse(item.publishedAt)) / 60000 : 999;
+  if (item.breaking || ageMin < 30) {
+    bits.push(`<span class="badge badge--live"><span class="badge__dot"></span>${esc(tr.live)}</span>`);
+  }
   bits.push(`<span class="badge badge--cat">${esc(tr.cats[item.category] || item.category)}</span>`);
   bits.push(`<span class="badge badge--verified"><span class="badge__check">✓</span>${esc(tr.verified)}</span>`);
   return bits.join('');
@@ -343,7 +347,14 @@ function renderResults(items) {
 
 function render() {
   let items = visibleItems();
-  if (state.savedOnly) items = items.filter((i) => state.saved.has(i.id));
+  if (state.savedOnly) {
+    const present = new Map(items.map((i) => [i.id, i]));
+    items = [...state.saved]
+      .map((id) => present.get(id) || state.savedItems[id])
+      .filter(Boolean)
+      .filter((i) => i.lang === state.lang)
+      .sort((a, b) => (Date.parse(b.publishedAt) || 0) - (Date.parse(a.publishedAt) || 0));
+  }
   const filtered = isFiltered();
 
   $('#rows').hidden = filtered;
@@ -472,9 +483,16 @@ function updateSaveButtons() {
 
 function toggleSave(id) {
   if (!id) return;
-  if (state.saved.has(id)) state.saved.delete(id);
-  else state.saved.add(id);
+  const item = state.items.find((i) => i.id === id);
+  if (state.saved.has(id)) {
+    state.saved.delete(id);
+    delete state.savedItems[id];
+  } else {
+    state.saved.add(id);
+    if (item) state.savedItems[id] = item;
+  }
   localStorage.setItem('rsm4news.saved', JSON.stringify([...state.saved]));
+  localStorage.setItem('rsm4news.savedItems', JSON.stringify(state.savedItems));
   renderPills();
   if (state.savedOnly) render();
   $$(`[data-save="${CSS.escape(id)}"]`).forEach((btn) => {

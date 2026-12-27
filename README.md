@@ -8,10 +8,14 @@ headlines rebuilt from trusted public feeds by a scheduled GitHub Action.
 - `scripts/fetch-news.mjs` pulls the RSS feeds of BBC, Al Jazeera, France 24, Sky News,
   Sky News Arabia, DW and Bloomberg, normalises every story (title, summary, image, source,
   category, region, timestamp) and writes `data/news.json`.
-- `.github/workflows/refresh.yml` runs that script every 5 minutes and commits the file when
-  the stories changed. GitHub Pages redeploys on that commit.
-- `index.html` + `assets/app.js` read `data/news.json` every 60 seconds, prepend anything new
-  and show a toast with the count. No build step, no dependencies, no keys.
+- `.github/workflows/refresh.yml` runs that script on a 10-minute cron and commits the file
+  when the stories changed. GitHub Pages redeploys on that commit. Be aware that GitHub
+  throttles scheduled workflows on this account to a few runs a day, so this route alone is
+  not minute-fresh.
+- `index.html` + `assets/app.js` read `data/news.json` every 60 seconds, and in the same pass
+  fetch the outlets that allow cross-origin reads (Sky News Arabia, DW English, DW Arabic)
+  directly in the browser, merge them and de-duplicate by story id, prepend anything new and
+  show a toast with the count. No build step, no dependencies, no keys.
 
 ## Failure behaviour
 
