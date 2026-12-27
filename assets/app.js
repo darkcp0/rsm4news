@@ -79,7 +79,7 @@ const I18N = {
 };
 
 const state = {
-  lang: new URLSearchParams(location.search).get('lang') || localStorage.getItem('rsm4news.lang') || 'en',
+  lang: new URLSearchParams(location.search).get('lang') || localStorage.getItem('rsm4news.lang') || 'ar',
   items: [],
   updatedAt: null,
   query: '',

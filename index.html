@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RSM4NEWS — Breaking world news in English &amp; العربية</title>
-<meta name="description" content="RSM4NEWS: breaking, verified world news from trusted agencies, in English and Arabic, updated every minute.">
+<title>RSM4NEWS — أخبار العالم العاجلة بالعربية والإنجليزية</title>
+<meta name="description" content="RSM4NEWS: أخبار العالم العاجلة والموثوقة من وكالات معتمدة، بالعربية والإنجليزية، تتحدث تلقائياً.">
 <meta name="theme-color" content="#141414">
 <meta property="og:title" content="RSM4NEWS">
 <meta property="og:description" content="Breaking, verified world news in English and Arabic.">
@@ -17,7 +17,7 @@
 </head>
 <body>
 
-<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<a class="skip" href="#main" data-i18n="skip">تخطَّ إلى المحتوى</a>
 
 <header class="topbar" id="topbar">
   <div class="topbar__inner">
@@ -26,31 +26,31 @@
     </a>
 
     <nav class="nav" id="nav" aria-label="Categories">
-      <button class="nav__link is-active" data-jump="row-top" data-i18n="nav.home">Home</button>
-      <button class="nav__link" data-jump="row-breaking" data-i18n="nav.breaking">Breaking</button>
-      <button class="nav__link" data-jump="row-top" data-i18n="nav.world">World</button>
-      <button class="nav__link" data-jump="row-politics" data-i18n="nav.politics">Politics</button>
-      <button class="nav__link" data-jump="row-politics" data-i18n="nav.business">Business</button>
-      <button class="nav__link" data-jump="row-tech" data-i18n="nav.tech">Tech</button>
-      <button class="nav__link" data-jump="row-sports" data-i18n="nav.sports">Sports</button>
+      <button class="nav__link is-active" data-jump="row-top" data-i18n="nav.home">الرئيسية</button>
+      <button class="nav__link" data-jump="row-breaking" data-i18n="nav.breaking">عاجل</button>
+      <button class="nav__link" data-jump="row-top" data-i18n="nav.world">العالم</button>
+      <button class="nav__link" data-jump="row-politics" data-i18n="nav.politics">سياسة</button>
+      <button class="nav__link" data-jump="row-politics" data-i18n="nav.business">اقتصاد</button>
+      <button class="nav__link" data-jump="row-tech" data-i18n="nav.tech">تقنية</button>
+      <button class="nav__link" data-jump="row-sports" data-i18n="nav.sports">رياضة</button>
     </nav>
 
     <div class="tools">
       <div class="search">
         <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 1 0 4.55 13.46l4.24 4.25 1.42-1.42-4.25-4.24A7.5 7.5 0 0 0 10.5 3Zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11Z"/></svg>
-        <input id="search" type="search" autocomplete="off" spellcheck="false" data-i18n-placeholder="searchPlaceholder" placeholder="Search headlines or sources">
+        <input id="search" type="search" autocomplete="off" spellcheck="false" data-i18n-placeholder="searchPlaceholder" placeholder="ابحث في العناوين أو المصادر">
         <button class="search__clear" id="searchClear" type="button" aria-label="Clear search" hidden>&times;</button>
       </div>
 
       <div class="live" id="liveChip" aria-live="off">
         <span class="live__dot"></span>
-        <span class="live__text" id="updatedText">Updated just now</span>
+        <span class="live__text" id="updatedText">حُدِّث الآن</span>
         <span class="live__count" id="countdown">60</span>
       </div>
 
       <div class="langswitch" role="group" aria-label="Language">
-        <button class="langswitch__opt is-active" id="langEn" type="button">English</button>
-        <button class="langswitch__opt" id="langAr" type="button">العربية</button>
+        <button class="langswitch__opt is-active" id="langAr" type="button">العربية</button>
+        <button class="langswitch__opt" id="langEn" type="button">English</button>
       </div>
     </div>
   </div>
@@ -67,13 +67,13 @@
       <p class="hero__summary" id="heroSummary"></p>
       <div class="hero__meta" id="heroMeta"></div>
       <div class="hero__actions">
-        <button class="btn btn--primary" id="heroRead" type="button" data-i18n="readFull">Read Full Story</button>
-        <button class="btn btn--ghost" id="heroSave" type="button" data-i18n="saveLater">Save for Later</button>
+        <button class="btn btn--primary" id="heroRead" type="button" data-i18n="readFull">اقرأ الخبر كامل</button>
+        <button class="btn btn--ghost" id="heroSave" type="button" data-i18n="saveLater">حفظ لوقت لاحق</button>
       </div>
     </div>
   </section>
 
-  <p class="offline" id="offline" hidden data-i18n="offline">Connection lost. Showing the last stories we received.</p>
+  <p class="offline" id="offline" hidden data-i18n="offline">انقطع الاتصال. نعرض آخر الأخبار التي وصلتنا.</p>
 
   <section class="filters" aria-label="Filters">
     <div class="pills" id="regionPills"></div>
@@ -85,7 +85,7 @@
   <section class="results" id="results" hidden>
     <h2 class="row__title" id="resultsTitle"></h2>
     <div class="grid" id="resultsGrid"></div>
-    <p class="empty" id="resultsEmpty" hidden data-i18n="empty">No stories match your filters.</p>
+    <p class="empty" id="resultsEmpty" hidden data-i18n="empty">لا توجد أخبار مطابقة.</p>
   </section>
 
 </main>
@@ -108,8 +108,8 @@
       <p class="modal__summary" id="modalSummary"></p>
       <div class="modal__meta" id="modalMeta"></div>
       <div class="modal__actions">
-        <a class="btn btn--primary" id="modalLink" href="#" target="_blank" rel="noopener" data-i18n="openArticle">Open original article</a>
-        <button class="btn btn--ghost" id="modalSave" type="button" data-i18n="saveLater">Save for Later</button>
+        <a class="btn btn--primary" id="modalLink" href="#" target="_blank" rel="noopener" data-i18n="openArticle">افتح المقال الأصلي</a>
+        <button class="btn btn--ghost" id="modalSave" type="button" data-i18n="saveLater">حفظ لوقت لاحق</button>
       </div>
     </div>
   </article>
