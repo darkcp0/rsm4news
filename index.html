@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RSM4NEWS — Breaking world news in English &amp; العربية</title>
+<meta name="description" content="RSM4NEWS: breaking, verified world news from trusted agencies, in English and Arabic, updated every minute.">
+<meta name="theme-color" content="#141414">
+<meta property="og:title" content="RSM4NEWS">
+<meta property="og:description" content="Breaking, verified world news in English and Arabic.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23141414'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='bold' text-anchor='middle' fill='%23E50914'%3EN4%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="topbar" id="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="./" dir="ltr" aria-label="RSM4NEWS">
+      <span class="brand__mark">RSM4</span><span class="brand__news">NEWS</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Categories">
+      <button class="nav__link is-active" data-jump="row-top" data-i18n="nav.home">Home</button>
+      <button class="nav__link" data-jump="row-breaking" data-i18n="nav.breaking">Breaking</button>
+      <button class="nav__link" data-jump="row-top" data-i18n="nav.world">World</button>
+      <button class="nav__link" data-jump="row-politics" data-i18n="nav.politics">Politics</button>
+      <button class="nav__link" data-jump="row-politics" data-i18n="nav.business">Business</button>
+      <button class="nav__link" data-jump="row-tech" data-i18n="nav.tech">Tech</button>
+      <button class="nav__link" data-jump="row-sports" data-i18n="nav.sports">Sports</button>
+    </nav>
+
+    <div class="tools">
+      <div class="search">
+        <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 1 0 4.55 13.46l4.24 4.25 1.42-1.42-4.25-4.24A7.5 7.5 0 0 0 10.5 3Zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11Z"/></svg>
+        <input id="search" type="search" autocomplete="off" spellcheck="false" data-i18n-placeholder="searchPlaceholder" placeholder="Search headlines or sources">
+        <button class="search__clear" id="searchClear" type="button" aria-label="Clear search" hidden>&times;</button>
+      </div>
+
+      <div class="live" id="liveChip" aria-live="off">
+        <span class="live__dot"></span>
+        <span class="live__text" id="updatedText">Updated just now</span>
+        <span class="live__count" id="countdown">60</span>
+      </div>
+
+      <div class="langswitch" role="group" aria-label="Language">
+        <button class="langswitch__opt is-active" id="langEn" type="button">English</button>
+        <button class="langswitch__opt" id="langAr" type="button">العربية</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="hero" aria-live="polite">
+    <div class="hero__media" id="heroMedia"><div class="hero__fallback"></div></div>
+    <div class="hero__shade"></div>
+    <div class="hero__body">
+      <div class="badges" id="heroBadges"></div>
+      <h1 class="hero__title" id="heroTitle"></h1>
+      <p class="hero__summary" id="heroSummary"></p>
+      <div class="hero__meta" id="heroMeta"></div>
+      <div class="hero__actions">
+        <button class="btn btn--primary" id="heroRead" type="button" data-i18n="readFull">Read Full Story</button>
+        <button class="btn btn--ghost" id="heroSave" type="button" data-i18n="saveLater">Save for Later</button>
+      </div>
+    </div>
+  </section>
+
+  <p class="offline" id="offline" hidden data-i18n="offline">Connection lost. Showing the last stories we received.</p>
+
+  <section class="filters" aria-label="Filters">
+    <div class="pills" id="regionPills"></div>
+    <div class="pills" id="timePills"></div>
+  </section>
+
+  <div class="rows" id="rows"></div>
+
+  <section class="results" id="results" hidden>
+    <h2 class="row__title" id="resultsTitle"></h2>
+    <div class="grid" id="resultsGrid"></div>
+    <p class="empty" id="resultsEmpty" hidden data-i18n="empty">No stories match your filters.</p>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__inner">
+    <div class="foot__brand"><span class="brand__mark">RSM4</span><span class="brand__news">NEWS</span></div>
+    <p class="foot__note" id="footNote"></p>
+  </div>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <article class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal__close" type="button" data-close aria-label="Close">&times;</button>
+    <div class="modal__media"><img id="modalImage" alt=""><div class="modal__fallback"></div></div>
+    <div class="modal__body">
+      <div class="badges" id="modalBadges"></div>
+      <h2 class="modal__title" id="modalTitle"></h2>
+      <p class="modal__summary" id="modalSummary"></p>
+      <div class="modal__meta" id="modalMeta"></div>
+      <div class="modal__actions">
+        <a class="btn btn--primary" id="modalLink" href="#" target="_blank" rel="noopener" data-i18n="openArticle">Open original article</a>
+        <button class="btn btn--ghost" id="modalSave" type="button" data-i18n="saveLater">Save for Later</button>
+      </div>
+    </div>
+  </article>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<noscript><p class="noscript">RSM4NEWS needs JavaScript to load the headlines.</p></noscript>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
