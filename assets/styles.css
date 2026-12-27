@@ -691,7 +691,8 @@ html[dir="rtl"] .modal__title { line-height: 1.4; }
   .nav { order: 5; flex: 1 1 100%; display: flex; padding-bottom: 2px; }
   .nav__link { padding: 4px 8px; font-size: 0.84rem; }
   .langswitch__opt { padding: 6px 11px; font-size: 0.76rem; }
-  .hero { min-height: 64vh; }
+  .hero { min-height: 56vh; }
+  .hero__media img { object-position: 50% 40%; }
   .hero__body { max-inline-size: 100%; padding-bottom: 22px; }
   .hero__summary { -webkit-line-clamp: 4; }
   .filters { padding-top: 14px; gap: 8px; }
