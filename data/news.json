@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-27T16:45:26.241Z",
+  "updatedAt": "2026-12-27T17:32:58.592Z",
   "sources": [
     {
       "id": "bbc-top",
       "name": "BBC News",
       "lang": "en",
       "status": "ok",
-      "count": 26
+      "count": 27
     },
     {
       "id": "bbc-world",
       "name": "BBC News",
       "lang": "en",
       "status": "ok",
-      "count": 26
+      "count": 24
     },
     {
       "id": "bbc-politics",
@@ -41,7 +41,7 @@
       "name": "BBC Sport",
       "lang": "en",
       "status": "ok",
-      "count": 78
+      "count": 79
     },
     {
       "id": "bbc-culture",
@@ -83,7 +83,7 @@
       "name": "Bloomberg",
       "lang": "en",
       "status": "ok",
-      "count": 6
+      "count": 7
     },
     {
       "id": "aj-ar",
@@ -122,10 +122,170 @@
     }
   ],
   "counts": {
-    "en": 429,
+    "en": 426,
     "ar": 183
   },
   "items": [
+    {
+      "id": "l3vds6",
+      "lang": "ar",
+      "title": "إيران: سنواصل عملنا النووي \"بعزم أكبر من ذي قبل\"",
+      "summary": "رئيس منظمة الطاقة الذرية الإيرانية محمد إسلامي يؤكد أنه لم يطرأ أي تراجع على وتيرة الأنشطة النووية الإيرانية أو على نطاقها، ويتهم الوكالة الدولية للطاقة الذرية بالسعي لتقييم آثار الضربات العسكرية لصالح خصوم طهران...",
+      "link": "https://www.bbc.com/arabic/articles/cqvggm99en79o",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/43d5/live/06e47f30-021a-11f2-bd56-651598cca0c5.png",
+      "source": "BBC عربي",
+      "sourceId": "bbc-ar",
+      "category": "world",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T17:26:16.000Z",
+      "breaking": false,
+      "weight": 7,
+      "score": 142
+    },
+    {
+      "id": "1jkx6y",
+      "lang": "en",
+      "title": "'Horrified' and resentful - how Putin's KGB past tells us what he might do next",
+      "summary": "",
+      "link": "https://news.sky.com/story/from-spy-to-president-how-putins-kgb-past-may-have-shaped-his-mindset-13627899",
+      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-putin-kgb_7441432.jpg?20261225215500",
+      "source": "Sky News",
+      "sourceId": "sky-en",
+      "category": "world",
+      "region": "americas",
+      "publishedAt": "2026-12-27T17:26:00.000Z",
+      "breaking": true,
+      "weight": 8,
+      "score": 206
+    },
+    {
+      "id": "elzpbw",
+      "lang": "en",
+      "title": "Glasgow edge tight 1872 Cup tussle to go top of URC",
+      "summary": "Glasgow Warriors edge out Edinburgh by a single late score at Murrayfield as they leapfrogged their Scottish rivals in the United Rugby Championship.",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yyvg2z90yo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/76a3/live/799a0620-0216-11f2-bd56-651598cca0c5.jpg",
+      "source": "BBC Sport",
+      "sourceId": "bbc-sport",
+      "category": "sports",
+      "region": "europe",
+      "publishedAt": "2026-12-27T17:16:53.000Z",
+      "breaking": false,
+      "weight": 6,
+      "score": 137
+    },
+    {
+      "id": "3s85rq",
+      "lang": "ar",
+      "title": "مناصرو حزب الله يقطعون طريقا رئيسيا في بيروت",
+      "summary": "أفاد مراسل سكاي نيوز عربية، الأحد، بأن مناصرين لحزب الله قطعوا طريق بشارة الخوري في العاصمة اللبنانية بيروت، في إطار التحركات الاحتجاجية المتواصلة منذ أسابيع، وسط تصاعد التوتر بين الحزب والسلطات اللبنانية.",
+      "link": "https://www.skynewsarabia.com/middle-east/1913994-%D9%85%D9%86%D8%A7%D8%B5%D8%B1%D9%88-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D9%82%D8%B7%D8%B9%D9%88%D9%86-%D8%B7%D8%B1%D9%8A%D9%82%D8%A7-%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A7-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
+      "image": "https://images.skynewsarabia.com/images/v1/2026/12/07/1909524/800/450/1-1909524.jpg",
+      "source": "سكاي نيوز عربية",
+      "sourceId": "skyar",
+      "category": "world",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T17:13:52.000Z",
+      "breaking": true,
+      "weight": 9,
+      "score": 209
+    },
+    {
+      "id": "lw8ou",
+      "lang": "en",
+      "title": "Cameroon: Many killed in Tiakola concert crush",
+      "summary": "Over 20 people lost their lives in a crowd crush at a military stadium in the Cameroon's capital of Yaounde, where thousands had gathered to attend a concert by the French-Congolese rap artist Tiakola.",
+      "link": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf",
+      "image": "",
+      "source": "DW",
+      "sourceId": "dw-en",
+      "category": "culture",
+      "region": "africa",
+      "publishedAt": "2026-12-27T17:10:00.000Z",
+      "breaking": false,
+      "weight": 7,
+      "score": 123
+    },
+    {
+      "id": "sjbmkt",
+      "lang": "en",
+      "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+      "summary": "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.",
+      "link": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+      "image": "",
+      "source": "Al Jazeera",
+      "sourceId": "aj-en",
+      "category": "tech",
+      "region": "europe",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "breaking": true,
+      "weight": 9,
+      "score": 191
+    },
+    {
+      "id": "t9kil0",
+      "lang": "ar",
+      "title": "\"كابوس في الأجواء\".. اتهامات لروسيا بالتلاعب بملاحة الطائرات في أوروبا",
+      "summary": "كشف تقرير عن تعرض رحلات جوية بريطانية خلال عام 2026 للتلاعب بإشارات \"جي بي إس\" ما أدى إلى ظهور طائرات في مواقع وهمية وسط شبهات بتورط روسيا.",
+      "link": "https://www.dw.com/ar/كابوس-في-الأجواء-اتهامات-لروسيا-بالتلاعب-بملاحة-الطائرات-في-أوروبا/a-80301547?maca=ara-rss-ar-all-1125-rdf",
+      "image": "",
+      "source": "DW عربية",
+      "sourceId": "dw-ar",
+      "category": "sports",
+      "region": "europe",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "breaking": false,
+      "weight": 6,
+      "score": 119
+    },
+    {
+      "id": "1eulf11",
+      "lang": "en",
+      "title": "Dekker stuns Doets to set up potential Littler tie",
+      "summary": "Norway's Cor Dekker produces a brilliant display to shock 17th seed Kevin Doets and reach the last 16 of the World Darts Championship.",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8469/live/1f2039b0-020e-11f2-b462-6bbda1ac84cb.jpg",
+      "source": "BBC News",
+      "sourceId": "bbc-top",
+      "category": "culture",
+      "region": "europe",
+      "publishedAt": "2026-12-27T16:48:58.000Z",
+      "breaking": true,
+      "weight": 10,
+      "score": 213
+    },
+    {
+      "id": "14adlj0",
+      "lang": "ar",
+      "title": "الجيش اللبناني ينفي استهداف إسرائيل منشآت عسكرية بالنبي شيت",
+      "summary": "أفاد الجيش اللبناني الأحد بأن الغارات التي شنّتها إسرائيل على بلدة النبي شيت بشرق البلاد وقالت إنها استهدفت مستودعا يضم وسائل قتالية تابعا لحزب الله، طالت \"منازل سكنية مدنية\" عائدة لعسكريين شقيقين، أحدهما متقاعد.",
+      "link": "https://www.skynewsarabia.com/middle-east/1913990-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D9%8A%D9%86%D9%81%D9%8A-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%86%D8%A8%D9%8A-%D8%B4%D9%8A%D8%AA",
+      "image": "https://images.skynewsarabia.com/images/v1/2026/12/27/1913987/800/450/1-1913987.jpg",
+      "source": "سكاي نيوز عربية",
+      "sourceId": "skyar",
+      "category": "sports",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T16:45:25.000Z",
+      "breaking": true,
+      "weight": 9,
+      "score": 208
+    },
+    {
+      "id": "16hcmy3",
+      "lang": "en",
+      "title": "Christmas Sunday Special",
+      "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by “Embargo” Author & Journalist Philip Delves Broughton and Banana Ball Championship League Owner…",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
+      "image": "",
+      "source": "Bloomberg",
+      "sourceId": "bbg-en",
+      "category": "sports",
+      "region": "americas",
+      "publishedAt": "2026-12-27T16:44:22.000Z",
+      "breaking": false,
+      "weight": 7,
+      "score": 122
+    },
     {
       "id": "110wu5t",
       "lang": "en",
@@ -140,7 +300,39 @@
       "publishedAt": "2026-12-27T16:41:18.000Z",
       "breaking": true,
       "weight": 10,
-      "score": 214
+      "score": 212
+    },
+    {
+      "id": "1icpyrq",
+      "lang": "en",
+      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+      "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+      "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg",
+      "source": "BBC News",
+      "sourceId": "bbc-world",
+      "category": "tech",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T16:40:24.000Z",
+      "breaking": false,
+      "weight": 7,
+      "score": 140
+    },
+    {
+      "id": "1ayh2u9",
+      "lang": "en",
+      "title": "Captain's dream Atkinson a true all-rounder - Agnew",
+      "summary": "Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cf22/live/db1363c0-0210-11f2-857b-116d6e26972c.jpg",
+      "source": "BBC News",
+      "sourceId": "bbc-top",
+      "category": "tech",
+      "region": "europe",
+      "publishedAt": "2026-12-27T16:40:12.000Z",
+      "breaking": true,
+      "weight": 10,
+      "score": 212
     },
     {
       "id": "bwdgj4",
@@ -156,7 +348,7 @@
       "publishedAt": "2026-12-27T16:36:01.000Z",
       "breaking": true,
       "weight": 9,
-      "score": 192
+      "score": 190
     },
     {
       "id": "590ekx",
@@ -172,7 +364,7 @@
       "publishedAt": "2026-12-27T16:31:03.000Z",
       "breaking": true,
       "weight": 9,
-      "score": 192
+      "score": 190
     },
     {
       "id": "1tvecki",
@@ -188,7 +380,7 @@
       "publishedAt": "2026-12-27T16:30:35.000Z",
       "breaking": true,
       "weight": 9,
-      "score": 192
+      "score": 190
     },
     {
       "id": "r9go8h",
@@ -204,7 +396,7 @@
       "publishedAt": "2026-12-27T16:28:24.000Z",
       "breaking": true,
       "weight": 10,
-      "score": 213
+      "score": 212
     },
     {
       "id": "ttu9vr",
@@ -220,23 +412,23 @@
       "publishedAt": "2026-12-27T16:23:35.000Z",
       "breaking": true,
       "weight": 9,
-      "score": 209
+      "score": 208
     },
     {
       "id": "hoh77y",
       "lang": "en",
       "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
-      "summary": "An X Factor moment from Altena highlights the gulf between Hearts and Hibernian in Edinburgh derby, writes Tom English.",
+      "summary": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
       "link": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ffbc/live/4b9963b0-0211-11f2-8da9-0d258fad57f6.jpg",
-      "source": "BBC Sport",
-      "sourceId": "bbc-sport",
+      "source": "BBC News",
+      "sourceId": "bbc-top",
       "category": "tech",
       "region": "europe",
       "publishedAt": "2026-12-27T16:20:12.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 137
+      "breaking": true,
+      "weight": 10,
+      "score": 212
     },
     {
       "id": "4pn6iu",
@@ -252,7 +444,7 @@
       "publishedAt": "2026-12-27T16:17:30.000Z",
       "breaking": true,
       "weight": 9,
-      "score": 191
+      "score": 189
     },
     {
       "id": "m4oqy2",
@@ -262,13 +454,13 @@
       "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg",
       "source": "BBC News",
-      "sourceId": "bbc-world",
+      "sourceId": "bbc-top",
       "category": "tech",
       "region": "europe",
       "publishedAt": "2026-12-27T16:09:39.000Z",
-      "breaking": false,
-      "weight": 7,
-      "score": 141
+      "breaking": true,
+      "weight": 10,
+      "score": 211
     },
     {
       "id": "11ts2yd",
@@ -284,7 +476,7 @@
       "publishedAt": "2026-12-27T16:00:48.000Z",
       "breaking": true,
       "weight": 10,
-      "score": 213
+      "score": 211
     },
     {
       "id": "fvllry",
@@ -300,7 +492,7 @@
       "publishedAt": "2026-12-27T15:59:07.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 144
+      "score": 143
     },
     {
       "id": "yjcs6t",
@@ -316,7 +508,7 @@
       "publishedAt": "2026-12-27T15:57:52.000Z",
       "breaking": true,
       "weight": 9,
-      "score": 208
+      "score": 207
     },
     {
       "id": "tqwzs2",
@@ -332,7 +524,7 @@
       "publishedAt": "2026-12-27T15:55:58.000Z",
       "breaking": true,
       "weight": 9,
-      "score": 208
+      "score": 207
     },
     {
       "id": "tokmkm",
@@ -348,7 +540,7 @@
       "publishedAt": "2026-12-27T15:54:26.000Z",
       "breaking": true,
       "weight": 10,
-      "score": 212
+      "score": 211
     },
     {
       "id": "vwwiq3",
@@ -364,7 +556,7 @@
       "publishedAt": "2026-12-27T15:53:57.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 140
+      "score": 139
     },
     {
       "id": "1xusduh",
@@ -380,12 +572,12 @@
       "publishedAt": "2026-12-27T15:53:39.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 144
+      "score": 143
     },
     {
       "id": "j9qeny",
       "lang": "en",
-      "title": "Ruth Jones vows Gavin and Stacey will not return to screens",
+      "title": "Ruth Jones rules out return of Gavin and Stacey to screens",
       "summary": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
       "link": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5e1a/live/0f47d400-01e9-11f2-b488-ff1f5519e1dd.png",
@@ -396,7 +588,7 @@
       "publishedAt": "2026-12-27T15:45:04.000Z",
       "breaking": true,
       "weight": 10,
-      "score": 212
+      "score": 210
     },
     {
       "id": "4tnk6c",
@@ -412,7 +604,7 @@
       "publishedAt": "2026-12-27T15:41:04.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 126
+      "score": 124
     },
     {
       "id": "1mb91zw",
@@ -428,7 +620,7 @@
       "publishedAt": "2026-12-27T15:37:15.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 140
+      "score": 138
     },
     {
       "id": "118beyg",
@@ -444,7 +636,7 @@
       "publishedAt": "2026-12-27T15:32:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 118
+      "score": 116
     },
     {
       "id": "1bux09z",
@@ -460,7 +652,7 @@
       "publishedAt": "2026-12-27T15:29:51.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 139
+      "score": 138
     },
     {
       "id": "44abdg",
@@ -476,7 +668,7 @@
       "publishedAt": "2026-12-27T15:26:40.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 143
+      "score": 142
     },
     {
       "id": "1hoxl1b",
@@ -490,9 +682,9 @@
       "category": "world",
       "region": "americas",
       "publishedAt": "2026-12-27T15:23:21.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 9,
-      "score": 189
+      "score": 128
     },
     {
       "id": "z8ow0g",
@@ -506,9 +698,9 @@
       "category": "world",
       "region": "americas",
       "publishedAt": "2026-12-27T15:23:16.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 9,
-      "score": 189
+      "score": 128
     },
     {
       "id": "d1z041",
@@ -522,9 +714,9 @@
       "category": "world",
       "region": "africa",
       "publishedAt": "2026-12-27T15:21:37.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 9,
-      "score": 189
+      "score": 128
     },
     {
       "id": "q08ieq",
@@ -538,9 +730,9 @@
       "category": "world",
       "region": "europe",
       "publishedAt": "2026-12-27T15:14:10.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 10,
-      "score": 211
+      "score": 149
     },
     {
       "id": "5m5emo",
@@ -554,9 +746,9 @@
       "category": "tech",
       "region": "middle-east",
       "publishedAt": "2026-12-27T15:06:02.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 9,
-      "score": 189
+      "score": 127
     },
     {
       "id": "a20hh4",
@@ -570,9 +762,9 @@
       "category": "tech",
       "region": "middle-east",
       "publishedAt": "2026-12-27T15:00:43.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 9,
-      "score": 189
+      "score": 127
     },
     {
       "id": "1rf0mar",
@@ -586,9 +778,9 @@
       "category": "tech",
       "region": "middle-east",
       "publishedAt": "2026-12-27T14:54:31.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 9,
-      "score": 188
+      "score": 127
     },
     {
       "id": "1mj58mp",
@@ -604,7 +796,7 @@
       "publishedAt": "2026-12-27T14:52:45.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 120
+      "score": 119
     },
     {
       "id": "10zs646",
@@ -618,9 +810,9 @@
       "category": "sports",
       "region": "middle-east",
       "publishedAt": "2026-12-27T14:51:36.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 9,
-      "score": 206
+      "score": 145
     },
     {
       "id": "1nsizr8",
@@ -634,9 +826,25 @@
       "category": "world",
       "region": "africa",
       "publishedAt": "2026-12-27T14:50:32.000Z",
-      "breaking": true,
+      "breaking": false,
       "weight": 9,
-      "score": 188
+      "score": 127
+    },
+    {
+      "id": "4ezb51",
+      "lang": "en",
+      "title": "Man in his 30s dies after Christmas Eve house fire",
+      "summary": "Firefighters rescued the man from the blaze at a home in west Belfast but he has since died in hospital.",
+      "link": "https://www.bbc.co.uk/news/articles/cqrmm7jl9x4ko",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/539b/live/b89f2970-0204-11f2-a9ee-63164e9a10c6.jpg",
+      "source": "BBC News",
+      "sourceId": "bbc-top",
+      "category": "world",
+      "region": "europe",
+      "publishedAt": "2026-12-27T14:50:27.000Z",
+      "breaking": false,
+      "weight": 10,
+      "score": 149
     },
     {
       "id": "bma037",
@@ -652,7 +860,7 @@
       "publishedAt": "2026-12-27T14:47:32.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 134
+      "score": 132
     },
     {
       "id": "1v5w4ax",
@@ -668,7 +876,7 @@
       "publishedAt": "2026-12-27T14:38:49.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 138
+      "score": 136
     },
     {
       "id": "1wmuhf7",
@@ -684,7 +892,7 @@
       "publishedAt": "2026-12-27T14:35:35.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 142
+      "score": 140
     },
     {
       "id": "kpm94g",
@@ -700,7 +908,7 @@
       "publishedAt": "2026-12-27T14:31:15.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 146
+      "score": 144
     },
     {
       "id": "112agcq",
@@ -716,7 +924,7 @@
       "publishedAt": "2026-12-27T14:26:28.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 145
+      "score": 144
     },
     {
       "id": "uxxphr",
@@ -732,7 +940,7 @@
       "publishedAt": "2026-12-27T14:23:39.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 141
+      "score": 140
     },
     {
       "id": "1j6l6wd",
@@ -748,7 +956,7 @@
       "publishedAt": "2026-12-27T14:21:48.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 141
+      "score": 140
     },
     {
       "id": "1r5ojan",
@@ -764,7 +972,7 @@
       "publishedAt": "2026-12-27T14:18:58.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 145
+      "score": 144
     },
     {
       "id": "mm5vln",
@@ -780,7 +988,7 @@
       "publishedAt": "2026-12-27T14:17:25.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 145
+      "score": 143
     },
     {
       "id": "ehjxh8",
@@ -796,7 +1004,7 @@
       "publishedAt": "2026-12-27T14:08:13.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 141
+      "score": 139
     },
     {
       "id": "2jwfg6",
@@ -812,7 +1020,23 @@
       "publishedAt": "2026-12-27T14:05:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 115
+      "score": 113
+    },
+    {
+      "id": "1unfwhq",
+      "lang": "ar",
+      "title": "اندفاع حوثي نحو تعز.. ماذا يعني؟ وهل تحركت القوات الحكومية لفك الحصار؟",
+      "summary": "تصاعدت وتيرة اندفاع الحوثيين نحو مدينة تعز اليمنية وسط استمرار المعارك مع القوات الحكومية على أطرافها، في وقت اشتعلت فيه المواجهات على جبهات محافظة لحج المتاخمة، في تطور لا ينفصل عن سياق الأحداث.",
+      "link": "https://www.aljazeera.net/news/2026/12/27/%d8%a7%d9%86%d8%af%d9%81%d8%a7%d8%b9-%d8%ad%d9%88%d8%ab%d9%8a-%d9%86%d8%ad%d9%88-%d9%85%d8%af%d9%8a%d9%86%d8%a9-%d8%aa%d8%b9%d8%b2-%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%b9%d9%86%d9%8a?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "world",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T14:02:52.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 125
     },
     {
       "id": "7gbo4h",
@@ -828,7 +1052,7 @@
       "publishedAt": "2026-12-27T14:02:39.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 127
+      "score": 125
     },
     {
       "id": "5tv7d2",
@@ -844,7 +1068,7 @@
       "publishedAt": "2026-12-27T14:00:47.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 149
+      "score": 147
     },
     {
       "id": "1ebpnln",
@@ -860,7 +1084,23 @@
       "publishedAt": "2026-12-27T13:59:22.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 118
+      "score": 117
+    },
+    {
+      "id": "x65ga7",
+      "lang": "ar",
+      "title": "\"حكاية وحياكة\".. حين تغادر رواية \"جذوة من نار\" صفحاتها إلى فضاء الفن البصري",
+      "summary": "مشروع \"حكاية وحياكة\" يعيد تقديم رواية \"جذوة من نار\" لمحمود البسيوني في 16 مشهدا فنيا جمعت اللوحة التشكيلية والتطريز وصناعة الدمى في غزة.",
+      "link": "https://www.aljazeera.net/culture/2026/12/27/%d8%ad%d9%83%d8%a7%d9%8a%d8%a9-%d9%88%d8%ad%d9%8a%d8%a7%d9%83%d8%a9-%d8%ad%d9%8a%d9%86-%d8%aa%d8%ba%d8%a7%d8%af%d8%b1-%d8%b1%d9%88%d8%a7%d9%8a%d8%a9-%d8%ac%d8%b0%d9%88%d8%a9-%d9%85%d9%86?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "culture",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T13:55:00.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 125
     },
     {
       "id": "13mfw1c",
@@ -876,7 +1116,7 @@
       "publishedAt": "2026-12-27T13:53:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 118
+      "score": 117
     },
     {
       "id": "12zxg93",
@@ -892,7 +1132,23 @@
       "publishedAt": "2026-12-27T13:52:17.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 140
+      "score": 139
+    },
+    {
+      "id": "oxtvge",
+      "lang": "ar",
+      "title": "صناعة الإسلاموفوبيا في أمريكا: من يحرض ضد المسلمين؟",
+      "summary": "بعد هجومي ميلواكي وسان دييغو، نرسم خريطة شبكات التحريض ضد المسلمين في أمريكا، من الجهات التي تمول خطاب الكراهية إلى المؤثرين الذين يروجونه والسياسيين الذين يحولونه إلى مشاريع قوانين.",
+      "link": "https://www.aljazeera.net/politics/2026/12/27/%d8%b5%d9%86%d8%a7%d8%b9%d8%a9-%d8%a7%d9%84%d8%a5%d8%b3%d9%84%d8%a7%d9%85%d9%88%d9%81%d9%88%d8%a8%d9%8a%d8%a7-%d9%81%d9%8a-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d8%a7-%d9%85%d9%86-%d9%8a%d8%ad%d8%b1%d8%b6?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "world",
+      "region": "americas",
+      "publishedAt": "2026-12-27T13:50:55.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 125
     },
     {
       "id": "wsms47",
@@ -908,7 +1164,23 @@
       "publishedAt": "2026-12-27T13:50:10.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 140
+      "score": 139
+    },
+    {
+      "id": "1krb57k",
+      "lang": "ar",
+      "title": "\"الأهلي نادي القرن في أفريقيا\".. القضاء المصري يرفض طعن الزمالك",
+      "summary": "رفض القضاء المصري طعن نادي الزمالك وأثبت أحقية الأهلي في لقب نادي القرن داخل القارة الأفريقية والذي منحه من قبل الاتحاد الدولي لكرة القدم مطلع الألفية.",
+      "link": "https://www.aljazeera.net/sport/2026/12/27/%d8%a7%d9%84%d8%a3%d9%87%d9%84%d9%8a-%d9%86%d8%a7%d8%af%d9%8a-%d8%a7%d9%84%d9%82%d8%b1%d9%86-%d9%81%d9%8a-%d8%a3%d9%81%d8%b1%d9%8a%d9%82%d9%8a%d8%a7-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a1?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "sports",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T13:48:40.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 125
     },
     {
       "id": "1k9djyh",
@@ -924,7 +1196,55 @@
       "publishedAt": "2026-12-27T13:44:53.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 140
+      "score": 138
+    },
+    {
+      "id": "tikv3f",
+      "lang": "ar",
+      "title": "\"محو سافر للتاريخ الفلسطيني\".. معركة على صفحات ويكيبيديا العبرية",
+      "summary": "باتت موسوعة ويكيبيديا باللغة العبرية في مرمى اتهامات بمحاولة محو التاريخ الفلسطيني؛ إذ رصدت دراسة أكاديمية قيامها بحذف أسماء قرى فلسطينية مدمرة وتغيير أوصاف تاريخية.",
+      "link": "https://www.aljazeera.net/politics/2026/12/27/%d9%85%d8%ad%d9%88-%d8%b3%d8%a7%d9%81%d8%b1-%d9%84%d9%84%d8%aa%d8%a7%d8%b1%d9%8a%d8%ae-%d8%a7%d9%84%d9%81%d9%84%d8%b3%d8%b7%d9%8a%d9%86%d9%8a-%d9%85%d8%b9%d8%b1%d9%83%d8%a9-%d8%b9%d9%84%d9%89?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "world",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T13:42:43.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 124
+    },
+    {
+      "id": "12uc1dm",
+      "lang": "ar",
+      "title": "قبل شراء الألماس.. كيف تختار قطعة لا تفقد قيمتها؟",
+      "summary": "وسط انهيار أسعار الألماس المخبري واحتدام منافسته لنظيره الطبيعي، تبرز معايير النقاء واللون والندرة والشهادات المعتمدة عوامل أساسية لاختيار أحجار تحافظ على قيمتها.",
+      "link": "https://www.aljazeera.net/ebusiness/2026/12/27/%d9%82%d8%a8%d9%84-%d8%b4%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d8%a3%d9%84%d9%85%d8%a7%d8%b3-%d9%83%d9%8a%d9%81-%d8%aa%d8%ae%d8%aa%d8%a7%d8%b1-%d9%82%d8%b7%d8%b9%d8%a9-%d9%84%d8%a7?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "world",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T13:41:03.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 124
+    },
+    {
+      "id": "n7biwb",
+      "lang": "ar",
+      "title": "محافظ بنك إسرائيل يعلن استقالته ويحذر من تداعيات ارتفاع تكاليف الحرب",
+      "summary": "أعلن محافظ بنك إسرائيل أمير يارون استقالته قبل نحو 21 شهرا من انتهاء ولايته الثانية، محذرا من تداعيات ارتفاع تكاليف الحرب وتفاقم الدين العام وعجز الموازنة، وداعيا إلى الحفاظ على استقلالية البنك.",
+      "link": "https://www.aljazeera.net/ebusiness/2026/12/27/%d9%85%d8%ad%d8%a7%d9%81%d8%b8-%d8%a8%d9%86%d9%83-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84-%d9%8a%d8%b9%d9%84%d9%86-%d8%a7%d8%b3%d8%aa%d9%82%d8%a7%d9%84%d8%aa%d9%87-%d9%88%d9%8a%d8%ad%d8%b0%d8%b1?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "business",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T13:38:16.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 124
     },
     {
       "id": "12kayyr",
@@ -940,7 +1260,7 @@
       "publishedAt": "2026-12-27T13:36:29.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 140
+      "score": 138
     },
     {
       "id": "14ksb4v",
@@ -956,7 +1276,7 @@
       "publishedAt": "2026-12-27T13:36:18.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 140
+      "score": 138
     },
     {
       "id": "dnuczf",
@@ -972,7 +1292,23 @@
       "publishedAt": "2026-12-27T13:34:38.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 148
+      "score": 146
+    },
+    {
+      "id": "o6dubq",
+      "lang": "ar",
+      "title": "بـ 750 مليون دولار.. آيزنكوت يقود معركة السردية الإسرائيلية",
+      "summary": "تتحول حكومة غادي آيزنكوت إلى واجهة لحملة تبييض إعلامي واسعة لصورة إسرائيل في العالم، بميزانية تقارب 750 مليون دولار، فيما تمتد المعركة إلى ويكيبيديا والذكاء الاصطناعي.",
+      "link": "https://www.aljazeera.net/video/the-observatory/2026/12/27/%d8%a8%d9%80-750-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d9%8a%d9%82%d9%88%d8%af-%d9%85%d8%b9%d8%b1%d9%83%d8%a9?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "world",
+      "region": "middle-east",
+      "publishedAt": "2026-12-27T13:34:14.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 124
     },
     {
       "id": "xefxs8",
@@ -988,7 +1324,7 @@
       "publishedAt": "2026-12-27T13:33:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 118
+      "score": 116
     },
     {
       "id": "1s79yrt",
@@ -1004,7 +1340,23 @@
       "publishedAt": "2026-12-27T13:31:47.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 140
+      "score": 138
+    },
+    {
+      "id": "43juj",
+      "lang": "ar",
+      "title": "مؤشرات على اقتراب مهاجم الجزائر من سيلتيك الاسكتلندي",
+      "summary": "في وقت تتصاعد فيه حرارة الميركاتو الشتوي في إسكتلندا، يبرز اسم المهاجم الجزائري أمين شياخة كأحد أكثر الصفقات إثارة للجدل والترقب.",
+      "link": "https://www.aljazeera.net/sport/2026/12/27/%d8%a3%d9%85%d9%8a%d9%86-%d8%b4%d9%8a%d8%a7%d8%ae%d8%a9-%d8%b3%d9%8a%d9%84%d8%aa%d9%8a%d9%83-%d8%b1%d9%88%d8%b2%d9%86%d8%a8%d8%b1%d8%ba?traffic_source=rss",
+      "image": "",
+      "source": "الجزيرة",
+      "sourceId": "aj-ar",
+      "category": "world",
+      "region": "africa",
+      "publishedAt": "2026-12-27T13:30:00.000Z",
+      "breaking": false,
+      "weight": 9,
+      "score": 124
     },
     {
       "id": "1ny8x87",
@@ -1020,7 +1372,7 @@
       "publishedAt": "2026-12-27T13:20:10.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 125
+      "score": 124
     },
     {
       "id": "vjk8eq",
@@ -1036,7 +1388,7 @@
       "publishedAt": "2026-12-27T13:20:00.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 125
+      "score": 124
     },
     {
       "id": "1h0aaqp",
@@ -1052,7 +1404,7 @@
       "publishedAt": "2026-12-27T13:17:31.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 139
+      "score": 137
     },
     {
       "id": "1wx92b4",
@@ -1068,7 +1420,7 @@
       "publishedAt": "2026-12-27T13:16:36.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 139
+      "score": 137
     },
     {
       "id": "1h2nawp",
@@ -1084,7 +1436,7 @@
       "publishedAt": "2026-12-27T13:15:52.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 139
+      "score": 137
     },
     {
       "id": "1n2e0fd",
@@ -1100,7 +1452,7 @@
       "publishedAt": "2026-12-27T13:11:58.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 125
+      "score": 123
     },
     {
       "id": "1363wb4",
@@ -1116,7 +1468,7 @@
       "publishedAt": "2026-12-27T13:09:16.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 125
+      "score": 123
     },
     {
       "id": "1daxp5j",
@@ -1132,7 +1484,7 @@
       "publishedAt": "2026-12-27T13:07:15.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 125
+      "score": 123
     },
     {
       "id": "17gfh7m",
@@ -1148,7 +1500,7 @@
       "publishedAt": "2026-12-27T13:04:43.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 143
+      "score": 141
     },
     {
       "id": "zx61na",
@@ -1164,7 +1516,7 @@
       "publishedAt": "2026-12-27T13:03:18.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 125
+      "score": 123
     },
     {
       "id": "4whz6v",
@@ -1180,7 +1532,7 @@
       "publishedAt": "2026-12-27T13:03:10.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 143
+      "score": 141
     },
     {
       "id": "ml3fzf",
@@ -1196,7 +1548,7 @@
       "publishedAt": "2026-12-27T13:00:54.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 125
+      "score": 123
     },
     {
       "id": "wzcyyi",
@@ -1212,7 +1564,7 @@
       "publishedAt": "2026-12-27T13:00:52.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 143
+      "score": 141
     },
     {
       "id": "16tgm8v",
@@ -1228,7 +1580,7 @@
       "publishedAt": "2026-12-27T13:00:08.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 142
+      "score": 141
     },
     {
       "id": "1o5dk1y",
@@ -1244,7 +1596,7 @@
       "publishedAt": "2026-12-27T13:00:00.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 124
+      "score": 123
     },
     {
       "id": "p9vnec",
@@ -1260,7 +1612,7 @@
       "publishedAt": "2026-12-27T12:55:54.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 124
+      "score": 123
     },
     {
       "id": "7vla2x",
@@ -1276,7 +1628,7 @@
       "publishedAt": "2026-12-27T12:55:43.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 124
+      "score": 123
     },
     {
       "id": "xfvkiz",
@@ -1292,12 +1644,12 @@
       "publishedAt": "2026-12-27T12:55:28.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 124
+      "score": 123
     },
     {
       "id": "1h2f0mb",
       "lang": "ar",
-      "title": "منير وهاني شاكر وحياة الفهد وبلخياط.. أسماء ودعها الفن العربي في 2026",
+      "title": "منير وهاني شاكر وحياة الفهد وبلخياط.. أسماء ودّعها الفن العربي في 2026",
       "summary": "غادر الفن العربي خلال عام 2026 عدد من أبرز نجومه، من محمد منير وهاني شاكر إلى حياة الفهد وعبد الهادي بلخياط، تاركين إرثا فنيا امتد عبر أجيال.",
       "link": "https://www.aljazeera.net/arts/2026/12/27/%d9%85%d9%86%d9%8a%d8%b1-%d9%88%d9%87%d8%a7%d9%86%d9%8a-%d8%b4%d8%a7%d9%83%d8%b1-%d9%88%d8%ad%d9%8a%d8%a7%d8%a9-%d8%a7%d9%84%d9%81%d9%87%d8%af-%d9%88%d8%a8%d9%84%d8%ae%d9%8a%d8%a7%d8%b7?traffic_source=rss",
       "image": "",
@@ -1308,7 +1660,7 @@
       "publishedAt": "2026-12-27T12:50:58.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 124
+      "score": 123
     },
     {
       "id": "1kq5dbt",
@@ -1324,7 +1676,7 @@
       "publishedAt": "2026-12-27T12:45:06.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 138
+      "score": 136
     },
     {
       "id": "1wkbc2h",
@@ -1340,7 +1692,7 @@
       "publishedAt": "2026-12-27T12:35:57.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 124
+      "score": 122
     },
     {
       "id": "2qewd9",
@@ -1356,7 +1708,7 @@
       "publishedAt": "2026-12-27T12:34:04.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 124
+      "score": 122
     },
     {
       "id": "i1cv31",
@@ -1372,7 +1724,7 @@
       "publishedAt": "2026-12-27T12:34:01.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 124
+      "score": 122
     },
     {
       "id": "1h6r1p4",
@@ -1388,7 +1740,7 @@
       "publishedAt": "2026-12-27T12:31:26.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 124
+      "score": 122
     },
     {
       "id": "zcwkwn",
@@ -1404,7 +1756,7 @@
       "publishedAt": "2026-12-27T12:26:15.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 137
+      "score": 136
     },
     {
       "id": "eub3xm",
@@ -1420,7 +1772,7 @@
       "publishedAt": "2026-12-27T12:23:07.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 123
+      "score": 122
     },
     {
       "id": "15167xa",
@@ -1436,7 +1788,7 @@
       "publishedAt": "2026-12-27T12:22:34.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 123
+      "score": 122
     },
     {
       "id": "ov592b",
@@ -1452,7 +1804,7 @@
       "publishedAt": "2026-12-27T12:22:33.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 123
+      "score": 122
     },
     {
       "id": "r06gcs",
@@ -1468,7 +1820,7 @@
       "publishedAt": "2026-12-27T12:21:13.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 123
+      "score": 122
     },
     {
       "id": "1y5dz6x",
@@ -1484,23 +1836,7 @@
       "publishedAt": "2026-12-27T12:18:09.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 123
-    },
-    {
-      "id": "1roklvp",
-      "lang": "ar",
-      "title": "128 ألف استشهاد \"مختلق\".. دراسات \"لم تُكتب\" تظهر في مراجع العلماء",
-      "summary": "يأتي ذلك في سياق أوسع، يتضمن مخاوف حقيقية من تخلل الذكاء الاصطناعي للنشر العلمي بصورة أكثر كثافة، مما قد يؤثر بشكل كبير في توجيه الإجماع العلمي، وقد يصبح خطيرا في النطاقات الطبية بشكل خاص.",
-      "link": "https://www.aljazeera.net/science/2026/12/27/128-%d8%a3%d9%84%d9%81-%d8%a7%d8%b3%d8%aa%d8%b4%d9%87%d8%a7%d8%af-%d9%85%d9%87%d9%84%d9%88%d8%b3-%d8%af%d8%b1%d8%a7%d8%b3%d8%a7%d8%aa-%d9%84%d9%85-%d8%aa%d9%83%d8%aa%d8%a8?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "tech",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T12:18:06.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 123
+      "score": 122
     },
     {
       "id": "2oqztl",
@@ -1516,7 +1852,7 @@
       "publishedAt": "2026-12-27T12:13:07.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 123
+      "score": 121
     },
     {
       "id": "1oubpmv",
@@ -1532,23 +1868,7 @@
       "publishedAt": "2026-12-27T12:10:07.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 137
-    },
-    {
-      "id": "pku1rb",
-      "lang": "ar",
-      "title": "جدل حول اغتيال قائد جديد لأركان حزب الله.. ولفتة بائع مصري تخطف قلوب الروس",
-      "summary": "رصد برنامج \"شبكات\" في حلقة (27 ديسمبر/كانون الأول 2026) أبرز القضايا التي تصدرت اهتمامات رواد المنصات الرقمية، متنقلة بين تصعيد عسكري لافت في لبنان، ومواقف إنسانية واجتماعية استثنائية بين مصر والصين.",
-      "link": "https://www.aljazeera.net/video/networks/2026/12/27/%d8%ac%d8%af%d9%84-%d8%ad%d9%88%d9%84-%d8%a7%d8%ba%d8%aa%d9%8a%d8%a7%d9%84-%d9%82%d8%a7%d8%a6%d8%af-%d8%ac%d8%af%d9%8a%d8%af-%d9%84%d8%a3%d8%b1%d9%83%d8%a7%d9%86-%d8%ad%d8%b2%d8%a8?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T12:08:07.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 123
+      "score": 135
     },
     {
       "id": "ftma2t",
@@ -1564,39 +1884,7 @@
       "publishedAt": "2026-12-27T12:08:05.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 129
-    },
-    {
-      "id": "qe7sih",
-      "lang": "ar",
-      "title": "تصعيد متسارع.. ماذا تغير في خارطة المواجهات على تخوم تعز؟",
-      "summary": "تمتد خطوط المواجهة على شكل طوق يحيط بالمركز الحضري لمدينة تعز، غير أن التغيرات الأخيرة في خارطة السيطرة خلال الأيام الماضية انحصرت في الجبهتين الجنوبية الشرقية (جبل صبر) والشرقية.",
-      "link": "https://www.aljazeera.net/politics/2026/12/27/%d8%aa%d8%b5%d8%b9%d9%8a%d8%af-%d9%85%d8%aa%d8%b3%d8%a7%d8%b1%d8%b9-%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d8%ba%d9%8a%d8%b1-%d9%81%d9%8a-%d8%ae%d8%a7%d8%b1%d8%b7%d8%a9?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T12:05:07.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 123
-    },
-    {
-      "id": "zjo3qt",
-      "lang": "ar",
-      "title": "كوكب شبح عند تخوم المجموعة الشمسية.. هل يكشف عام 2027 عن هويته؟",
-      "summary": "بعد مرور عقدين على تجريد بلوتو من مكانته الكوكبية، يتنافس عالَمان افتراضيان على لقب الكوكب التاسع، في حين يستعد مرصد فيرا روبين لاختبار فرضيات وجودهما في أعماق المجموعة الشمسية.",
-      "link": "https://www.aljazeera.net/science/2026/12/27/%d9%83%d9%88%d9%83%d8%a8-%d8%b4%d8%a8%d8%ad-%d8%b9%d9%86%d8%af-%d8%aa%d8%ae%d9%88%d9%85-%d8%a7%d9%84%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b4%d9%85%d8%b3%d9%8a%d8%a9-%d9%87%d9%84?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T12:04:54.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 123
+      "score": 127
     },
     {
       "id": "8kqxrt",
@@ -1612,7 +1900,7 @@
       "publishedAt": "2026-12-27T12:03:38.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 137
+      "score": 135
     },
     {
       "id": "hicae3",
@@ -1628,39 +1916,7 @@
       "publishedAt": "2026-12-27T12:01:12.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 133
-    },
-    {
-      "id": "hqke1g",
-      "lang": "ar",
-      "title": "\"من طلب منك سرقتها كلها؟\".. قراصنة يوبّخون وكلاءهم الأذكياء",
-      "summary": "استطاعت مايكروسوفت الوصول إلى بعض المحادثات التي أجراها القراصنة مع وكلاء الذكاء الاصطناعي الذين يساعدونهم في الهجمات، وهي تظهر تناقضا واضحا بين سرعة تنفيذ الهجمات وفشلها أحيانا.. فما القصة؟",
-      "link": "https://www.aljazeera.net/tech/2026/12/27/%d9%85%d9%86-%d8%b7%d9%84%d8%a8-%d9%85%d9%86%d9%83-%d8%b3%d8%b1%d9%82%d8%aa%d9%87%d8%a7-%d9%83%d9%84%d9%87%d8%a7-%d9%82%d8%b1%d8%a7%d8%b5%d9%86%d8%a9-%d9%8a%d9%88%d8%a8%d8%ae%d9%88%d9%86?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T11:58:12.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 122
-    },
-    {
-      "id": "soumft",
-      "lang": "ar",
-      "title": "خلف كواليس الصفقات.. وكلاء اللاعبين يحصدون الملايين في عام 2026",
-      "summary": "دفعت أندية الرجال 1.329 مليار دولار لوكلاء اللاعبين في الانتقالات الدولية خلال عام 2026، في ثاني أعلى حصيلة منذ عام 2017، وسط تساؤلات بشأن تضارب المصالح.",
-      "link": "https://www.aljazeera.net/sport/2026/12/27/%d8%ae%d9%84%d9%81-%d9%83%d9%88%d8%a7%d9%84%d9%8a%d8%b3-%d8%a7%d9%84%d8%b5%d9%81%d9%82%d8%a7%d8%aa-%d9%88%d9%83%d9%84%d8%a7%d8%a1-%d8%a7%d9%84%d9%84%d8%a7%d8%b9%d8%a8%d9%8a%d9%86?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "sports",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T11:50:42.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 122
+      "score": 131
     },
     {
       "id": "1wecqky",
@@ -1676,7 +1932,7 @@
       "publishedAt": "2026-12-27T11:48:50.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 140
+      "score": 139
     },
     {
       "id": "170v7hq",
@@ -1692,7 +1948,7 @@
       "publishedAt": "2026-12-27T11:46:26.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 140
+      "score": 138
     },
     {
       "id": "1kd6rvc",
@@ -1708,23 +1964,7 @@
       "publishedAt": "2026-12-27T11:43:50.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 140
-    },
-    {
-      "id": "1x48wwu",
-      "lang": "ar",
-      "title": "سوريا.. تكريم 34 مواطنا أعادوا قطعا أثرية للدولة",
-      "summary": "كرمت المديرية العامة للآثار والمتاحف في المتحف الوطني 34 مواطنا سلموا قطعا أثرية، في حين أكد وزير الثقافة أن تقدير المبادرات بات ماديا ومعنويا مع استمرار الاسترداد.",
-      "link": "https://www.aljazeera.net/news/2026/12/27/%d8%b3%d9%88%d8%b1%d9%8a%d8%a7-%d8%aa%d9%83%d8%b1%d9%8a%d9%85-34-%d9%85%d8%a8%d8%a7%d8%af%d8%b1%d8%a7-%d8%a3%d8%b9%d8%a7%d8%af%d9%88%d8%a7-%d9%88%d8%b3%d9%84%d9%85%d9%88%d8%a7?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "politics",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T11:41:08.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 122
+      "score": 138
     },
     {
       "id": "1vbuet1",
@@ -1740,7 +1980,7 @@
       "publishedAt": "2026-12-27T11:39:04.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 136
+      "score": 134
     },
     {
       "id": "1xdss21",
@@ -1756,7 +1996,7 @@
       "publishedAt": "2026-12-27T11:35:26.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 122
+      "score": 120
     },
     {
       "id": "z9v2ow",
@@ -1772,7 +2012,7 @@
       "publishedAt": "2026-12-27T11:35:13.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 136
+      "score": 134
     },
     {
       "id": "1ywyg7o",
@@ -1788,23 +2028,7 @@
       "publishedAt": "2026-12-27T11:34:26.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 122
-    },
-    {
-      "id": "1nx29ib",
-      "lang": "ar",
-      "title": "الرئيس الأرجنتيني يتوقع نهاية التضخم في بلاده",
-      "summary": "توقع الرئيس الأرجنتيني خافيير ميلي -في رسالة بمناسبة عيد الميلاد- \"نهاية حتمية\" للتضخم، مع اقتراب موعد الانتخابات الرئاسية المقررة في أكتوبر/تشرين الأول 2027.",
-      "link": "https://www.aljazeera.net/ebusiness/2026/12/27/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d8%a3%d8%b1%d8%ac%d9%86%d8%aa%d9%8a%d9%86%d9%8a-%d9%8a%d8%aa%d9%88%d9%82%d8%b9-%d9%86%d9%87%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%aa%d8%b6%d8%ae%d9%85?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "business",
-      "region": "americas",
-      "publishedAt": "2026-12-27T11:32:46.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 122
+      "score": 120
     },
     {
       "id": "1oiwf1",
@@ -1820,23 +2044,7 @@
       "publishedAt": "2026-12-27T11:29:28.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 121
-    },
-    {
-      "id": "xjlzfo",
-      "lang": "ar",
-      "title": "وسط توتر داخلي.. العراق يعيّن قائدين جديدين للقوة البحرية والدفاع الجوي",
-      "summary": "عيّن العراق الفريق الركن سعد عريبي بمهام قائد القوة ‌البحرية، واللواء ​الركن محمد رشيد قائدا للدفاع ​الجوي، وفق ما ذكرت وكالة الأنباء العراقية الرسمية \"واع\".",
-      "link": "https://www.aljazeera.net/news/2026/12/27/%d8%aa%d8%ba%d9%8a%d9%8a%d8%b1%d8%a7%d8%aa-%d9%88%d8%b3%d8%b7-%d8%aa%d9%88%d8%aa%d8%b1-%d8%af%d8%a7%d8%ae%d9%84%d9%8a-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82-%d9%8a%d8%b9%d9%8a%d9%86?traffic_source=rss",
-      "image": "",
-      "source": "الجزيرة",
-      "sourceId": "aj-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T11:25:49.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 121
+      "score": 120
     },
     {
       "id": "2cexh0",
@@ -1852,7 +2060,7 @@
       "publishedAt": "2026-12-27T11:25:47.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 139
+      "score": 138
     },
     {
       "id": "1e74jtx",
@@ -1868,7 +2076,7 @@
       "publishedAt": "2026-12-27T11:24:35.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 121
+      "score": 120
     },
     {
       "id": "gwuz7g",
@@ -1884,7 +2092,7 @@
       "publishedAt": "2026-12-27T11:22:46.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 127
+      "score": 126
     },
     {
       "id": "1m5wm4v",
@@ -1900,7 +2108,7 @@
       "publishedAt": "2026-12-27T11:17:39.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 135
+      "score": 133
     },
     {
       "id": "1uaox6a",
@@ -1916,7 +2124,7 @@
       "publishedAt": "2026-12-27T11:17:35.000Z",
       "breaking": true,
       "weight": 9,
-      "score": 199
+      "score": 197
     },
     {
       "id": "1uddima",
@@ -1932,7 +2140,7 @@
       "publishedAt": "2026-12-27T11:17:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 109
+      "score": 107
     },
     {
       "id": "16rn1iv",
@@ -1948,7 +2156,7 @@
       "publishedAt": "2026-12-27T11:16:44.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 121
+      "score": 119
     },
     {
       "id": "1lxz7f7",
@@ -1964,7 +2172,7 @@
       "publishedAt": "2026-12-27T11:16:30.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 135
+      "score": 133
     },
     {
       "id": "1xahaax",
@@ -1980,7 +2188,7 @@
       "publishedAt": "2026-12-27T11:12:07.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 139
+      "score": 137
     },
     {
       "id": "1qopmhj",
@@ -1996,7 +2204,7 @@
       "publishedAt": "2026-12-27T11:11:36.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 135
+      "score": 133
     },
     {
       "id": "rle5gq",
@@ -2012,39 +2220,7 @@
       "publishedAt": "2026-12-27T11:11:06.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 121
-    },
-    {
-      "id": "dnv1sl",
-      "lang": "en",
-      "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
-      "summary": "The 53-year-old doctor has been held without charge and subjected to torture despite repeated calls for release.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
-      "image": "",
-      "source": "Al Jazeera",
-      "sourceId": "aj-en",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T11:09:07.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 121
-    },
-    {
-      "id": "sno77v",
-      "lang": "ar",
-      "title": "مطار بيروت يستأنف رحلاته بعد تعليق أنصار حزب الله قطع الطرقات المؤدية إليه",
-      "summary": "وكانت السلطات اللبنانية أعلنت السبت تعليق الرحلات الجوية صباح الأحد، إثر قيام مناصرين لحزب الله بقطع الطرق المؤدية إلى مطار بيروت الدولي (مطار رفيق الحريري الدولي).",
-      "link": "https://www.bbc.com/arabic/articles/ck1lln9230rzo",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1b82/live/1d6d4970-01d5-11f2-bab8-0fdc5587e817.jpg",
-      "source": "BBC عربي",
-      "sourceId": "bbc-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-27T11:00:54.000Z",
-      "breaking": false,
-      "weight": 7,
-      "score": 131
+      "score": 119
     },
     {
       "id": "ased30",
@@ -2060,7 +2236,7 @@
       "publishedAt": "2026-12-27T10:56:37.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 134
+      "score": 133
     },
     {
       "id": "1wzf41x",
@@ -2076,7 +2252,7 @@
       "publishedAt": "2026-12-27T10:55:41.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 134
+      "score": 133
     },
     {
       "id": "yyrdiz",
@@ -2092,7 +2268,7 @@
       "publishedAt": "2026-12-27T10:53:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 112
+      "score": 111
     },
     {
       "id": "1sxerb6",
@@ -2108,7 +2284,7 @@
       "publishedAt": "2026-12-27T10:47:26.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 130
+      "score": 128
     },
     {
       "id": "f5qi2t",
@@ -2124,7 +2300,7 @@
       "publishedAt": "2026-12-27T10:44:03.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 126
+      "score": 124
     },
     {
       "id": "py3h5h",
@@ -2140,7 +2316,7 @@
       "publishedAt": "2026-12-27T10:42:51.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 126
+      "score": 124
     },
     {
       "id": "17xb7mz",
@@ -2156,7 +2332,7 @@
       "publishedAt": "2026-12-27T10:39:49.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 130
+      "score": 128
     },
     {
       "id": "bz4po0",
@@ -2172,7 +2348,7 @@
       "publishedAt": "2026-12-27T10:39:02.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 134
+      "score": 132
     },
     {
       "id": "1yx7cdw",
@@ -2188,7 +2364,7 @@
       "publishedAt": "2026-12-27T10:29:17.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 141
+      "score": 140
     },
     {
       "id": "wndkm",
@@ -2204,7 +2380,7 @@
       "publishedAt": "2026-12-27T10:25:25.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 137
+      "score": 136
     },
     {
       "id": "1b4k247",
@@ -2220,7 +2396,7 @@
       "publishedAt": "2026-12-27T10:16:36.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 137
+      "score": 135
     },
     {
       "id": "bzr7o8",
@@ -2236,7 +2412,7 @@
       "publishedAt": "2026-12-27T10:13:27.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 137
+      "score": 135
     },
     {
       "id": "llblqr",
@@ -2252,7 +2428,7 @@
       "publishedAt": "2026-12-27T10:08:03.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 137
+      "score": 135
     },
     {
       "id": "1290cdu",
@@ -2268,7 +2444,7 @@
       "publishedAt": "2026-12-27T10:06:07.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 137
+      "score": 135
     },
     {
       "id": "1h43ix0",
@@ -2284,7 +2460,7 @@
       "publishedAt": "2026-12-27T09:59:54.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 140
+      "score": 139
     },
     {
       "id": "tdp98s",
@@ -2300,7 +2476,7 @@
       "publishedAt": "2026-12-27T09:59:54.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 136
+      "score": 135
     },
     {
       "id": "dtxqwe",
@@ -2316,7 +2492,7 @@
       "publishedAt": "2026-12-27T09:55:05.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 132
+      "score": 131
     },
     {
       "id": "1i94q9c",
@@ -2332,7 +2508,7 @@
       "publishedAt": "2026-12-27T09:52:58.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 132
+      "score": 131
     },
     {
       "id": "ub3f8e",
@@ -2348,7 +2524,7 @@
       "publishedAt": "2026-12-27T09:51:51.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 132
+      "score": 131
     },
     {
       "id": "1ufwd3e",
@@ -2364,7 +2540,7 @@
       "publishedAt": "2026-12-27T09:46:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 110
+      "score": 108
     },
     {
       "id": "b0y0ze",
@@ -2380,7 +2556,7 @@
       "publishedAt": "2026-12-27T09:31:58.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 132
+      "score": 130
     },
     {
       "id": "17tak4g",
@@ -2396,7 +2572,7 @@
       "publishedAt": "2026-12-27T09:18:03.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 127
+      "score": 126
     },
     {
       "id": "fm3ur",
@@ -2412,7 +2588,7 @@
       "publishedAt": "2026-12-27T09:18:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 105
+      "score": 104
     },
     {
       "id": "hbksoi",
@@ -2428,7 +2604,7 @@
       "publishedAt": "2026-12-27T09:12:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 109
+      "score": 107
     },
     {
       "id": "ttqb33",
@@ -2444,7 +2620,7 @@
       "publishedAt": "2026-12-27T09:01:52.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 127
+      "score": 125
     },
     {
       "id": "13ftrhd",
@@ -2460,7 +2636,7 @@
       "publishedAt": "2026-12-27T09:00:29.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 131
+      "score": 129
     },
     {
       "id": "dpal7z",
@@ -2476,7 +2652,7 @@
       "publishedAt": "2026-12-27T08:45:11.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 122
+      "score": 120
     },
     {
       "id": "ylwhdm",
@@ -2492,7 +2668,7 @@
       "publishedAt": "2026-12-27T08:44:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 108
+      "score": 106
     },
     {
       "id": "1utrhjq",
@@ -2508,7 +2684,7 @@
       "publishedAt": "2026-12-27T08:40:30.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 134
+      "score": 132
     },
     {
       "id": "1ed5a5q",
@@ -2524,7 +2700,7 @@
       "publishedAt": "2026-12-27T08:35:14.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 122
+      "score": 120
     },
     {
       "id": "7tnl5z",
@@ -2534,13 +2710,13 @@
       "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
       "source": "BBC News",
-      "sourceId": "bbc-world",
+      "sourceId": "bbc-top",
       "category": "tech",
       "region": "americas",
       "publishedAt": "2026-12-27T08:33:11.000Z",
       "breaking": false,
-      "weight": 7,
-      "score": 126
+      "weight": 10,
+      "score": 136
     },
     {
       "id": "12284lf",
@@ -2556,7 +2732,7 @@
       "publishedAt": "2026-12-27T08:31:23.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 134
+      "score": 132
     },
     {
       "id": "emr2ur",
@@ -2572,7 +2748,7 @@
       "publishedAt": "2026-12-27T08:31:02.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 130
+      "score": 128
     },
     {
       "id": "1xs07at",
@@ -2588,7 +2764,7 @@
       "publishedAt": "2026-12-27T08:29:30.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 125
+      "score": 124
     },
     {
       "id": "10hnrno",
@@ -2604,7 +2780,7 @@
       "publishedAt": "2026-12-27T08:22:07.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 133
+      "score": 132
     },
     {
       "id": "1rk516i",
@@ -2620,7 +2796,7 @@
       "publishedAt": "2026-12-27T08:19:36.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 107
+      "score": 106
     },
     {
       "id": "15w7ceo",
@@ -2636,7 +2812,7 @@
       "publishedAt": "2026-12-27T07:58:57.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 136
+      "score": 135
     },
     {
       "id": "1x6bd62",
@@ -2652,7 +2828,7 @@
       "publishedAt": "2026-12-27T07:57:50.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 132
+      "score": 131
     },
     {
       "id": "cubnuw",
@@ -2668,7 +2844,7 @@
       "publishedAt": "2026-12-27T07:54:49.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 128
+      "score": 127
     },
     {
       "id": "1xftij3",
@@ -2684,7 +2860,7 @@
       "publishedAt": "2026-12-27T07:46:30.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 132
+      "score": 130
     },
     {
       "id": "1jzag96",
@@ -2700,7 +2876,7 @@
       "publishedAt": "2026-12-27T07:36:04.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 136
+      "score": 134
     },
     {
       "id": "1d3krw",
@@ -2716,7 +2892,7 @@
       "publishedAt": "2026-12-27T07:25:07.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 127
+      "score": 126
     },
     {
       "id": "niocdt",
@@ -2725,14 +2901,14 @@
       "summary": "Kian hit a 170 checkout in a £10,000 Big Fish comp but then was told he was not eligible to enter.",
       "link": "https://www.bbc.co.uk/news/articles/cwddd7vq50l4o",
       "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8aa0/live/dde020d0-fe09-11f1-946f-6352b676968a.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-top",
+      "source": "BBC Sport",
+      "sourceId": "bbc-sport",
       "category": "culture",
       "region": "europe",
       "publishedAt": "2026-12-27T07:25:00.000Z",
       "breaking": false,
-      "weight": 10,
-      "score": 135
+      "weight": 6,
+      "score": 118
     },
     {
       "id": "1emtuq9",
@@ -2748,7 +2924,7 @@
       "publishedAt": "2026-12-27T07:24:05.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 119
+      "score": 118
     },
     {
       "id": "v1ee5n",
@@ -2764,7 +2940,7 @@
       "publishedAt": "2026-12-27T07:23:56.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 131
+      "score": 130
     },
     {
       "id": "159s5m8",
@@ -2780,7 +2956,7 @@
       "publishedAt": "2026-12-27T07:22:19.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 119
+      "score": 118
     },
     {
       "id": "1udd81v",
@@ -2796,7 +2972,7 @@
       "publishedAt": "2026-12-27T07:21:55.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 123
+      "score": 122
     },
     {
       "id": "lpkj3h",
@@ -2812,7 +2988,7 @@
       "publishedAt": "2026-12-27T07:20:53.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 119
+      "score": 118
     },
     {
       "id": "4unm98",
@@ -2828,7 +3004,7 @@
       "publishedAt": "2026-12-27T07:18:57.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 131
+      "score": 130
     },
     {
       "id": "1a6clrd",
@@ -2844,7 +3020,7 @@
       "publishedAt": "2026-12-27T07:08:03.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 131
+      "score": 129
     },
     {
       "id": "1kxyocw",
@@ -2860,7 +3036,7 @@
       "publishedAt": "2026-12-27T06:54:12.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 130
+      "score": 129
     },
     {
       "id": "1uln9x9",
@@ -2876,7 +3052,7 @@
       "publishedAt": "2026-12-27T06:49:40.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 126
+      "score": 125
     },
     {
       "id": "1vzw2ja",
@@ -2892,15 +3068,15 @@
       "publishedAt": "2026-12-27T06:31:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 100
+      "score": 98
     },
     {
       "id": "1fvierm",
       "lang": "ar",
-      "title": "مباشر: غارات إسرائيلية على شرق لبنان وحزب الله يعلق إغلاق طريق مطار بيروت بعد مقتل قائده العسكري",
-      "summary": "نفذت إسرائيل، الأحد، سلسلة غارات على شرق لبنان، وفق ما أعلنت الوكالة الوطنية للإعلام اللبنانية، طالت مناطق خارج نطاق إنذار بالإخلاء أصدره الجيش الإسرائيلي، قبيل استهداف مبنى في بلدة النبي شيت. من جانبه، أعلن حزب الله اللبناني تعليق احتجاجاته على الطرق المؤدية إلى مطار بيروت، لإتاحة المجال للمشاركة…",
+      "title": "مباشر: غارات إسرائيلية على شرق لبنان وحزب الله يتوعد بالرد عقب مقتل قائده العسكري",
+      "summary": "نفذت إسرائيل، الأحد، سلسلة غارات على شرق لبنان، وفق ما أعلنت الوكالة الوطنية للإعلام اللبنانية، طالت مناطق خارج نطاق إنذار بالإخلاء أصدره الجيش الإسرائيلي، قبيل استهداف مبنى في بلدة النبي شيت. من جانبه، حذر حزب الله اللبناني من \"نتائج خطيرة\"، على لبنان و\"المنطقة كلها\"، جراء اغتيال إسرائيل قائده…",
       "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261227-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%A4%D9%83%D8%AF-%D9%85%D9%82%D8%AA%D9%84-%D8%A3%D8%AD%D8%AF-%D9%82%D9%8A%D8%A7%D8%AF%D9%8A%D9%8A%D9%87-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%BA%D8%A7%D8%B1%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%88%D9%8A%D8%B9%D9%84%D9%82-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%B7%D8%B1%D9%8A%D9%82-%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
-      "image": "https://s.france24.com/media/display/febab658-01d8-11f2-843b-b345180e84f4/w:1024/p:16x9/AP26361291750822.jpg",
+      "image": "https://s.france24.com/media/display/e38663f4-0215-11f2-90c2-dda51d11c6f2/w:1024/p:16x9/AP26361513643906.jpg",
       "source": "فرانس 24",
       "sourceId": "f24-ar",
       "category": "world",
@@ -2908,7 +3084,7 @@
       "publishedAt": "2026-12-27T06:25:14.000Z",
       "breaking": true,
       "weight": 8,
-      "score": 185
+      "score": 184
     },
     {
       "id": "hl06jg",
@@ -2924,7 +3100,7 @@
       "publishedAt": "2026-12-27T06:23:46.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 133
+      "score": 132
     },
     {
       "id": "te8ewv",
@@ -2940,7 +3116,7 @@
       "publishedAt": "2026-12-27T06:21:42.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 117
+      "score": 116
     },
     {
       "id": "1xsjpf4",
@@ -2956,7 +3132,7 @@
       "publishedAt": "2026-12-27T06:17:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 103
+      "score": 101
     },
     {
       "id": "yqqkjk",
@@ -2972,7 +3148,7 @@
       "publishedAt": "2026-12-27T06:16:51.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 133
+      "score": 131
     },
     {
       "id": "nr49tn",
@@ -2988,7 +3164,7 @@
       "publishedAt": "2026-12-27T06:03:18.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 125
+      "score": 123
     },
     {
       "id": "gnbddn",
@@ -3004,7 +3180,7 @@
       "publishedAt": "2026-12-27T05:54:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 102
+      "score": 101
     },
     {
       "id": "p980j1",
@@ -3020,7 +3196,7 @@
       "publishedAt": "2026-12-27T05:35:27.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 128
+      "score": 126
     },
     {
       "id": "v5jm1n",
@@ -3036,7 +3212,7 @@
       "publishedAt": "2026-12-27T05:18:47.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 127
+      "score": 126
     },
     {
       "id": "1uk0nqf",
@@ -3052,7 +3228,7 @@
       "publishedAt": "2026-12-27T05:08:33.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 131
+      "score": 129
     },
     {
       "id": "m47c6r",
@@ -3068,7 +3244,7 @@
       "publishedAt": "2026-12-27T05:03:03.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 127
+      "score": 125
     },
     {
       "id": "kxjus4",
@@ -3084,7 +3260,7 @@
       "publishedAt": "2026-12-27T05:00:32.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 101
+      "score": 99
     },
     {
       "id": "1xitrsi",
@@ -3100,7 +3276,7 @@
       "publishedAt": "2026-12-27T04:54:08.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 118
+      "score": 117
     },
     {
       "id": "i85vus",
@@ -3116,7 +3292,7 @@
       "publishedAt": "2026-12-27T04:15:02.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 99
+      "score": 97
     },
     {
       "id": "smww6i",
@@ -3132,7 +3308,7 @@
       "publishedAt": "2026-12-27T03:43:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 98
+      "score": 96
     },
     {
       "id": "4g5ucp",
@@ -3148,7 +3324,7 @@
       "publishedAt": "2026-12-27T03:30:57.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 124
+      "score": 122
     },
     {
       "id": "3iqp1y",
@@ -3164,7 +3340,7 @@
       "publishedAt": "2026-12-27T03:22:56.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 123
+      "score": 122
     },
     {
       "id": "131cvjy",
@@ -3180,7 +3356,7 @@
       "publishedAt": "2026-12-27T03:09:00.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 123
+      "score": 121
     },
     {
       "id": "18haj0",
@@ -3196,7 +3372,7 @@
       "publishedAt": "2026-12-27T02:48:08.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 122
+      "score": 121
     },
     {
       "id": "sh1gk6",
@@ -3212,7 +3388,7 @@
       "publishedAt": "2026-12-27T01:44:57.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 120
+      "score": 118
     },
     {
       "id": "5wgrfg",
@@ -3228,7 +3404,7 @@
       "publishedAt": "2026-12-27T00:56:04.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 118
+      "score": 117
     },
     {
       "id": "1ty7bnq",
@@ -3244,7 +3420,7 @@
       "publishedAt": "2026-12-27T00:10:58.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 105
+      "score": 103
     },
     {
       "id": "kla21v",
@@ -3260,7 +3436,7 @@
       "publishedAt": "2026-12-27T00:10:52.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 105
+      "score": 103
     },
     {
       "id": "1orcrrx",
@@ -3276,7 +3452,7 @@
       "publishedAt": "2026-12-27T00:03:03.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 109
+      "score": 107
     },
     {
       "id": "b2of3j",
@@ -3292,7 +3468,7 @@
       "publishedAt": "2026-12-26T23:51:52.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 116
+      "score": 115
     },
     {
       "id": "1mozx76",
@@ -3308,7 +3484,7 @@
       "publishedAt": "2026-12-26T23:51:05.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 120
+      "score": 119
     },
     {
       "id": "1mtbsao",
@@ -3324,7 +3500,7 @@
       "publishedAt": "2026-12-26T23:41:23.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 104
+      "score": 102
     },
     {
       "id": "gab20l",
@@ -3340,7 +3516,7 @@
       "publishedAt": "2026-12-26T23:41:00.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 112
+      "score": 110
     },
     {
       "id": "xfhblz",
@@ -3356,7 +3532,7 @@
       "publishedAt": "2026-12-26T23:28:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 89
+      "score": 88
     },
     {
       "id": "1h359f",
@@ -3372,7 +3548,7 @@
       "publishedAt": "2026-12-26T23:23:49.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 115
+      "score": 114
     },
     {
       "id": "1gl2gk1",
@@ -3388,7 +3564,7 @@
       "publishedAt": "2026-12-26T23:06:43.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 107
+      "score": 105
     },
     {
       "id": "1kn7vor",
@@ -3404,7 +3580,7 @@
       "publishedAt": "2026-12-26T23:05:52.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 119
+      "score": 117
     },
     {
       "id": "1wtx48g",
@@ -3420,7 +3596,7 @@
       "publishedAt": "2026-12-26T23:02:03.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 103
+      "score": 101
     },
     {
       "id": "ral053",
@@ -3436,7 +3612,7 @@
       "publishedAt": "2026-12-26T22:59:23.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 114
+      "score": 113
     },
     {
       "id": "1yrjtef",
@@ -3452,7 +3628,7 @@
       "publishedAt": "2026-12-26T22:57:41.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 110
+      "score": 109
     },
     {
       "id": "1xtip3o",
@@ -3468,7 +3644,7 @@
       "publishedAt": "2026-12-26T22:45:41.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 114
+      "score": 112
     },
     {
       "id": "abu4zy",
@@ -3484,7 +3660,7 @@
       "publishedAt": "2026-12-26T22:37:47.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 102
+      "score": 100
     },
     {
       "id": "14yxu30",
@@ -3500,7 +3676,7 @@
       "publishedAt": "2026-12-26T22:37:30.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 102
+      "score": 100
     },
     {
       "id": "1m373bz",
@@ -3516,7 +3692,7 @@
       "publishedAt": "2026-12-26T22:37:25.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 102
+      "score": 100
     },
     {
       "id": "atdbt5",
@@ -3532,7 +3708,7 @@
       "publishedAt": "2026-12-26T22:37:20.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 102
+      "score": 100
     },
     {
       "id": "1fjnbkr",
@@ -3548,7 +3724,7 @@
       "publishedAt": "2026-12-26T22:37:14.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 102
+      "score": 100
     },
     {
       "id": "8awdm6",
@@ -3564,7 +3740,7 @@
       "publishedAt": "2026-12-26T22:37:09.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 102
+      "score": 100
     },
     {
       "id": "1s4dfno",
@@ -3580,7 +3756,7 @@
       "publishedAt": "2026-12-26T22:37:06.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 102
+      "score": 100
     },
     {
       "id": "r6z1y4",
@@ -3596,7 +3772,7 @@
       "publishedAt": "2026-12-26T22:34:35.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 114
+      "score": 112
     },
     {
       "id": "14a4a72",
@@ -3612,7 +3788,7 @@
       "publishedAt": "2026-12-26T22:00:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 82
+      "score": 81
     },
     {
       "id": "13su568",
@@ -3628,7 +3804,7 @@
       "publishedAt": "2026-12-26T21:54:49.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 112
+      "score": 111
     },
     {
       "id": "hj4ib4",
@@ -3644,7 +3820,7 @@
       "publishedAt": "2026-12-26T21:35:28.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 108
+      "score": 106
     },
     {
       "id": "z58qem",
@@ -3660,7 +3836,7 @@
       "publishedAt": "2026-12-26T21:33:58.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 100
+      "score": 98
     },
     {
       "id": "1k25hb9",
@@ -3676,7 +3852,7 @@
       "publishedAt": "2026-12-26T21:16:32.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 99
+      "score": 97
     },
     {
       "id": "1fylnej",
@@ -3692,7 +3868,7 @@
       "publishedAt": "2026-12-26T21:15:57.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 111
+      "score": 109
     },
     {
       "id": "o6pmh9",
@@ -3708,7 +3884,7 @@
       "publishedAt": "2026-12-26T21:11:41.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 107
+      "score": 105
     },
     {
       "id": "6wour3",
@@ -3724,7 +3900,7 @@
       "publishedAt": "2026-12-26T21:11:33.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 107
+      "score": 105
     },
     {
       "id": "12dmc4m",
@@ -3740,7 +3916,7 @@
       "publishedAt": "2026-12-26T21:05:18.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 111
+      "score": 109
     },
     {
       "id": "1ltqbft",
@@ -3756,7 +3932,7 @@
       "publishedAt": "2026-12-26T20:45:16.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 102
+      "score": 100
     },
     {
       "id": "12x9eur",
@@ -3772,7 +3948,7 @@
       "publishedAt": "2026-12-26T20:33:37.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 102
+      "score": 100
     },
     {
       "id": "1j9gfuu",
@@ -3788,7 +3964,7 @@
       "publishedAt": "2026-12-26T20:31:08.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 110
+      "score": 108
     },
     {
       "id": "mg7onz",
@@ -3804,7 +3980,7 @@
       "publishedAt": "2026-12-26T20:30:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 83
+      "score": 82
     },
     {
       "id": "lzn47x",
@@ -3820,7 +3996,7 @@
       "publishedAt": "2026-12-26T20:22:07.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 97
+      "score": 96
     },
     {
       "id": "906w98",
@@ -3836,7 +4012,7 @@
       "publishedAt": "2026-12-26T20:21:21.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 97
+      "score": 96
     },
     {
       "id": "6ng04c",
@@ -3852,7 +4028,7 @@
       "publishedAt": "2026-12-26T20:19:36.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 97
+      "score": 96
     },
     {
       "id": "ffaxrs",
@@ -3868,7 +4044,7 @@
       "publishedAt": "2026-12-26T20:11:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 79
+      "score": 77
     },
     {
       "id": "4u8jdf",
@@ -3884,7 +4060,7 @@
       "publishedAt": "2026-12-26T19:54:28.000Z",
       "breaking": true,
       "weight": 9,
-      "score": 168
+      "score": 167
     },
     {
       "id": "n73vwc",
@@ -3900,7 +4076,7 @@
       "publishedAt": "2026-12-26T19:51:30.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 108
+      "score": 107
     },
     {
       "id": "nj31w0",
@@ -3916,7 +4092,7 @@
       "publishedAt": "2026-12-26T19:46:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 100
+      "score": 98
     },
     {
       "id": "acnj53",
@@ -3932,7 +4108,7 @@
       "publishedAt": "2026-12-26T19:39:04.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 104
+      "score": 102
     },
     {
       "id": "derbft",
@@ -3948,7 +4124,7 @@
       "publishedAt": "2026-12-26T19:35:39.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 104
+      "score": 102
     },
     {
       "id": "q7dstv",
@@ -3964,7 +4140,7 @@
       "publishedAt": "2026-12-26T19:35:10.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 96
+      "score": 94
     },
     {
       "id": "btulmn",
@@ -3980,7 +4156,7 @@
       "publishedAt": "2026-12-26T19:31:05.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 108
+      "score": 106
     },
     {
       "id": "12hc210",
@@ -3996,7 +4172,7 @@
       "publishedAt": "2026-12-26T19:27:08.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 95
+      "score": 94
     },
     {
       "id": "5gw43q",
@@ -4012,7 +4188,7 @@
       "publishedAt": "2026-12-26T19:22:15.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 95
+      "score": 94
     },
     {
       "id": "5g9kdg",
@@ -4028,7 +4204,7 @@
       "publishedAt": "2026-12-26T19:17:05.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 107
+      "score": 105
     },
     {
       "id": "q39xhh",
@@ -4044,7 +4220,7 @@
       "publishedAt": "2026-12-26T19:03:59.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 99
+      "score": 97
     },
     {
       "id": "1mywckp",
@@ -4060,7 +4236,7 @@
       "publishedAt": "2026-12-26T19:00:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 80
+      "score": 79
     },
     {
       "id": "ma9izd",
@@ -4076,7 +4252,7 @@
       "publishedAt": "2026-12-26T18:59:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 80
+      "score": 79
     },
     {
       "id": "y6gmbq",
@@ -4092,7 +4268,7 @@
       "publishedAt": "2026-12-26T18:52:01.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 106
+      "score": 105
     },
     {
       "id": "osuwn9",
@@ -4108,7 +4284,7 @@
       "publishedAt": "2026-12-26T18:18:10.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 105
+      "score": 104
     },
     {
       "id": "1l7sv4d",
@@ -4124,7 +4300,7 @@
       "publishedAt": "2026-12-26T18:08:04.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 93
+      "score": 91
     },
     {
       "id": "p0fhcw",
@@ -4140,7 +4316,7 @@
       "publishedAt": "2026-12-26T18:04:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 75
+      "score": 73
     },
     {
       "id": "1pxkion",
@@ -4156,7 +4332,7 @@
       "publishedAt": "2026-12-26T18:02:47.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 93
+      "score": 91
     },
     {
       "id": "u90mg4",
@@ -4172,7 +4348,7 @@
       "publishedAt": "2026-12-26T18:01:30.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 105
+      "score": 103
     },
     {
       "id": "nkf1l5",
@@ -4188,7 +4364,7 @@
       "publishedAt": "2026-12-26T17:51:31.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 78
+      "score": 77
     },
     {
       "id": "zc2rwq",
@@ -4204,7 +4380,7 @@
       "publishedAt": "2026-12-26T17:43:45.000Z",
       "breaking": false,
       "weight": 9,
-      "score": 104
+      "score": 102
     },
     {
       "id": "ngvqr",
@@ -4220,23 +4396,7 @@
       "publishedAt": "2026-12-26T17:39:04.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 92
-    },
-    {
-      "id": "1rmy3z6",
-      "lang": "ar",
-      "title": "فيديو.. هدف عكسي غريب يخطف الأنظار في الدوري الإنجليزي",
-      "summary": "أحرز البلغاري إيليا غروف لاعب ليدز يونايتد، هدفا عكسيا \"غريبا\" خلال خسارة فريقه أمام مضيفه أستون فيلا بهدفين دون مقابل، السبت، ضمن مباريات الجولة الـ17 من الدوري الإنجليزي الممتاز.",
-      "link": "https://www.skynewsarabia.com/sport/1913838-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%87%D8%AF%D9%81-%D8%B9%D9%83%D8%B3%D9%8A-%D8%BA%D8%B1%D9%8A%D8%A8-%D9%8A%D8%AE%D8%B7%D9%81-%D8%A7%D9%84%D8%A3%D9%86%D8%B8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A",
-      "image": "https://images.skynewsarabia.com/images/v1/2026/12/26/1913837/800/450/1-1913837.jpg",
-      "source": "سكاي نيوز عربية",
-      "sourceId": "skyar",
-      "category": "sports",
-      "region": "middle-east",
-      "publishedAt": "2026-12-26T17:22:30.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 103
+      "score": 90
     },
     {
       "id": "pufsco",
@@ -4252,7 +4412,7 @@
       "publishedAt": "2026-12-26T17:20:21.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 91
+      "score": 90
     },
     {
       "id": "18b9c2i",
@@ -4268,23 +4428,7 @@
       "publishedAt": "2026-12-26T17:20:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 77
-    },
-    {
-      "id": "1vsipps",
-      "lang": "en",
-      "title": "Dragons end 22-game losing streak against Cardiff",
-      "summary": "Dragons strike late to end nightmare 22-game losing streak against rivals Cardiff at Rodney Parade in the United Rugby Championship.",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c5744x712kw4o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2ad1/live/2eee4cc0-014f-11f2-b31d-41f86b6a9378.jpg",
-      "source": "BBC Sport",
-      "sourceId": "bbc-sport",
-      "category": "tech",
-      "region": "europe",
-      "publishedAt": "2026-12-26T17:15:04.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 91
+      "score": 76
     },
     {
       "id": "1dc8g0p",
@@ -4300,7 +4444,7 @@
       "publishedAt": "2026-12-26T17:10:46.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 95
+      "score": 93
     },
     {
       "id": "6osswf",
@@ -4316,7 +4460,7 @@
       "publishedAt": "2026-12-26T17:10:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 77
+      "score": 75
     },
     {
       "id": "1diicn2",
@@ -4332,23 +4476,7 @@
       "publishedAt": "2026-12-26T16:51:39.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 90
-    },
-    {
-      "id": "aqr53c",
-      "lang": "ar",
-      "title": "العراق يحذر من الترويج لتهديدات الفصائل المسلحة",
-      "summary": "حذرت هيئة الإعلام والاتصالات العراقية، السبت، الترويج لبيانات الفصائل المسلحة التي تهدد أمن الدولة والسلم المجتمعي.",
-      "link": "https://www.skynewsarabia.com/middle-east/1913832-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%AD%D8%B0%D8%B1-%D8%A7%D9%84%D8%AA%D8%B1%D9%88%D9%8A%D8%AC-%D9%84%D8%AA%D9%87%D8%AF%D9%8A%D8%AF%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%B5%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD%D8%A9",
-      "image": "https://images.skynewsarabia.com/images/v1/2026/12/26/1913831/800/450/1-1913831.jpg",
-      "source": "سكاي نيوز عربية",
-      "sourceId": "skyar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-26T16:51:30.000Z",
-      "breaking": false,
-      "weight": 9,
-      "score": 102
+      "score": 89
     },
     {
       "id": "1arhld8",
@@ -4364,7 +4492,7 @@
       "publishedAt": "2026-12-26T16:48:45.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 98
+      "score": 97
     },
     {
       "id": "7w7fo0",
@@ -4380,7 +4508,7 @@
       "publishedAt": "2026-12-26T16:48:08.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 94
+      "score": 93
     },
     {
       "id": "kq0nd3",
@@ -4396,7 +4524,7 @@
       "publishedAt": "2026-12-26T16:47:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 72
+      "score": 70
     },
     {
       "id": "msn9te",
@@ -4412,7 +4540,7 @@
       "publishedAt": "2026-12-26T16:45:35.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 90
+      "score": 88
     },
     {
       "id": "kge8sv",
@@ -4428,7 +4556,7 @@
       "publishedAt": "2026-12-26T16:34:51.000Z",
       "breaking": false,
       "weight": 5,
-      "score": 86
+      "score": 84
     },
     {
       "id": "16g8e9s",
@@ -4444,7 +4572,7 @@
       "publishedAt": "2026-12-26T16:32:00.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 98
+      "score": 96
     },
     {
       "id": "1uwb5zn",
@@ -4460,7 +4588,7 @@
       "publishedAt": "2026-12-26T16:28:27.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 89
+      "score": 88
     },
     {
       "id": "1yqhn5o",
@@ -4476,7 +4604,7 @@
       "publishedAt": "2026-12-26T16:14:23.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 93
+      "score": 91
     },
     {
       "id": "icyvb3",
@@ -4492,7 +4620,7 @@
       "publishedAt": "2026-12-26T16:03:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 75
+      "score": 73
     },
     {
       "id": "uu89ef",
@@ -4508,7 +4636,7 @@
       "publishedAt": "2026-12-26T15:59:30.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 88
+      "score": 87
     },
     {
       "id": "1fc55rw",
@@ -4524,7 +4652,7 @@
       "publishedAt": "2026-12-26T15:50:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 74
+      "score": 73
     },
     {
       "id": "1df3bgr",
@@ -4540,7 +4668,7 @@
       "publishedAt": "2026-12-26T15:45:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 74
+      "score": 72
     },
     {
       "id": "zi869r",
@@ -4556,7 +4684,7 @@
       "publishedAt": "2026-12-26T15:19:58.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 91
+      "score": 90
     },
     {
       "id": "ssth6r",
@@ -4572,7 +4700,7 @@
       "publishedAt": "2026-12-26T13:47:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 70
+      "score": 68
     },
     {
       "id": "1lw5twv",
@@ -4588,7 +4716,7 @@
       "publishedAt": "2026-12-26T13:05:14.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 87
+      "score": 85
     },
     {
       "id": "88issl",
@@ -4604,39 +4732,7 @@
       "publishedAt": "2026-12-26T12:49:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 64
-    },
-    {
-      "id": "1ts8sem",
-      "lang": "ar",
-      "title": "الزيدي: علم العراق رمزنا الوحيد في الشوارع",
-      "summary": "في تصريح ملفت أكد رئيس الوزراء علي فالح الزيدي انه ستتم إزالة أي صورة في الشوارع والمؤسسات والوزارات ولن يبقى سوى العلم العراقي. كما أكد أن كردستان تشكل جزءا لا يتجزأ من العراق.",
-      "link": "https://www.dw.com/ar/الزيدي-علم-العراق-رمزنا-الوحيد-في-الشوارع/a-80297880?maca=ara-rss-ar-all-1125-rdf",
-      "image": "",
-      "source": "DW عربية",
-      "sourceId": "dw-ar",
-      "category": "world",
-      "region": "middle-east",
-      "publishedAt": "2026-12-26T12:38:00.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 64
-    },
-    {
-      "id": "y7xwfr",
-      "lang": "en",
-      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/38d2/live/b5e692a0-0113-11f2-a6a4-ffccd7c10ff2.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-world",
-      "category": "world",
-      "region": "americas",
-      "publishedAt": "2026-12-26T12:10:29.000Z",
-      "breaking": false,
-      "weight": 7,
-      "score": 85
+      "score": 63
     },
     {
       "id": "1qkumm5",
@@ -4652,7 +4748,7 @@
       "publishedAt": "2026-12-26T11:12:48.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 79
+      "score": 77
     },
     {
       "id": "1qx8839",
@@ -4668,7 +4764,7 @@
       "publishedAt": "2026-12-26T11:10:48.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 83
+      "score": 81
     },
     {
       "id": "1yiflbb",
@@ -4684,7 +4780,7 @@
       "publishedAt": "2026-12-26T10:59:20.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 78
+      "score": 77
     },
     {
       "id": "8gh3lx",
@@ -4700,7 +4796,7 @@
       "publishedAt": "2026-12-26T10:58:00.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 64
+      "score": 63
     },
     {
       "id": "zk0u83",
@@ -4716,7 +4812,7 @@
       "publishedAt": "2026-12-26T10:42:00.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 86
+      "score": 84
     },
     {
       "id": "1yzoj6v",
@@ -4732,7 +4828,7 @@
       "publishedAt": "2026-12-26T10:42:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 60
+      "score": 58
     },
     {
       "id": "1jzipf2",
@@ -4748,23 +4844,7 @@
       "publishedAt": "2026-12-26T09:50:53.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 76
-    },
-    {
-      "id": "1rdt01a",
-      "lang": "en",
-      "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
-      "summary": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
-      "link": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fa63/live/a4b5dc00-0106-11f2-83aa-1be806eb3ef7.jpg",
-      "source": "BBC Sport",
-      "sourceId": "bbc-sport",
-      "category": "sports",
-      "region": "europe",
-      "publishedAt": "2026-12-26T08:53:15.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 74
+      "score": 75
     },
     {
       "id": "c537yk",
@@ -4780,7 +4860,7 @@
       "publishedAt": "2026-12-26T07:54:39.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 72
+      "score": 71
     },
     {
       "id": "ihtxsz",
@@ -4796,7 +4876,7 @@
       "publishedAt": "2026-12-26T07:45:00.000Z",
       "breaking": false,
       "weight": 8,
-      "score": 80
+      "score": 78
     },
     {
       "id": "7wvxk1",
@@ -4812,7 +4892,7 @@
       "publishedAt": "2026-12-26T07:27:51.000Z",
       "breaking": false,
       "weight": 5,
-      "score": 67
+      "score": 66
     },
     {
       "id": "i834p1",
@@ -4828,7 +4908,7 @@
       "publishedAt": "2026-12-26T07:11:56.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 71
+      "score": 69
     },
     {
       "id": "14umvw0",
@@ -4844,23 +4924,7 @@
       "publishedAt": "2026-12-26T06:39:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 52
-    },
-    {
-      "id": "r0bifm",
-      "lang": "en",
-      "title": "Japan's defence minister admits failures over soldier's death",
-      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-      "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5af8/live/7bf06a30-010e-11f2-854d-b36a61839c45.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-world",
-      "category": "tech",
-      "region": "asia",
-      "publishedAt": "2026-12-26T05:10:00.000Z",
-      "breaking": false,
-      "weight": 7,
-      "score": 71
+      "score": 50
     },
     {
       "id": "1eu2c95",
@@ -4876,7 +4940,7 @@
       "publishedAt": "2026-12-26T02:46:24.000Z",
       "breaking": false,
       "weight": 7,
-      "score": 66
+      "score": 64
     },
     {
       "id": "1hosm2u",
@@ -4892,7 +4956,7 @@
       "publishedAt": "2026-12-26T00:15:05.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 57
+      "score": 55
     },
     {
       "id": "ljhw4y",
@@ -4908,7 +4972,7 @@
       "publishedAt": "2026-12-26T00:00:29.000Z",
       "breaking": false,
       "weight": 10,
-      "score": 73
+      "score": 71
     },
     {
       "id": "wpk7kv",
@@ -4924,7 +4988,7 @@
       "publishedAt": "2026-12-25T21:01:04.000Z",
       "breaking": false,
       "weight": 5,
-      "score": 47
+      "score": 45
     },
     {
       "id": "1uszrhn",
@@ -4940,7 +5004,7 @@
       "publishedAt": "2026-12-25T18:53:00.000Z",
       "breaking": false,
       "weight": 6,
-      "score": 28
+      "score": 27
     },
     {
       "id": "fncbtf",
@@ -5069,22 +5133,6 @@
       "breaking": false,
       "weight": 6,
       "score": 24
-    },
-    {
-      "id": "1njqih3",
-      "lang": "en",
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
-      "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-world",
-      "category": "tech",
-      "region": "europe",
-      "publishedAt": "2026-12-24T19:53:56.000Z",
-      "breaking": false,
-      "weight": 7,
-      "score": 46
     },
     {
       "id": "qxnfm7",
@@ -5567,22 +5615,6 @@
       "score": 42
     },
     {
-      "id": "1lnkdgl",
-      "lang": "en",
-      "title": "Blind horse beats sighted rivals to national title",
-      "summary": "Milo, a 16-year-old horse, was crowned a dressage champion at the London International Horse Show.",
-      "link": "https://www.bbc.co.uk/news/articles/cjwyylpww463o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7e03/live/f44ab1d0-fece-11f1-839e-310ed0f73c2d.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-top",
-      "category": "world",
-      "region": "europe",
-      "publishedAt": "2026-12-23T13:15:58.000Z",
-      "breaking": false,
-      "weight": 10,
-      "score": 58
-    },
-    {
       "id": "1uff2lh",
       "lang": "en",
       "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -5983,22 +6015,6 @@
       "score": 46
     },
     {
-      "id": "prq7c",
-      "lang": "en",
-      "title": "Was a Warwick man last in England executed for witchcraft?",
-      "summary": "Research suggests Richard Wallton was hanged for witchcraft 40 years after the last woman.",
-      "link": "https://www.bbc.co.uk/news/articles/cmj44xpd44y1o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5918/live/9987d920-fd3f-11f1-bbf3-2f61110603a9.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-top",
-      "category": "tech",
-      "region": "middle-east",
-      "publishedAt": "2026-12-22T06:09:34.000Z",
-      "breaking": false,
-      "weight": 10,
-      "score": 58
-    },
-    {
       "id": "dq2l3l",
       "lang": "en",
       "title": "Inside the benefits hotspot where young people are fighting to escape joblessness",
@@ -6127,38 +6143,6 @@
       "score": 24
     },
     {
-      "id": "12zmia3",
-      "lang": "en",
-      "title": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
-      "summary": "Former Israeli prime minister Benjamin Netanyahu says the new government's decision to cancel a strike on Iran has \"serious and dire ramifications\" for the country.",
-      "link": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
-      "image": "https://e3.365dm.com/26/12/1920x1080/skynews-netanyahu-israel_7439459.jpg?20261221170204",
-      "source": "Sky News",
-      "sourceId": "sky-en",
-      "category": "politics",
-      "region": "middle-east",
-      "publishedAt": "2026-12-21T16:51:00.000Z",
-      "breaking": false,
-      "weight": 8,
-      "score": 50
-    },
-    {
-      "id": "w5nxpl",
-      "lang": "en",
-      "title": "Lottery winner 'believed I'd be a millionaire by 21'",
-      "summary": "Shea Huddlestone, a painter and decorator, wins £1m on his second ever play on the National Lottery.",
-      "link": "https://www.bbc.co.uk/news/articles/cqdeeyj8lrn8o",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5442/live/d9142bd0-fd43-11f1-846a-eb263a05727a.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-top",
-      "category": "tech",
-      "region": "europe",
-      "publishedAt": "2026-12-21T15:07:19.000Z",
-      "breaking": false,
-      "weight": 10,
-      "score": 58
-    },
-    {
       "id": "197pszq",
       "lang": "ar",
       "title": "المغرب في الصورة...ريال مدريد يفقد صبره بشأن مونديال 2030",
@@ -6237,6 +6221,22 @@
       "breaking": false,
       "weight": 6,
       "score": 42
+    },
+    {
+      "id": "1dtnzma",
+      "lang": "ar",
+      "title": "هجمات سيبرانية واسعة تطال شركات كبرى في أوروبا وأستراليا",
+      "summary": "شهدت عدة مجموعات كبيرة في أوروبا هجمات سيبرانية أثرت على سير خدماتها والبيانات الشخصية لزبائنها، بحسب ما أكّدت الشركات المعنيّة. كذلك تعرضت وزارة الداخلية الأسترالية وسلسلة متاجر ألدي للمواد الغذائية لهجمات سيبرانية.",
+      "link": "https://www.dw.com/ar/هجمات-سيبرانية-واسعة-تطال-شركات-كبرى-في-أوروبا-وأستراليا/a-80268535?maca=ara-rss-ar-all-1125-rdf",
+      "image": "",
+      "source": "DW عربية",
+      "sourceId": "dw-ar",
+      "category": "business",
+      "region": "europe",
+      "publishedAt": "2026-12-20T20:43:00.000Z",
+      "breaking": false,
+      "weight": 6,
+      "score": 24
     },
     {
       "id": "reoi36",
@@ -6591,22 +6591,6 @@
       "score": 42
     },
     {
-      "id": "s99o85",
-      "lang": "en",
-      "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-      "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-      "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo",
-      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/46c2/live/4bdd8840-f3d1-11f1-b3ea-7d6e4c523b25.jpg",
-      "source": "BBC News",
-      "sourceId": "bbc-top",
-      "category": "culture",
-      "region": "europe",
-      "publishedAt": "2026-12-17T12:02:26.000Z",
-      "breaking": false,
-      "weight": 10,
-      "score": 58
-    },
-    {
       "id": "pqfn2a",
       "lang": "en",
       "title": "Some Labour MPs frustrated by how BBC funding plan rolled out",
@@ -6863,22 +6847,6 @@
       "score": 46
     },
     {
-      "id": "1i9utkc",
-      "lang": "ar",
-      "title": "أصالة توقف الغناء وتغادر المسرح مؤقتًا بسبب هجوم حوثي على الرياض",
-      "summary": "لحظة توتر عاشها جمهور \"ليلة أصالة الشرق\" في الرياض بعد انطلاق صافرات التحذير الجوي وسماع دوي انفجار. الفنانة أصالة نصري توقفت عن الغناء وغادرت المسرح وسط هتافات الجمهور قبل أن تعود وتُكمل الحفل.",
-      "link": "https://www.dw.com/ar/أصالة-توقف-الغناء-وتغادر-المسرح-مؤقتًا-بسبب-هجوم-حوثي-على-الرياض/a-80151054?maca=ara-rss-ar-all-1125-rdf",
-      "image": "",
-      "source": "DW عربية",
-      "sourceId": "dw-ar",
-      "category": "culture",
-      "region": "europe",
-      "publishedAt": "2026-12-05T19:41:00.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 24
-    },
-    {
       "id": "nbju79",
       "lang": "ar",
       "title": "قبل انطلاق كأس العالم.. هل وقعت البوندسليغا النسائية في فخ التسلل؟",
@@ -6927,6 +6895,22 @@
       "score": 42
     },
     {
+      "id": "1iruj9j",
+      "lang": "en",
+      "title": "Why people see totally different social media comments",
+      "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+      "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6078/live/02f217d0-e81a-11f1-99a1-253766e7ad8b.jpg",
+      "source": "BBC News",
+      "sourceId": "bbc-business",
+      "category": "culture",
+      "region": "europe",
+      "publishedAt": "2026-12-04T00:14:54.000Z",
+      "breaking": false,
+      "weight": 6,
+      "score": 42
+    },
+    {
       "id": "c2xg89",
       "lang": "en",
       "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
@@ -6941,6 +6925,38 @@
       "breaking": false,
       "weight": 6,
       "score": 42
+    },
+    {
+      "id": "yfqh6e",
+      "lang": "en",
+      "title": "'It used to be against my morals': The young defence entrepreneurs",
+      "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do",
+      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/11ef/live/46ae1df0-ed62-11f1-99b6-a35a62fa4264.jpg",
+      "source": "BBC News",
+      "sourceId": "bbc-business",
+      "category": "tech",
+      "region": "europe",
+      "publishedAt": "2026-12-03T00:08:05.000Z",
+      "breaking": false,
+      "weight": 6,
+      "score": 42
+    },
+    {
+      "id": "v6x040",
+      "lang": "ar",
+      "title": "وزير الدفاع الألماني يحذر من \"التهديد الروسي الهجين\" ومن اتساع الحرب إلى بحر البلطيق",
+      "summary": "حذر وزير الدفاع الألماني بوريس بيستوريوس خلال زيارته لليتوانيا من تزايد \"العدوان الروسي الهجين\"، داعيا أوكرانيا في الوقت ذاته لتجنب توسيع الحرب نحو بحر البلطيق. من جانب آخر اتهمت ألمانيا رجلا وامرأة بالتجسس لصالح روسيا.",
+      "link": "https://www.dw.com/ar/وزير-الدفاع-الألماني-يحذر-من-التهديد-الروسي-الهجين-ومن-اتساع-الحرب-إلى-بحر-البلطيق/a-80112323?maca=ara-rss-ar-all-1125-rdf",
+      "image": "",
+      "source": "DW عربية",
+      "sourceId": "dw-ar",
+      "category": "politics",
+      "region": "europe",
+      "publishedAt": "2026-12-01T22:22:00.000Z",
+      "breaking": false,
+      "weight": 6,
+      "score": 24
     },
     {
       "id": "1b442fq",
@@ -7181,22 +7197,6 @@
       "breaking": false,
       "weight": 10,
       "score": 58
-    },
-    {
-      "id": "1evhpej",
-      "lang": "ar",
-      "title": "2025.. هل تتراجع النشاطات الصاخبة في السعودية أم تتوهج أكثر؟",
-      "summary": "استضافت السعودية الكثير من الحفلات الصاخبة وعروض الأزياء لكبار المصممين ومسابقات رياضية عالمية. فما أهداف الرياض من هذا الإنفاق السخي على هذه النشاطات؟ وهل استطاعت تغيير صورتها النمطية؟",
-      "link": "https://www.dw.com/ar/2025-هل-تتراجع-النشاطات-الصاخبة-في-السعودية-أم-تتوهج-أكثر؟/a-71163417?maca=ara-rss-ar-all-1125-rdf",
-      "image": "",
-      "source": "DW عربية",
-      "sourceId": "dw-ar",
-      "category": "culture",
-      "region": "middle-east",
-      "publishedAt": "2024-12-31T06:57:00.000Z",
-      "breaking": false,
-      "weight": 6,
-      "score": 24
     },
     {
       "id": "1rnhj2h",

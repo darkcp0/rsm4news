@@ -55,14 +55,14 @@ function safeChar(code) {
 }
 
 function stripHtml(s = '') {
-  return decodeEntities(
-    s
+  const once = (v) =>
+    v
       .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
       .replace(/<script[\s\S]*?<\/script>/gi, ' ')
       .replace(/<style[\s\S]*?<\/style>/gi, ' ')
       .replace(/<br\s*\/?>/gi, ' ')
-      .replace(/<[^>]+>/g, ' ')
-  )
+      .replace(/<[^>]+>/g, ' ');
+  return decodeEntities(once(decodeEntities(once(s))))
     .replace(/\s+/g, ' ')
     .trim();
 }
