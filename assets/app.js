@@ -498,6 +498,92 @@ function toast(message) {
   }, 6000);
 }
 
+
+/* ---------------------------------------------------------- live top-up
+ * GitHub throttles scheduled workflows on this account to a few runs a day,
+ * so the page also reads the outlets that allow cross-origin reads directly,
+ * every minute, and merges them with data/news.json. Same id scheme as the
+ * build script, so a story that arrives from both sources is shown once. */
+const LIVE_FEEDS = [
+  { url: 'https://www.skynewsarabia.com/rss', lang: 'ar', source: 'سكاي نيوز عربية', sourceId: 'skyar-live', category: 'world', region: 'middle-east' },
+  { url: 'https://rss.dw.com/rdf/rss-ar-all', lang: 'ar', source: 'DW عربية', sourceId: 'dw-ar-live', category: 'world', region: 'europe' },
+  { url: 'https://rss.dw.com/rdf/rss-en-all', lang: 'en', source: 'DW', sourceId: 'dw-en-live', category: 'world', region: 'europe' }
+];
+
+function linkHash(str) {
+  let h = 5381;
+  for (let i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) | 0;
+  return (h >>> 0).toString(36);
+}
+
+function cleanLink(link) {
+  return String(link).replace(/[?&](at_medium|at_campaign|ocid|ns_mchannel|ns_source|ns_campaign)=[^&]*/g, '').replace(/[?&]$/, '');
+}
+
+function textOf(node, tag) {
+  const el = node.getElementsByTagName(tag)[0];
+  return el && el.textContent ? el.textContent.trim() : '';
+}
+
+function parseLiveFeed(xml, feed) {
+  const doc = new DOMParser().parseFromString(xml, 'text/xml');
+  const out = [];
+  Array.from(doc.getElementsByTagName('item')).forEach((item) => {
+    const title = textOf(item, 'title');
+    let link = textOf(item, 'link');
+    if (!link) {
+      const l = item.getElementsByTagName('link')[0];
+      link = l ? l.getAttribute('href') || '' : '';
+    }
+    if (!title || !/^https?:/i.test(link)) return;
+    const linkClean = cleanLink(link);
+    const summary = (textOf(item, 'description') || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 300);
+    let image = '';
+    const enc = item.getElementsByTagName('enclosure')[0];
+    if (enc && /image/i.test(enc.getAttribute('type') || 'image')) image = enc.getAttribute('url') || '';
+    if (!image) {
+      const media = item.getElementsByTagName('media:thumbnail')[0] || item.getElementsByTagName('media:content')[0];
+      if (media) image = media.getAttribute('url') || '';
+    }
+    if (/images\.skynewsarabia\.com/.test(image)) image = image.replace(/\/\d+\/\d+\/([^/]+)$/, '/800/450/$1');
+    const dateRaw = textOf(item, 'pubDate') || textOf(item, 'dc:date');
+    const published = dateRaw ? new Date(dateRaw) : null;
+    const hay = `${title} ${summary}`.toLowerCase();
+    out.push({
+      id: linkHash(linkClean),
+      lang: feed.lang,
+      title,
+      summary,
+      link: linkClean,
+      image,
+      source: feed.source,
+      sourceId: feed.sourceId,
+      category: feed.category,
+      region: feed.region,
+      publishedAt: published && !Number.isNaN(published.getTime()) ? published.toISOString() : null,
+      breaking: false,
+      score: 40
+    });
+  });
+  return out;
+}
+
+async function fetchLiveItems() {
+  const results = await Promise.all(
+    LIVE_FEEDS.map(async (feed) => {
+      try {
+        const res = await fetch(feed.url, { cache: 'no-store' });
+        if (!res.ok) return [];
+        const xml = await res.text();
+        return parseLiveFeed(xml, feed);
+      } catch {
+        return [];
+      }
+    })
+  );
+  return results.flat();
+}
+
 /* ------------------------------------------------------------- refresh */
 
 function mergeItems(payload) {
@@ -516,8 +602,9 @@ function updateLiveChip() {
 }
 
 async function refresh({ initial = false } = {}) {
-  const payload = await loadData();
-  if (!payload) {
+  const [payload, liveItems] = await Promise.all([loadData(), fetchLiveItems()]);
+
+  if (!payload && !liveItems.length) {
     state.online = false;
     if (initial && !state.items.length) {
       mergeItems(DEMO);
@@ -533,7 +620,17 @@ async function refresh({ initial = false } = {}) {
   state.online = true;
   $('#offline').hidden = true;
 
-  const fresh = mergeItems(payload);
+  const base = payload || { updatedAt: state.updatedAt, items: state.items };
+  const knownIds = new Set(state.items.map((i) => i.id));
+  const liveNew = liveItems.filter((i) => !knownIds.has(i.id));
+  const merged = [...liveNew, ...base.items];
+  const mergedIds = new Set(merged.map((i) => i.id));
+  const changed = mergedIds.size !== knownIds.size || [...mergedIds].some((id) => !knownIds.has(id));
+
+  // Only claim "just updated" when something actually changed.
+  const updatedAt = changed ? new Date().toISOString() : payload?.updatedAt || state.updatedAt;
+
+  const fresh = mergeItems({ ...base, items: merged, updatedAt });
   state.secondsLeft = CONFIG.REFRESH_SECONDS;
 
   if (initial) {
