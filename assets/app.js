@@ -10,6 +10,10 @@ const CONFIG = {
   API_KEY: '',
   API_PROVIDER: 'newsapi', // 'newsapi' | 'gnews' | 'mediastack'
   DATA_URL: 'data/news.json',
+  /* Cloudflare Worker that pulls every feed server-side and caches for 60s.
+   * If it is unreachable the page falls back to data/news.json, then to the
+   * cross-origin feeds it can read directly. */
+  LIVE_URL: 'https://rsm4news.tahahalim100.workers.dev/news.json',
   REFRESH_SECONDS: 60
 };
 
@@ -41,7 +45,7 @@ const I18N = {
     published: 'Published',
     newStories: (n) => (n === 1 ? '1 new story added' : `${n} new stories added`),
     offline: 'Connection lost. Showing the last stories we received.',
-    foot: (n) => `${n} stories from BBC, Al Jazeera, France 24, Sky News, Sky News Arabia, DW and Bloomberg. Sky News Arabia and DW are read in your browser every minute; the others arrive when the automatic rebuild from their public feeds runs. Every story links to the original article.`,
+    foot: (n) => `${n} stories from BBC, Al Jazeera, France 24, Sky News, Sky News Arabia, DW and Bloomberg, pulled from their public feeds and refreshed every minute. Every story links to the original article.`,
     next: 'next',
     close: 'Close'
   },
@@ -72,7 +76,7 @@ const I18N = {
     published: 'نُشر',
     newStories: (n) => (n === 1 ? 'أُضيف خبر جديد' : `أُضيف ${n} خبر جديد`),
     offline: 'انقطع الاتصال. نعرض آخر الأخبار التي وصلتنا.',
-    foot: (n) => `${n} خبر من BBC والجزيرة وفرانس 24 وسكاي نيوز وسكاي نيوز عربية وDW وبلومبرغ. سكاي نيوز عربية وDW يُقرآن في متصفحك كل دقيقة، والباقي يصل عند إعادة البناء التلقائي من مصادرها العامة. وكل خبر يفتح مقاله الأصلي.`,
+    foot: (n) => `${n} خبر من BBC والجزيرة وفرانس 24 وسكاي نيوز وسكاي نيوز عربية وDW وبلومبرغ، تُسحب من مصادرها العامة وتُحدَّث كل دقيقة. وكل خبر يفتح مقاله الأصلي.`,
     next: 'التالي',
     close: 'إغلاق'
   }
@@ -137,18 +141,39 @@ function fullDate(iso) {
 /* ------------------------------------------------------------- data load */
 
 async function loadData() {
-  try {
-    let payload;
-    if (CONFIG.API_KEY) {
-      payload = await fetchFromApi();
-    } else {
-      const res = await fetch(`${CONFIG.DATA_URL}?v=${Date.now()}`, { cache: 'no-store' });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      payload = await res.json();
+  if (CONFIG.API_KEY) {
+    try {
+      const payload = await fetchFromApi();
+      payload.__source = 'api';
+      return payload;
+    } catch (err) {
+      console.warn('RSM4NEWS: API load failed', err);
     }
+  }
+
+  // 1) the live aggregator, refreshed every minute at the edge
+  try {
+    const res = await fetch(CONFIG.LIVE_URL, { cache: 'no-store' });
+    if (res.ok) {
+      const payload = await res.json();
+      if (Array.isArray(payload.items) && payload.items.length > 20) {
+        payload.__source = 'worker';
+        return payload;
+      }
+    }
+  } catch (err) {
+    console.warn('RSM4NEWS: live endpoint unreachable, using the committed file', err);
+  }
+
+  // 2) the file the scheduled job writes
+  try {
+    const res = await fetch(`${CONFIG.DATA_URL}?v=${Date.now()}`, { cache: 'no-store' });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const payload = await res.json();
+    payload.__source = 'file';
     return payload;
   } catch (err) {
-    console.warn('RSM4NEWS: load failed', err);
+    console.warn('RSM4NEWS: file load failed', err);
     return null;
   }
 }
@@ -620,7 +645,9 @@ function updateLiveChip() {
 }
 
 async function refresh({ initial = false } = {}) {
-  const [payload, liveItems] = await Promise.all([loadData(), fetchLiveItems()]);
+  const payload = await loadData();
+  // the browser-side top-up is only needed when the live endpoint is down
+  const liveItems = payload && payload.__source === 'worker' ? [] : await fetchLiveItems();
 
   if (!payload && !liveItems.length) {
     state.online = false;

@@ -12,10 +12,14 @@ headlines rebuilt from trusted public feeds by a scheduled GitHub Action.
   when the stories changed. GitHub Pages redeploys on that commit. Be aware that GitHub
   throttles scheduled workflows on this account to a few runs a day, so this route alone is
   not minute-fresh.
-- `index.html` + `assets/app.js` read `data/news.json` every 60 seconds, and in the same pass
-  fetch the outlets that allow cross-origin reads (Sky News Arabia, DW English, DW Arabic)
-  directly in the browser, merge them and de-duplicate by story id, prepend anything new and
-  show a toast with the count. No build step, no dependencies, no keys.
+- `index.html` + `assets/app.js` read the live endpoint every 60 seconds
+  (`https://rsm4news.tahahalim100.workers.dev/news.json`, a Cloudflare Worker that pulls all
+  seventeen feeds server-side and caches the result at the edge for 60 seconds), prepend
+  anything new and show a toast with the count. If that endpoint is unreachable the page
+  falls back to `data/news.json`, and then to the three feeds it can read cross-origin
+  directly. No build step, no dependencies, no keys.
+- The Worker source lives in `../rsm4news-worker/worker.js`; deploy it with
+  `PUT /accounts/<account>/workers/scripts/rsm4news` (metadata `main_module: worker.js`).
 
 ## Failure behaviour
 
