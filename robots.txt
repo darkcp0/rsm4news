@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rsm4u.online/rsm4news/sitemap.xml
+Sitemap: https://rsm4u.online/rsm4news/news-sitemap.xml
