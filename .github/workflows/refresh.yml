@@ -25,17 +25,14 @@ jobs:
       - name: Pull the feeds
         run: node scripts/fetch-news.mjs
 
-      - name: Build the news pages
-        run: node scripts/build-pages.mjs
-
       - name: Commit when the stories changed
         run: |
-          if [ -z "$(git status --porcelain)" ]; then
-            echo "Nothing changed."
+          if [ -z "$(git status --porcelain data/news.json)" ]; then
+            echo "No change in the stories."
             exit 0
           fi
           git config user.name "rsm4news-bot"
           git config user.email "rsm4news-bot@users.noreply.github.com"
-          git add -A data sitemap.xml news-sitemap.xml robots.txt story ar en
+          git add data/news.json
           git commit -m "news: refresh $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
